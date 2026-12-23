@@ -40,6 +40,26 @@ window.DUC_CONSTANTS = {
     }
   },
 
+  // Plan de composition du concours blanc propre à chaque spécialité.
+  // Les quotas décrivent la structure attendue du concours ; tant que les
+  // banques de questions ne sont pas prêtes, le concours reste indisponible.
+  CONCOURS_SPECIALITES: {
+    ingenieur_application_energie: {
+      nom: "Concours blanc — Ingénieur en application de l'énergie",
+      dureeMinutes: 60,
+      totalQuestions: 60,
+      quotas: {
+        specialite: 40,
+        cultureGenerale: 20
+      },
+      // Priorité de tirage pour la culture générale : AES et psychotechnique
+      // sont privilegiés, l'actualité vient en complément.
+      sourcesCultureGenerale: ['aes', 'psychotechnique', 'actualite'],
+      // Nombre minimal de questions par domaine pour que le concours soit proposé.
+      seuilParDomaine: 3
+    }
+  },
+
   // Les 3 modes officiels unifiés
   MODES: {
     CONCOURS_BLANC: {

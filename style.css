@@ -1362,3 +1362,17 @@ body[data-ecran="dashboard"] .app-footer strong { color: #4a4160; }
   .specialite-parcours-heading { align-items: flex-start; flex-direction: column; gap: 8px; }
   .specialite-parcours-heading .titre-section { font-size: 1.12rem; }
 }
+
+/* Avancement du parcours énergie */
+.specialite-domaine { color: #6b6878; background: #faf9fc; }
+.specialite-domaine-actif { color: #2f7a4f; border-color: #bfe3ce; background: #f1faf4; font-weight: 700; }
+.specialite-etat-pret { border-color: #bfe3ce; background: #eef8f2; color: #2f7a4f; }
+.specialite-parcours-action { display: flex; flex-wrap: wrap; align-items: center; gap: 14px; margin-top: 16px; }
+.specialite-parcours-action .btn { flex: 0 0 auto; }
+.specialite-parcours-action .specialite-parcours-note { flex: 1 1 260px; margin-top: 0; padding-top: 0; border-top: none; }
+.specialite-note-ok { color: #2f7a4f; font-weight: 600; }
+.btn[disabled] { opacity: .55; cursor: not-allowed; }
+@media (max-width: 600px) {
+  .specialite-parcours-action { align-items: stretch; flex-direction: column; }
+  .specialite-parcours-action .btn { width: 100%; }
+}

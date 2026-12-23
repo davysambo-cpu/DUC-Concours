@@ -835,18 +835,68 @@ async function mettreAJourDashboard() {
   }
 }
 
-function afficherDomainesSpecialite() {
+async function afficherDomainesSpecialite() {
   const liste = document.getElementById('liste-domaines-energie');
   const specialite = window.DUC_CONSTANTS?.SPECIALITES_CONCOURS?.ingenieur_application_energie;
   if (!liste || !specialite) return;
 
+  let catalogue = [];
+  try {
+    catalogue = await db.questions.toArray();
+  } catch (e) {
+    console.warn('Catalogue indisponible pour le parcours de spécialité :', e);
+  }
+
+  const compteParMatiere = new Map();
+  catalogue.forEach(q => {
+    if (!q || !q.matiere) return;
+    compteParMatiere.set(q.matiere, (compteParMatiere.get(q.matiere) || 0) + 1);
+  });
+
   liste.replaceChildren();
   specialite.domaines.forEach(cle => {
     const element = document.createElement('li');
-    element.className = 'specialite-domaine';
-    element.textContent = window.formaterMatiere?.(cle) || cle;
+    const nombre = compteParMatiere.get(cle) || 0;
+    element.className = 'specialite-domaine' + (nombre > 0 ? ' specialite-domaine-actif' : '');
+    element.textContent = `${window.formaterMatiere?.(cle) || cle} · ${nombre} question${nombre > 1 ? 's' : ''}`;
     liste.appendChild(element);
   });
+
+  majerEtatConcoursSpecialite(catalogue);
+}
+
+/**
+ * Active ou désactive le bouton de concours blanc de la spécialité selon les
+ * banques de questions disponibles, et explique la raison du blocage.
+ */
+function majerEtatConcoursSpecialite(questions) {
+  const bouton = document.getElementById('btn-concours-specialite-energie');
+  const etatTexte = document.getElementById('etat-concours-specialite-energie');
+  const badge = document.getElementById('specialite-etat');
+  if (!bouton || !etatTexte) return;
+
+  const evaluation = evaluerConcoursSpecialite(questions, 'ingenieur_application_energie');
+  const plan = window.DUC_CONSTANTS?.CONCOURS_SPECIALITES?.ingenieur_application_energie;
+
+  if (evaluation.pret) {
+    bouton.disabled = false;
+    bouton.textContent = `Lancer le concours blanc (${plan.totalQuestions} questions · ${plan.dureeMinutes} min)`;
+    etatTexte.textContent = `Concours blanc de spécialité prêt : ${evaluation.totalTechnique} questions techniques et ${plan.quotas.cultureGenerale} de culture générale (AES et psychotechnique en priorité).`;
+    etatTexte.className = 'specialite-parcours-note specialite-note-ok';
+    if (badge) {
+      badge.textContent = 'Concours blanc disponible';
+      badge.classList.add('specialite-etat-pret');
+    }
+  } else {
+    bouton.disabled = true;
+    bouton.textContent = 'Concours blanc indisponible';
+    etatTexte.textContent = `Concours blanc de spécialité en préparation : ${evaluation.raison}`;
+    etatTexte.className = 'specialite-parcours-note';
+    if (badge) {
+      badge.textContent = 'Matières en préparation';
+      badge.classList.remove('specialite-etat-pret');
+    }
+  }
 }
 
 function remplirSelectMatiere(select, matieres, valeurInitiale, texteInitial, specialites = {}) {
@@ -1232,14 +1282,145 @@ async function selectionnerQuestionsStandard() {
   return [...specialite.slice(0, 40), ...cultureGenerale.slice(0, 20)];
 }
 
+/**
+ * Évalue la disponibilité du concours blanc d'une spécialité.
+ * Renvoie, pour chaque domaine, le nombre de questions disponibles et la
+ * raison pour laquelle le concours ne peut pas encore être proposé.
+ */
+function evaluerConcoursSpecialite(questions, specialiteId) {
+  const plan = window.DUC_CONSTANTS?.CONCOURS_SPECIALITES?.[specialiteId];
+  const specialite = window.DUC_CONSTANTS?.SPECIALITES_CONCOURS?.[specialiteId];
+  if (!plan || !specialite) return { pret: false, raison: 'Plan de concours inconnu.', domaines: [] };
+
+  const domaines = (specialite.domaines || []).map(cle => {
+    const disponibles = questions.filter(q => q.matiere === cle).length;
+    return {
+      cle,
+      libelle: window.formaterMatiere?.(cle) || cle,
+      disponibles,
+      seuil: plan.seuilParDomaine
+    };
+  });
+
+  const domainesManquants = domaines.filter(d => d.disponibles < d.seuil);
+  const totalTechnique = domaines.reduce((somme, d) => somme + d.disponibles, 0);
+
+  if (domainesManquants.length > 0) {
+    return {
+      pret: false,
+      raison: `${domainesManquants.length} domaine(s) encore en préparation : ${domainesManquants.map(d => d.libelle).join(', ')}.`,
+      domaines,
+      totalTechnique
+    };
+  }
+  if (totalTechnique < plan.quotas.specialite) {
+    return {
+      pret: false,
+      raison: `Only ${totalTechnique} question(s) technique(s) disponibles sur ${plan.quotas.specialite} attendues.`,
+      domaines,
+      totalTechnique
+    };
+  }
+  return { pret: true, raison: '', domaines, totalTechnique };
+}
+
+/**
+ * Compose le concours blanc d'une spécialité : questions techniques réparties
+ * sur les domaines du parcours, complétées par la culture générale (AES et
+ * psychotechnique en priorité).
+ */
+async function selectionnerQuestionsConcoursSpecialite(specialiteId) {
+  const plan = window.DUC_CONSTANTS?.CONCOURS_SPECIALITES?.[specialiteId];
+  const specialite = window.DUC_CONSTANTS?.SPECIALITES_CONCOURS?.[specialiteId];
+  if (!plan || !specialite) {
+    throw new Error('Concours blanc de spécialité indisponible.');
+  }
+
+  const catalogue = await db.questions.toArray();
+  const etat = evaluerConcoursSpecialite(catalogue, specialiteId);
+  if (!etat.pret) {
+    throw new Error(`Le concours blanc de cette spécialité n'est pas encore disponible : ${etat.raison}`);
+  }
+
+  // 1. Questions techniques : répartition proportionnelle entre les domaines
+  const quotaTechnique = plan.quotas.specialite;
+  const domainesActifs = etat.domaines.filter(d => d.disponibles > 0);
+  const totalDisponible = domainesActifs.reduce((somme, d) => somme + d.disponibles, 0);
+
+  const quotasParDomaine = domainesActifs.map(d => ({
+    ...d,
+    quota: Math.max(1, Math.min(d.disponibles, Math.round(quotaTechnique * d.disponibles / totalDisponible)))
+  }));
+
+  // Ajuste les quotas pour atteindre exactement le quota technique visé.
+  let ecart = quotaTechnique - quotasParDomaine.reduce((somme, d) => somme + d.quota, 0);
+  while (ecart !== 0) {
+    const ordre = ecart > 0
+      ? quotasParDomaine.filter(d => d.quota < d.disponibles)
+      : quotasParDomaine.filter(d => d.quota > 1);
+    if (ordre.length === 0) break;
+    const cible = ecart > 0
+      ? ordre.sort((a, b) => (b.disponibles - b.quota) - (a.disponibles - a.quota))[0]
+      : ordre.sort((a, b) => b.quota - a.quota)[0];
+    cible.quota += ecart > 0 ? 1 : -1;
+    ecart += ecart > 0 ? -1 : 1;
+  }
+
+  const questionsTechnique = [];
+  quotasParDomaine.forEach(d => {
+    const lot = melangerQuestions(catalogue.filter(q => q.matiere === d.cle)).slice(0, d.quota);
+    questionsTechnique.push(...lot);
+  });
+
+  // 2. Culture générale : tirage réparti entre les sources prévues par le plan
+  //    (AES, psychotechnique, actualité), afin qu'aucune source ne monopolise
+  //    le quota. La catégorie « culture_generale » complète si nécessaire.
+  const quotaCulture = plan.quotas.cultureGenerale;
+  const sources = (plan.sourcesCultureGenerale || []).slice();
+  const reservoirs = new Map();
+  sources.forEach(categorie => {
+    reservoirs.set(categorie, melangerQuestions(catalogue.filter(q => q.categorie === categorie)));
+  });
+
+  const questionsCulture = [];
+  let tour = 0;
+  while (questionsCulture.length < quotaCulture && tour < 1000) {
+    let pioche = false;
+    for (const categorie of sources) {
+      if (questionsCulture.length >= quotaCulture) break;
+      const reservoir = reservoirs.get(categorie);
+      if (reservoir && reservoir.length > tour) {
+        questionsCulture.push(reservoir[tour]);
+        pioche = true;
+      }
+    }
+    if (!pioche) break;
+    tour++;
+  }
+
+  if (questionsCulture.length < quotaCulture) {
+    const complement = melangerQuestions(catalogue.filter(q => q.categorie === 'culture_generale'));
+    questionsCulture.push(...complement);
+  }
+  if (questionsCulture.length < quotaCulture) {
+    throw new Error(`Culture générale insuffisante : ${questionsCulture.length} question(s) pour ${quotaCulture} attendues.`);
+  }
+
+  return [...melangerQuestions(questionsTechnique), ...melangerQuestions(questionsCulture.slice(0, quotaCulture))];
+}
+
 async function demarrerQuiz(configuration) {
-  const { mode, matiere, quantite, dureeMinutes, estEntrainement, utiliserLeitner } = configuration;
+  const { mode, matiere, quantite, dureeMinutes, estEntrainement, utiliserLeitner, specialiteId } = configuration;
 
   let questionsSelectionnees;
   try {
-    questionsSelectionnees = mode === 'standard'
-      ? await selectionnerQuestionsStandard()
-      : await selectionnerQuestions({ matiere, quantite, utiliserLeitner });
+    if (mode === 'standard') {
+      questionsSelectionnees = await selectionnerQuestionsStandard();
+    } else if (mode === 'specialite') {
+      questionsSelectionnees = await selectionnerQuestionsConcoursSpecialite(specialiteId);
+    } else {
+      questionsSelectionnees = await selectionnerQuestions({ matiere, quantite, utiliserLeitner });
+    }
   } catch (err) {
     console.error("Erreur de sélection du quiz :", err);
     alert(err.message || "Impossible de préparer ce quiz.");
@@ -1252,7 +1433,9 @@ async function demarrerQuiz(configuration) {
 
   sessionActuelle = {
     mode,
-    matiere: matiere || 'Mixte',
+    matiere: matiere || (mode === 'specialite'
+      ? (window.DUC_CONSTANTS?.CONCOURS_SPECIALITES?.[specialiteId]?.nom || 'Concours de spécialité')
+      : 'Mixte'),
     questions: questionsSelectionnees,
     indexActuel: 0,
     reponsesUtilisateur: {},
@@ -1618,6 +1801,21 @@ document.getElementById('btn-mode-standard').addEventListener('click', () => {
   demarrerQuiz({ mode: 'standard', quantite: 60, dureeMinutes: 60, estEntrainement: false, utiliserLeitner: false });
 });
 
+const boutonConcoursSpecialite = document.getElementById('btn-concours-specialite-energie');
+if (boutonConcoursSpecialite) {
+  boutonConcoursSpecialite.addEventListener('click', () => {
+    const plan = window.DUC_CONSTANTS?.CONCOURS_SPECIALITES?.ingenieur_application_energie;
+    demarrerQuiz({
+      mode: 'specialite',
+      specialiteId: 'ingenieur_application_energie',
+      quantite: plan?.totalQuestions || 60,
+      dureeMinutes: plan?.dureeMinutes || 60,
+      estEntrainement: false,
+      utiliserLeitner: false
+    });
+  });
+}
+
 document.getElementById('btn-mode-unidisciplinaire').addEventListener('click', () => {
   const selectMatiereUni = document.getElementById('select-matiere-unidisciplinaire');
   const matiere = selectMatiereUni ? selectMatiereUni.value : null;
@@ -1690,9 +1888,9 @@ document.getElementById('btn-retour-dashboard-admin').addEventListener('click', 
 // INITIALISATION AU DÉMARRAGE
 window.addEventListener('DOMContentLoaded', async () => {
   initialiserNavigationDashboard();
-  afficherDomainesSpecialite();
   mettreAJourStatutReseau();
   await initialiserCatalogueQuestions();
+  await afficherDomainesSpecialite();
   await mettreAJourDashboard();
   await verifierLienRecuperationAuRetour();
   if (!retourRecuperationDetecte && elModalResetPassword.classList.contains('cache')) {

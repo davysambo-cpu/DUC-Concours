@@ -24118,5 +24118,577 @@
     "version": 1,
     "date_creation": "2026-11-22",
     "date_derniere_modification": "2026-11-22"
+  },
+  {
+    "id": "IAE-ELEC-001",
+    "matiere": "electrotechnique",
+    "categorie": "specialite",
+    "type": "single",
+    "question": "Une résistance de 47 Ω est parcourue par un courant continu de 2 A. Quelle est la tension à ses bornes ?",
+    "options": [
+      "94 V",
+      "23,5 V",
+      "188 V",
+      "49 V"
+    ],
+    "reponses_correctes": "WzBd",
+    "explication": "TGEgbG9pIGQnT2htIGRvbm5lIFUgPSBSIMOXIEkuIE9uIG9idGllbnQgZG9uYyBVID0gNDcgw5cgMiA9IDk0IFYuIEF0dGVudGlvbiDDoCBuZSBwYXMgaW52ZXJzZXIgbGEgcmVsYXRpb24gOiA0NyAvIDIgPSAyMyw1IFYgY29ycmVzcG9uZHJhaXQgw6AgdW5lIHLDqXNpc3RhbmNlIGNhbGN1bMOpZSDDoCBwYXJ0aXIgZGUgVSBldCBJLg==",
+    "version": 1,
+    "date_creation": "2026-12-23",
+    "date_derniere_modification": "2026-12-23",
+    "theme": "Lois fondamentales",
+    "difficulte": "facile",
+    "references": [
+      {
+        "titre": "L'énergie électrique — chapitre de cours STI2D",
+        "organisme_ou_auteur": "STI2D (ressources pédagogiques de physique-chimie)",
+        "url": "https://sti2d.ecolelamache.org/ressources/EE/premiere/cours/nrj_elec_part1_eleves.pdf",
+        "date_consultation": "2026-10-13"
+      }
+    ]
+  },
+  {
+    "id": "IAE-ELEC-002",
+    "matiere": "electrotechnique",
+    "categorie": "specialite",
+    "type": "single",
+    "question": "Un moteur électrique absorbe une puissance de 5 kW pendant 4 heures de fonctionnement continu. Quelle énergie a-t-il consommée ?",
+    "options": [
+      "20 kWh, soit 7,2 MJ",
+      "20 kWh, soit 72 MJ",
+      "5 kWh, soit 18 MJ",
+      "200 kWh, soit 720 MJ"
+    ],
+    "reponses_correctes": "WzFd",
+    "explication": "TCfDqW5lcmdpZSBjb25zb21tw6llIHZhdXQgVyA9IFAgw5cgdCwgc29pdCA1IGtXIMOXIDQgaCA9IDIwIGtXaC4gQ29tbWUgMSBrV2ggPSAzLDYgTUosIG9uIG9idGllbnQgMjAgw5cgMyw2ID0gNzIgTUouIEMnZXN0IGNldHRlIMOpbmVyZ2llIGVuIGtXaCBxdWkgZXN0IGZhY3R1csOpZSBwYXIgbGUgY29tcHRldXIu",
+    "version": 1,
+    "date_creation": "2026-12-23",
+    "date_derniere_modification": "2026-12-23",
+    "theme": "Énergie et puissance",
+    "difficulte": "facile",
+    "references": [
+      {
+        "titre": "L'énergie électrique — chapitre de cours STI2D",
+        "organisme_ou_auteur": "STI2D (ressources pédagogiques de physique-chimie)",
+        "url": "https://sti2d.ecolelamache.org/ressources/EE/premiere/cours/nrj_elec_part1_eleves.pdf",
+        "date_consultation": "2026-10-13"
+      }
+    ]
+  },
+  {
+    "id": "IAE-ELEC-003",
+    "matiere": "electrotechnique",
+    "categorie": "specialite",
+    "type": "single",
+    "question": "Un récepteur triphasé équilibré est alimenté par 400 V entre phases, avec un courant de ligne de 10 A et un facteur de puissance de 0,8. Quelle est la puissance active absorbée ?",
+    "options": [
+      "3,20 kW",
+      "6,93 kW",
+      "5,54 kW",
+      "2,77 kW"
+    ],
+    "reponses_correctes": "WzJd",
+    "explication": "RW4gdHJpcGhhc8OpIMOpcXVpbGlicsOpLCBQID0g4oiaMyDDlyBVIMOXIEkgw5cgY29zIM+GID0gMSw3MzIgw5cgNDAwIMOXIDEwIMOXIDAsOCDiiYggNSA1NDMgVywgc29pdCA1LDU0IGtXLiBPdWJsaWVyIGxlIGZhY3RldXIg4oiaMyBjb25kdWl0IMOgIDMsMiBrVywgZXQgb3VibGllciBsZSBjb3Mgz4Ygw6AgNiw5MyBrVy4=",
+    "version": 1,
+    "date_creation": "2026-12-23",
+    "date_derniere_modification": "2026-12-23",
+    "theme": "Puissances en triphasé",
+    "difficulte": "intermediaire",
+    "references": [
+      {
+        "titre": "L'énergie électrique — chapitre de cours STI2D",
+        "organisme_ou_auteur": "STI2D (ressources pédagogiques de physique-chimie)",
+        "url": "https://sti2d.ecolelamache.org/ressources/EE/premiere/cours/nrj_elec_part1_eleves.pdf",
+        "date_consultation": "2026-10-13"
+      }
+    ]
+  },
+  {
+    "id": "IAE-ELEC-004",
+    "matiere": "electrotechnique",
+    "categorie": "specialite",
+    "type": "single",
+    "question": "Un moteur asynchrone triphasé fonctionne sur un réseau 50 Hz et possède 4 pôles. Quelle est sa vitesse de synchronisme ?",
+    "options": [
+      "3 000 tr/min",
+      "750 tr/min",
+      "1 000 tr/min",
+      "1 500 tr/min"
+    ],
+    "reponses_correctes": "WzNd",
+    "explication": "TGEgdml0ZXNzZSBkZSBzeW5jaHJvbmlzbWUgdmF1dCBucyA9IDYwIMOXIGYgLyBwLCBvw7kgcCBlc3QgbGUgbm9tYnJlIGRlIHBhaXJlcyBkZSBww7RsZXMuIFVuIG1vdGV1ciDCqyA0IHDDtGxlcyDCuyBjb21wdGUgMiBwYWlyZXMgZGUgcMO0bGVzIDogbnMgPSA2MCDDlyA1MCAvIDIgPSAxIDUwMCB0ci9taW4uIEF0dGVudGlvbiDDoCBuZSBwYXMgY29uZm9uZHJlIGxlIG5vbWJyZSBkZSBww7RsZXMgZXQgbGUgbm9tYnJlIGRlIHBhaXJlcyBkZSBww7RsZXMu",
+    "version": 1,
+    "date_creation": "2026-12-23",
+    "date_derniere_modification": "2026-12-23",
+    "theme": "Machines électriques",
+    "difficulte": "facile",
+    "references": [
+      {
+        "titre": "Les moteurs électriques… pour mieux les piloter et les protéger",
+        "organisme_ou_auteur": "eduscol (Réseau national d'information sur les usages numériques de l'éducation)",
+        "url": "https://sti.eduscol.education.fr/sites/eduscol.education.fr.sti/files/ressources/techniques/690/690-ct207-moteurs-elec.pdf",
+        "date_consultation": "2026-10-13"
+      }
+    ]
+  },
+  {
+    "id": "IAE-ELEC-005",
+    "matiere": "electrotechnique",
+    "categorie": "specialite",
+    "type": "single",
+    "question": "Un moteur asynchrone 4 pôles alimenté sur 50 Hz tourne à 1 440 tr/min en charge nominale. Quel est son glissement ?",
+    "options": [
+      "2,5 %",
+      "4 %",
+      "6 %",
+      "96 %"
+    ],
+    "reponses_correctes": "WzFd",
+    "explication": "TGEgdml0ZXNzZSBkZSBzeW5jaHJvbmlzbWUgZXN0IGRlIDEgNTAwIHRyL21pbi4gTGUgZ2xpc3NlbWVudCB2YXV0IGcgPSAobnMg4oiSIG4pIC8gbnMgPSAoMSA1MDAg4oiSIDEgNDQwKSAvIDEgNTAwID0gMCwwNCwgc29pdCA0ICUuIExlIGdsaXNzZW1lbnQgYXVnbWVudGUgYXZlYyBsYSBjaGFyZ2UgZXQgdmF1dCAxMDAgJSBhdSBkw6ltYXJyYWdlLg==",
+    "version": 1,
+    "date_creation": "2026-12-23",
+    "date_derniere_modification": "2026-12-23",
+    "theme": "Machines électriques",
+    "difficulte": "intermediaire",
+    "references": [
+      {
+        "titre": "Les moteurs électriques… pour mieux les piloter et les protéger",
+        "organisme_ou_auteur": "eduscol (Réseau national d'information sur les usages numériques de l'éducation)",
+        "url": "https://sti.eduscol.education.fr/sites/eduscol.education.fr.sti/files/ressources/techniques/690/690-ct207-moteurs-elec.pdf",
+        "date_consultation": "2026-10-13"
+      }
+    ]
+  },
+  {
+    "id": "IAE-ELEC-006",
+    "matiere": "electrotechnique",
+    "categorie": "specialite",
+    "type": "single",
+    "question": "Trois récepteurs identiques sont couplés en triangle sur un réseau triphasé 400 V. Si chaque branche du triangle est parcourue par un courant de 10 A, quel est le courant dans la ligne d'alimentation ?",
+    "options": [
+      "√3 × 10 A, soit environ 17,3 A",
+      "10 A",
+      "30 A",
+      "10 / √3 A, soit environ 5,8 A"
+    ],
+    "reponses_correctes": "WzBd",
+    "explication": "RW4gY291cGxhZ2UgdHJpYW5nbGUsIGxlIGNvdXJhbnQgZGUgbGlnbmUgZXN0IOKImjMgZm9pcyBsZSBjb3VyYW50IGRlIHBoYXNlIDogSeKEkyA9IOKImjMgw5cgMTAg4omIIDE3LDMgQS4gRW4gY291cGxhZ2Ugw6l0b2lsZSwgYXUgY29udHJhaXJlLCBsZSBjb3VyYW50IGRlIGxpZ25lIGVzdCDDqWdhbCBhdSBjb3VyYW50IGRlIHBoYXNlLg==",
+    "version": 1,
+    "date_creation": "2026-12-23",
+    "date_derniere_modification": "2026-12-23",
+    "theme": "Réseaux triphasés",
+    "difficulte": "intermediaire",
+    "references": [
+      {
+        "titre": "L'énergie électrique — chapitre de cours STI2D",
+        "organisme_ou_auteur": "STI2D (ressources pédagogiques de physique-chimie)",
+        "url": "https://sti2d.ecolelamache.org/ressources/EE/premiere/cours/nrj_elec_part1_eleves.pdf",
+        "date_consultation": "2026-10-13"
+      }
+    ]
+  },
+  {
+    "id": "IAE-ELEC-007",
+    "matiere": "electrotechnique",
+    "categorie": "specialite",
+    "type": "single",
+    "question": "Trois récepteurs identiques sont couplés en étoile sur un réseau triphasé 400 V entre phases. Quelle tension est appliquée à chaque récepteur ?",
+    "options": [
+      "400 V",
+      "800 V",
+      "230 V",
+      "120 V"
+    ],
+    "reponses_correctes": "WzJd",
+    "explication": "RW4gw6l0b2lsZSwgY2hhcXVlIHLDqWNlcHRldXIgZXN0IHNvdW1pcyDDoCBsYSB0ZW5zaW9uIHNpbXBsZSwgc29pdCBWID0gVSAvIOKImjMgPSA0MDAgLyAxLDczMiDiiYggMjMxIFYsIHZhbGV1ciBjb252ZW50aW9ubmVsbGUgZGUgMjMwIFYuIEVuIHRyaWFuZ2xlLCBjaGFxdWUgcsOpY2VwdGV1ciByZWNldnJhaXQgYXUgY29udHJhaXJlIGxlcyA0MDAgViBlbnRyZSBwaGFzZXMu",
+    "version": 1,
+    "date_creation": "2026-12-23",
+    "date_derniere_modification": "2026-12-23",
+    "theme": "Réseaux triphasés",
+    "difficulte": "intermediaire",
+    "references": [
+      {
+        "titre": "L'énergie électrique — chapitre de cours STI2D",
+        "organisme_ou_auteur": "STI2D (ressources pédagogiques de physique-chimie)",
+        "url": "https://sti2d.ecolelamache.org/ressources/EE/premiere/cours/nrj_elec_part1_eleves.pdf",
+        "date_consultation": "2026-10-13"
+      }
+    ]
+  },
+  {
+    "id": "IAE-ELEC-008",
+    "matiere": "electrotechnique",
+    "categorie": "specialite",
+    "type": "single",
+    "question": "Un atelier triphasé absorbe une puissance active de 20 kW pour une puissance apparente de 25 kVA. Quel est son facteur de puissance ?",
+    "options": [
+      "0,50",
+      "1,25",
+      "0,20",
+      "0,80"
+    ],
+    "reponses_correctes": "WzNd",
+    "explication": "TGUgZmFjdGV1ciBkZSBwdWlzc2FuY2UgdmF1dCBjb3Mgz4YgPSBQIC8gUyA9IDIwIC8gMjUgPSAwLDgwLiBVbiBjb3Mgz4YgZmFpYmxlIGZhaXQgY2lyY3VsZXIgdW4gY291cmFudCBpbnV0aWxlbWVudCBpbXBvcnRhbnQgcG91ciB1bmUgbcOqbWUgcHVpc3NhbmNlIHV0aWxlLCBjZSBxdWkgc3VyY2hhcmdlIGxlcyBjw6JibGVzIGV0IHBlbmFsaXNlIGwnYWJvbm5lbWVudC4=",
+    "version": 1,
+    "date_creation": "2026-12-23",
+    "date_derniere_modification": "2026-12-23",
+    "theme": "Facteur de puissance",
+    "difficulte": "facile",
+    "references": [
+      {
+        "titre": "L'énergie électrique — chapitre de cours STI2D",
+        "organisme_ou_auteur": "STI2D (ressources pédagogiques de physique-chimie)",
+        "url": "https://sti2d.ecolelamache.org/ressources/EE/premiere/cours/nrj_elec_part1_eleves.pdf",
+        "date_consultation": "2026-10-13"
+      }
+    ]
+  },
+  {
+    "id": "IAE-ELEC-009",
+    "matiere": "electrotechnique",
+    "categorie": "specialite",
+    "type": "single",
+    "question": "Un condensateur de 100 µF est chargé sous une tension de 230 V. Quelle énergie stocke-t-il ?",
+    "options": [
+      "2,6 mJ",
+      "2,6 J",
+      "52,9 J",
+      "5,3 J"
+    ],
+    "reponses_correctes": "WzFd",
+    "explication": "TCfDqW5lcmdpZSBzdG9ja8OpZSB2YXV0IEUgPSDCvSDDlyBDIMOXIFXCsi4gT24gb2J0aWVudCAwLDUgw5cgMTAwIMOXIDEw4oG74oG2IMOXIDIzMMKyIOKJiCAyIDY0NSBKLCBzb2l0IGVudmlyb24gMiw2IEouIEwnw6luZXJnaWUgdmFyaWUgY29tbWUgbGUgY2FycsOpIGRlIGxhIHRlbnNpb24gOiBkb3VibGVyIFUgbXVsdGlwbGllIEUgcGFyIHF1YXRyZS4=",
+    "version": 1,
+    "date_creation": "2026-12-23",
+    "date_derniere_modification": "2026-12-23",
+    "theme": "Stockage d'énergie",
+    "difficulte": "intermediaire",
+    "references": [
+      {
+        "titre": "Électrocinétique — chapitre 2 : condensateurs et bobines",
+        "organisme_ou_auteur": "Cours de physique-chimie (mmelzani.fr)",
+        "url": "http://www.mmelzani.fr/documents/2025/electronique/chap2_condensateur_bobine.pdf",
+        "date_consultation": "2026-10-13"
+      }
+    ]
+  },
+  {
+    "id": "IAE-ELEC-010",
+    "matiere": "electrotechnique",
+    "categorie": "specialite",
+    "type": "single",
+    "question": "Un circuit alternatif monophasé possède une résistance de 30 Ω et une réactance inductive de 40 Ω en série. Quelle est l'impédance de ce circuit ?",
+    "options": [
+      "50 Ω",
+      "70 Ω",
+      "35 Ω",
+      "25 Ω"
+    ],
+    "reponses_correctes": "WzBd",
+    "explication": "TCdpbXDDqWRhbmNlIHZhdXQgWiA9IOKImihSwrIgKyBYwrIpID0g4oiaKDMwwrIgKyA0MMKyKSA9IOKImjIgNTAwID0gNTAgzqkuIExhIHLDqXNpc3RhbmNlIGV0IGxhIHLDqWFjdGFuY2UgbmUgcydhZGRpdGlvbm5lbnQgcGFzIGFsZ8OpYnJpcXVlbWVudCA6IGxlIHLDqXN1bHRhdCA3MCDOqSBjb3JyZXNwb25kIMOgIHVuZSBhZGRpdGlvbiBlcnJvbsOpZS4=",
+    "version": 1,
+    "date_creation": "2026-12-23",
+    "date_derniere_modification": "2026-12-23",
+    "theme": "Courants alternatifs",
+    "difficulte": "intermediaire",
+    "references": [
+      {
+        "titre": "L'énergie électrique — chapitre de cours STI2D",
+        "organisme_ou_auteur": "STI2D (ressources pédagogiques de physique-chimie)",
+        "url": "https://sti2d.ecolelamache.org/ressources/EE/premiere/cours/nrj_elec_part1_eleves.pdf",
+        "date_consultation": "2026-10-13"
+      }
+    ]
+  },
+  {
+    "id": "IAE-ELEC-011",
+    "matiere": "electrotechnique",
+    "categorie": "specialite",
+    "type": "single",
+    "question": "Quel appareil assure, à lui seul, la protection d'une installation contre les surcharges de courant et les courts-circuits ?",
+    "options": [
+      "Un fusible",
+      "Un disjoncteur différentiel 30 mA",
+      "Un disjoncteur de branchement",
+      "Un contacteur"
+    ],
+    "reponses_correctes": "WzJd",
+    "explication": "TGUgZGlzam9uY3RldXIgZGUgYnJhbmNoZW1lbnQgcHJvdMOoZ2UgbGVzIGNvbmR1Y3RldXJzIGRlIGwnaW5zdGFsbGF0aW9uIDogYWN0aW9uIHRoZXJtaXF1ZSBjb250cmUgbGVzIHN1cmNoYXJnZXMsIGFjdGlvbiBtYWduw6l0aXF1ZSBjb250cmUgbGVzIGNvdXJ0cy1jaXJjdWl0cy4gTGUgZnVzaWJsZSByZW1wbGl0IHVuIHLDtGxlIGNvbXBhcmFibGUgbWFpcyBzZSBzYWNyaWZpZSDDoCBsYSBjb3VwdXJlIDsgbGUgZGlzam9uY3RldXIgZGlmZsOpcmVudGllbCBwcm90w6hnZSBsZXMgcGVyc29ubmVzIDsgbGUgY29udGFjdGV1ciBhc3N1cmUgbGEgY29tbWFuZGUsIHBhcyBsYSBwcm90ZWN0aW9uIGNvbnRyZSBsZXMgY291cnRzLWNpcmN1aXRzLg==",
+    "version": 1,
+    "date_creation": "2026-12-23",
+    "date_derniere_modification": "2026-12-23",
+    "theme": "Protection des installations",
+    "difficulte": "facile",
+    "references": [
+      {
+        "titre": "Guide de l'installation électrique 2010, chapitre E : protection contre les contacts directs et indirects",
+        "organisme_ou_auteur": "Schneider Electric",
+        "url": "https://fr.electrical-installation.org/frw/images/4/4f/GIE_chap_E-2010_1.pdf",
+        "date_consultation": "2026-10-13"
+      },
+      {
+        "titre": "CEI 60364-1:2025-09 — Installations électriques à basse tension, partie 1 : principes fondamentaux",
+        "organisme_ou_auteur": "Commission électrotechnique internationale (CEI/IEC)",
+        "url": "https://webstore.ansi.org/preview-pages/IEC/preview_iec60364-1%7Bed6.0%7Db.pdf",
+        "date_consultation": "2026-10-13"
+      }
+    ]
+  },
+  {
+    "id": "IAE-ELEC-012",
+    "matiere": "electrotechnique",
+    "categorie": "specialite",
+    "type": "single",
+    "question": "Un disjoncteur différentiel 30 mA est installé en tête d'un circuit de prises. Quelle est sa fonction exacte ?",
+    "options": [
+      "Couper le circuit en cas de court-circuit entre deux phases",
+      "Assurer une protection supplémentaire des personnes contre le contact direct et indirect",
+      "Protéger les câbles contre les surcharges de courant",
+      "Mesurer la puissance réactive facturée par le distributeur"
+    ],
+    "reponses_correctes": "WzFd",
+    "explication": "TGUgZGlmZsOpcmVudGllbCBjb21wYXJlIGxlIGNvdXJhbnQgZW50cmFudCBhdSBjb3VyYW50IHNvcnRhbnQgOiB0b3V0ZSBmdWl0ZSB2ZXJzIGxhIHRlcnJlIGxlIGZhaXQgZMOpY2xlbmNoZXIuIFNlbG9uIGxhIENFSSA2MDM2NC00LTQxLCBpbCBhcHBvcnRlIHVuZSBwcm90ZWN0aW9uIHN1cHBsw6ltZW50YWlyZSBkZXMgcGVyc29ubmVzLCBtYWlzIGlsIG5lIHJlbXBsYWNlIG5pIGxhIG1pc2Ugw6AgbGEgdGVycmUgbmkgbGEgcHJvdGVjdGlvbiBkZSBiYXNlLCBldCBpbCBuZSBwcm90w6hnZSBwYXMgbGVzIGNvbmR1Y3RldXJzIGNvbnRyZSBsZXMgc3VyY2hhcmdlcy4=",
+    "version": 1,
+    "date_creation": "2026-12-23",
+    "date_derniere_modification": "2026-12-23",
+    "theme": "Protection des personnes",
+    "difficulte": "intermediaire",
+    "references": [
+      {
+        "titre": "Guide de l'installation électrique 2010, chapitre E : protection contre les contacts directs et indirects",
+        "organisme_ou_auteur": "Schneider Electric",
+        "url": "https://fr.electrical-installation.org/frw/images/4/4f/GIE_chap_E-2010_1.pdf",
+        "date_consultation": "2026-10-13"
+      },
+      {
+        "titre": "Technical guide : protection against earth faults with residual current devices",
+        "organisme_ou_auteur": "ABB",
+        "url": "https://library.e.abb.com/public/9f0e99de3bc740288bc41ab95667f72f/RCD%20Technical%20Guide%20EN.pdf",
+        "date_consultation": "2026-10-13"
+      }
+    ]
+  },
+  {
+    "id": "IAE-ELEC-013",
+    "matiere": "electrotechnique",
+    "categorie": "specialite",
+    "type": "single",
+    "question": "Un transformateur idéal abaisse une tension de 230 V vers 24 V. Si le courant primaire est de 2 A, quel est le courant secondaire ?",
+    "options": [
+      "0,21 A",
+      "2,1 A",
+      "9,6 A",
+      "19,2 A"
+    ],
+    "reponses_correctes": "WzNd",
+    "explication": "VW4gdHJhbnNmb3JtYXRldXIgY29uc2VydmUgbGEgcHVpc3NhbmNlIDogVTEgw5cgSTEgPSBVMiDDlyBJMi4gT24gb2J0aWVudCBkb25jIEkyID0gMiDDlyAyMzAgLyAyNCDiiYggMTksMiBBLiBMZSBjb3VyYW50IGF1Z21lbnRlIHF1YW5kIGxhIHRlbnNpb24gZGltaW51ZSwgZGFucyBsYSBsaW1pdGUgZHUgcmVuZGVtZW50IGRlIGxhIG1hY2hpbmUu",
+    "version": 1,
+    "date_creation": "2026-12-23",
+    "date_derniere_modification": "2026-12-23",
+    "theme": "Transformateurs",
+    "difficulte": "intermediaire",
+    "references": [
+      {
+        "titre": "CEI 60076-1 — Transformateurs de puissance, partie 1 : généralités",
+        "organisme_ou_auteur": "Commission électrotechnique internationale (CEI/IEC)",
+        "url": "https://vdocuments.net/iec-60076-1-power-transformers-general.html",
+        "date_consultation": "2026-10-13"
+      }
+    ]
+  },
+  {
+    "id": "IAE-ELEC-014",
+    "matiere": "electrotechnique",
+    "categorie": "specialite",
+    "type": "single",
+    "question": "Pour mesurer le rapport de transformation d'un transformateur, dans quelles conditions doit-on placer la machine ?",
+    "options": [
+      "À vide, secondaire non chargé",
+      "En charge nominale",
+      "Secondaire court-circuité",
+      "Secondaire alimenté en courant continu"
+    ],
+    "reponses_correctes": "WzBd",
+    "explication": "TGUgcmFwcG9ydCBkZSB0cmFuc2Zvcm1hdGlvbiBrID0gVTIgLyBVMSAow6lnYWwgw6AgTjIgLyBOMSkgc2UgbWVzdXJlIMOgIHZpZGUsIHNlY29uZGFpcmUgbm9uIGNoYXJnw6ksIGFmaW4gZCfDqXZpdGVyIGwnZXJyZXVyIGR1ZSDDoCBsYSBjaHV0ZSBkZSB0ZW5zaW9uIGludGVybmUgZHUgdHJhbnNmb3JtYXRldXIgZW4gY2hhcmdlLiBMYSBtZXN1cmUgZHUgcmFwcG9ydCBmYWl0IHBhcnRpZSBkZXMgZXNzYWlzIGluZGl2aWR1ZWxzIGTDqWNyaXRzIHBhciBsYSBub3JtZSBDRUkgNjAwNzYtMS4=",
+    "version": 1,
+    "date_creation": "2026-12-23",
+    "date_derniere_modification": "2026-12-23",
+    "theme": "Transformateurs",
+    "difficulte": "avancee",
+    "references": [
+      {
+        "titre": "CEI 60076-1 — Transformateurs de puissance, partie 1 : généralités",
+        "organisme_ou_auteur": "Commission électrotechnique internationale (CEI/IEC)",
+        "url": "https://vdocuments.net/iec-60076-1-power-transformers-general.html",
+        "date_consultation": "2026-10-13"
+      }
+    ]
+  },
+  {
+    "id": "IAE-ELEC-015",
+    "matiere": "electrotechnique",
+    "categorie": "specialite",
+    "type": "single",
+    "question": "Un fil de cuivre de 100 m et de section 2 mm² a une résistance de 0,85 Ω à 20 °C. Quelle est la résistance d'un fil de même nature, de même section, mais de 50 m ?",
+    "options": [
+      "1,70 Ω",
+      "0,17 Ω",
+      "0,43 Ω",
+      "0,85 Ω"
+    ],
+    "reponses_correctes": "WzJd",
+    "explication": "w4AgdGVtcMOpcmF0dXJlIGV0IHNlY3Rpb24gaWRlbnRpcXVlcywgbGEgcsOpc2lzdGFuY2UgZXN0IHByb3BvcnRpb25uZWxsZSDDoCBsYSBsb25ndWV1ciAoUiA9IM+BIMOXIEwgLyBTKS4gT24gb2J0aWVudCBkb25jIFIgPSA1MCAvIDEwMCDDlyAwLDg1ID0gMCw0MjUgzqksIHNvaXQgZW52aXJvbiAwLDQzIM6pLg==",
+    "version": 1,
+    "date_creation": "2026-12-23",
+    "date_derniere_modification": "2026-12-23",
+    "theme": "Conducteurs et résistivité",
+    "difficulte": "intermediaire",
+    "references": [
+      {
+        "titre": "L'énergie électrique — chapitre de cours STI2D",
+        "organisme_ou_auteur": "STI2D (ressources pédagogiques de physique-chimie)",
+        "url": "https://sti2d.ecolelamache.org/ressources/EE/premiere/cours/nrj_elec_part1_eleves.pdf",
+        "date_consultation": "2026-10-13"
+      }
+    ]
+  },
+  {
+    "id": "IAE-ELEC-016",
+    "matiere": "electrotechnique",
+    "categorie": "specialite",
+    "type": "single",
+    "question": "Dans un tableau électrique, deux dérivations transportant respectivement 12 A et 8 A convergent vers un même conducteur de départ. Quel courant circule dans ce conducteur ?",
+    "options": [
+      "4 A",
+      "96 A",
+      "10 A",
+      "20 A"
+    ],
+    "reponses_correctes": "WzNd",
+    "explication": "TGEgbG9pIGRlcyBuxZN1ZHMgZGUgS2lyY2hob2ZmIGltcG9zZSBxdWUgbGEgc29tbWUgZGVzIGNvdXJhbnRzIGVudHJhbnRzIHNvaXQgw6lnYWxlIMOgIGxhIHNvbW1lIGRlcyBjb3VyYW50cyBzb3J0YW50cy4gTGVzIGRldXggZMOpcml2YXRpb25zIHNlIGFkZGl0aW9ubmVudCBkb25jIDogSSA9IDEyICsgOCA9IDIwIEEuIFVuZSBkaWZmw6lyZW5jZSBkZSA0IEEgY29ycmVzcG9uZHJhaXQgw6AgdW4gY291cmFudCBkZSByZXRvdXIsIGNlIHF1aSBuJ2VzdCBwYXMgbGUgY2FzIGljaS4=",
+    "version": 1,
+    "date_creation": "2026-12-23",
+    "date_derniere_modification": "2026-12-23",
+    "theme": "Théorèmes de Kirchhoff",
+    "difficulte": "facile",
+    "references": [
+      {
+        "titre": "L'énergie électrique — chapitre de cours STI2D",
+        "organisme_ou_auteur": "STI2D (ressources pédagogiques de physique-chimie)",
+        "url": "https://sti2d.ecolelamache.org/ressources/EE/premiere/cours/nrj_elec_part1_eleves.pdf",
+        "date_consultation": "2026-10-13"
+      }
+    ]
+  },
+  {
+    "id": "IAE-ELEC-017",
+    "matiere": "electrotechnique",
+    "categorie": "specialite",
+    "type": "single",
+    "question": "Quel appareil mesure directement l'énergie active consommée par une installation et l'exprime en kilowattheures ?",
+    "options": [
+      "Un wattmètre",
+      "Un compteur d'énergie électrique",
+      "Un voltmètre",
+      "Un ohmmètre"
+    ],
+    "reponses_correctes": "WzFd",
+    "explication": "TGUgY29tcHRldXIgZCfDqW5lcmdpZSBlbnJlZ2lzdHJlIGwnw6luZXJnaWUgYWN0aXZlIGNvbnNvbW3DqWUgZXQgbGEgcmVzdGl0dWUgZW4ga2lsb3dhdHRoZXVyZXMsIHVuaXTDqSBkZSBmYWN0dXJhdGlvbi4gTGUgd2F0dG3DqHRyZSBtZXN1cmUgdW5lIHB1aXNzYW5jZSwgbGUgdm9sdG3DqHRyZSB1bmUgdGVuc2lvbiwgbCdvaG1tw6h0cmUgdW5lIHLDqXNpc3RhbmNlLg==",
+    "version": 1,
+    "date_creation": "2026-12-23",
+    "date_derniere_modification": "2026-12-23",
+    "theme": "Comptage de l'énergie",
+    "difficulte": "facile",
+    "references": [
+      {
+        "titre": "Guide de l'installation électrique 2010, chapitre E : protection contre les contacts directs et indirects",
+        "organisme_ou_auteur": "Schneider Electric",
+        "url": "https://fr.electrical-installation.org/frw/images/4/4f/GIE_chap_E-2010_1.pdf",
+        "date_consultation": "2026-10-13"
+      }
+    ]
+  },
+  {
+    "id": "IAE-ELEC-018",
+    "matiere": "electrotechnique",
+    "categorie": "specialite",
+    "type": "single",
+    "question": "Au moment du démarrage d'un moteur asynchrone, le rotor est immobile. Quel est le glissement de la machine ?",
+    "options": [
+      "0 %",
+      "50 %",
+      "100 %",
+      "Infini"
+    ],
+    "reponses_correctes": "WzJd",
+    "explication": "TGUgZ2xpc3NlbWVudCB2YXV0IGcgPSAobnMg4oiSIG4pIC8gbnMuIEF1IGTDqW1hcnJhZ2UsIG4gPSAwLCBkb25jIGcgPSAxLCBzb2l0IDEwMCAlLiBDJ2VzdCBjZXQgw6ljYXJ0IGVudHJlIGxlIGNoYW1wIHRvdXJuYW50IHN0YXRvcmlxdWUgZXQgbGUgcm90b3IgcXVpIHBlcm1ldCBsJ2luZHVjdGlvbiBkZXMgY291cmFudHMgcm90b3JpcXVlcywgZG9uYyBsYSBjcsOpYXRpb24gZHUgY291cGxlLg==",
+    "version": 1,
+    "date_creation": "2026-12-23",
+    "date_derniere_modification": "2026-12-23",
+    "theme": "Machines électriques",
+    "difficulte": "facile",
+    "references": [
+      {
+        "titre": "Les moteurs électriques… pour mieux les piloter et les protéger",
+        "organisme_ou_auteur": "eduscol (Réseau national d'information sur les usages numériques de l'éducation)",
+        "url": "https://sti.eduscol.education.fr/sites/eduscol.education.fr.sti/files/ressources/techniques/690/690-ct207-moteurs-elec.pdf",
+        "date_consultation": "2026-10-13"
+      }
+    ]
+  },
+  {
+    "id": "IAE-ELEC-019",
+    "matiere": "electrotechnique",
+    "categorie": "specialite",
+    "type": "single",
+    "question": "Quel est le rôle d'une liaison équipotentielle supplémentaire dans un local technique ?",
+    "options": [
+      "Mettre à la même potential les masses métalliques du local",
+      "Augmenter la tension de la ligne pour réduire les chutes de tension",
+      "Remplacer la mise à la terre de l'installation",
+      "Mesurer la qualité de l'énergie fournie par le distributeur"
+    ],
+    "reponses_correctes": "WzBd",
+    "explication": "TGEgbGlhaXNvbiDDqXF1aXBvdGVudGllbGxlIHN1cHBsw6ltZW50YWlyZSByZWxpZSBlbnRyZSBldXggbGVzIG1hc3NlcyBldCDDqWzDqW1lbnRzIGNvbmR1Y3RldXJzIHNpbXVsdGFuw6ltZW50IGFjY2Vzc2libGVzLCBwb3VyIHF1J2F1Y3VuZSB0ZW5zaW9uIGRhbmdlcmV1c2UgbidhcHBhcmFpc3NlIGVudHJlIGV1eCBlbiBjYXMgZGUgZMOpZmF1dC4gRWxsZSBuZSByZW1wbGFjZSBwYXMgbGEgbWlzZSDDoCBsYSB0ZXJyZSA6IGVsbGUgbGEgY29tcGzDqHRlLCDDoCBsJ8OpY2hlbGxlIGR1IGxvY2FsLg==",
+    "version": 1,
+    "date_creation": "2026-12-23",
+    "date_derniere_modification": "2026-12-23",
+    "theme": "Mise à la terre et équipotentialité",
+    "difficulte": "intermediaire",
+    "references": [
+      {
+        "titre": "Guide de l'installation électrique 2010, chapitre E : protection contre les contacts directs et indirects",
+        "organisme_ou_auteur": "Schneider Electric",
+        "url": "https://fr.electrical-installation.org/frw/images/4/4f/GIE_chap_E-2010_1.pdf",
+        "date_consultation": "2026-10-13"
+      }
+    ]
+  },
+  {
+    "id": "IAE-ELEC-020",
+    "matiere": "electrotechnique",
+    "categorie": "specialite",
+    "type": "single",
+    "question": "Un moteur asynchrone absorbe 12 kW sur le réseau et son rendement est de 85 %. Quelle puissance mécanique utile fournit-il sur son arbre ?",
+    "options": [
+      "14,12 kW",
+      "12,0 kW",
+      "9,5 kW",
+      "10,2 kW"
+    ],
+    "reponses_correctes": "WzNd",
+    "explication": "TGEgcHVpc3NhbmNlIHV0aWxlIGVzdCBsYSBwdWlzc2FuY2UgYWJzb3Jiw6llIG11bHRpcGxpw6llIHBhciBsZSByZW5kZW1lbnQgOiBQX3V0aWxlID0gMTIga1cgw5cgMCw4NSA9IDEwLDIga1cuIExlcyBwZXJ0ZXMgKGVmZmV0cyBKb3VsZSwgZnJvdHRlbWVudHMsIHBlcnRlcyBmZXIpIGFic29yYmVudCBsZSBjb21wbMOpbWVudCwgc29pdCAxLDgga1cu",
+    "version": 1,
+    "date_creation": "2026-12-23",
+    "date_derniere_modification": "2026-12-23",
+    "theme": "Machines électriques",
+    "difficulte": "intermediaire",
+    "references": [
+      {
+        "titre": "Les moteurs électriques… pour mieux les piloter et les protéger",
+        "organisme_ou_auteur": "eduscol (Réseau national d'information sur les usages numériques de l'éducation)",
+        "url": "https://sti.eduscol.education.fr/sites/eduscol.education.fr.sti/files/ressources/techniques/690/690-ct207-moteurs-elec.pdf",
+        "date_consultation": "2026-10-13"
+      }
+    ]
   }
 ]
