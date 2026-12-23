@@ -1,0 +1,11 @@
+# Dépendances Python de la chaîne de production de contenu.
+#
+# Toutes les dépendances sont déclarées ici : la chaîne doit être
+# reproductible sur une machine vierge, à partir du seul dépôt.
+#
+# `jsonschema` : validation des documents contre les JSON Schema normatifs.
+# `ftfy`       : réparation du mojibake (texte décodé deux fois en UTF-8).
+# `pytest`     : tests du pipeline de contenu.
+jsonschema>=4.20,<5
+ftfy>=6.2,<7
+pytest>=8.0,<10

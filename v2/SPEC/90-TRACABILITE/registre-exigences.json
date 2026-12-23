@@ -1,0 +1,4381 @@
+{
+  "version": 2,
+  "format_identifiant": "DUC-V2-###",
+  "nombre_exigences": 438,
+  "couches": {
+    "00-VISION": "Vision, périmètre, décisions, glossaire, conventions",
+    "10-ARBORESCENCE": "Arborescence cible du dépôt V2",
+    "20-MODELE-DONNEES": "Modèle de données, base locale, base cloud",
+    "30-FONCTIONNEL": "Comportements fonctionnels",
+    "40-INTERFACE": "Design system, composants, responsive, accessibilité",
+    "50-CONTENU": "Production et validation du contenu",
+    "60-TESTS": "Stratégie et plan de tests",
+    "70-DEPLOIEMENT": "Déploiement, CI, PWA, sécurité",
+    "90-TRACABILITE": "Registre canonique, traçabilité et recette"
+  },
+  "bandes": {
+    "00-VISION": [
+      1,
+      60
+    ],
+    "10-ARBORESCENCE": [
+      61,
+      90
+    ],
+    "20-MODELE-DONNEES": [
+      91,
+      250
+    ],
+    "30-FONCTIONNEL": [
+      251,
+      460
+    ],
+    "40-INTERFACE": [
+      461,
+      540
+    ],
+    "50-CONTENU": [
+      541,
+      620
+    ],
+    "60-TESTS": [
+      621,
+      660
+    ],
+    "70-DEPLOIEMENT": [
+      661,
+      720
+    ],
+    "90-TRACABILITE": [
+      721,
+      760
+    ]
+  },
+  "reserves": {
+    "00-VISION": [
+      43,
+      44,
+      45,
+      46,
+      47,
+      48,
+      49,
+      50,
+      51,
+      52,
+      53,
+      54,
+      55,
+      56,
+      57,
+      58,
+      59,
+      60
+    ],
+    "10-ARBORESCENCE": [
+      66,
+      67,
+      68,
+      69,
+      70,
+      71,
+      72,
+      73,
+      74,
+      75,
+      76,
+      77,
+      78,
+      79,
+      80,
+      81,
+      82,
+      83,
+      84,
+      85,
+      86,
+      87,
+      88,
+      89,
+      90
+    ],
+    "20-MODELE-DONNEES": [
+      208,
+      209,
+      210,
+      211,
+      212,
+      213,
+      214,
+      215,
+      216,
+      217,
+      218,
+      219,
+      220,
+      221,
+      222,
+      223,
+      224,
+      225,
+      226,
+      227,
+      228,
+      229,
+      230,
+      231,
+      232,
+      233,
+      234,
+      235,
+      236,
+      237,
+      238,
+      239,
+      240,
+      241,
+      242,
+      243,
+      244,
+      245,
+      246,
+      247,
+      248,
+      249,
+      250
+    ],
+    "30-FONCTIONNEL": [
+      413,
+      414,
+      415,
+      416,
+      417,
+      418,
+      419,
+      420,
+      421,
+      422,
+      423,
+      424,
+      425,
+      426,
+      427,
+      428,
+      429,
+      430,
+      431,
+      432,
+      433,
+      434,
+      435,
+      436,
+      437,
+      438,
+      439,
+      440,
+      441,
+      442,
+      443,
+      444,
+      445,
+      446,
+      447,
+      448,
+      449,
+      450,
+      451,
+      452,
+      453,
+      454,
+      455,
+      456,
+      457,
+      458,
+      459,
+      460
+    ],
+    "40-INTERFACE": [
+      502,
+      503,
+      504,
+      505,
+      506,
+      507,
+      508,
+      509,
+      510,
+      511,
+      512,
+      513,
+      514,
+      515,
+      516,
+      517,
+      518,
+      519,
+      520,
+      521,
+      522,
+      523,
+      524,
+      525,
+      526,
+      527,
+      528,
+      529,
+      530,
+      531,
+      532,
+      533,
+      534,
+      535,
+      536,
+      537,
+      538,
+      539,
+      540
+    ],
+    "50-CONTENU": [
+      578,
+      579,
+      580,
+      581,
+      582,
+      583,
+      584,
+      585,
+      586,
+      587,
+      588,
+      589,
+      590,
+      591,
+      592,
+      593,
+      594,
+      595,
+      596,
+      597,
+      598,
+      599,
+      600,
+      601,
+      602,
+      603,
+      604,
+      605,
+      606,
+      607,
+      608,
+      609,
+      610,
+      611,
+      612,
+      613,
+      614,
+      615,
+      616,
+      617,
+      618,
+      619,
+      620
+    ],
+    "60-TESTS": [
+      630,
+      631,
+      632,
+      633,
+      634,
+      635,
+      636,
+      637,
+      638,
+      639,
+      640,
+      641,
+      642,
+      643,
+      644,
+      645,
+      646,
+      647,
+      648,
+      649,
+      650,
+      651,
+      652,
+      653,
+      654,
+      655,
+      656,
+      657,
+      658,
+      659,
+      660
+    ],
+    "70-DEPLOIEMENT": [
+      681,
+      682,
+      683,
+      684,
+      685,
+      686,
+      687,
+      688,
+      689,
+      690,
+      691,
+      692,
+      693,
+      694,
+      695,
+      696,
+      697,
+      698,
+      699,
+      700,
+      701,
+      702,
+      703,
+      704,
+      705,
+      706,
+      707,
+      708,
+      709,
+      710,
+      711,
+      712,
+      713,
+      714,
+      715,
+      716,
+      717,
+      718,
+      719,
+      720
+    ],
+    "90-TRACABILITE": [
+      726,
+      727,
+      728,
+      729,
+      730,
+      731,
+      732,
+      733,
+      734,
+      735,
+      736,
+      737,
+      738,
+      739,
+      740,
+      741,
+      742,
+      743,
+      744,
+      745,
+      746,
+      747,
+      748,
+      749,
+      750,
+      751,
+      752,
+      753,
+      754,
+      755,
+      756,
+      757,
+      758,
+      759,
+      760
+    ]
+  },
+  "exigences": [
+    {
+      "id": "DUC-V2-001",
+      "couche": "00-VISION",
+      "fichier": "SPEC/00-VISION/03-decisions-architecturales.md",
+      "ligne": 28,
+      "enonce": "L'application DOUT fonctionner servie en statique, sans étape de build ni bundler. Les navigateurs ES2020+ sont la cible.",
+      "alias": []
+    },
+    {
+      "id": "DUC-V2-002",
+      "couche": "00-VISION",
+      "fichier": "SPEC/00-VISION/03-decisions-architecturales.md",
+      "ligne": 31,
+      "enonce": "Le nombre total de dépendances externes DOUT rester ≤ 4 (Dexie, Supabase JS, Chart.js, et une bibliothèque de test en développement).",
+      "alias": []
+    },
+    {
+      "id": "DUC-V2-003",
+      "couche": "00-VISION",
+      "fichier": "SPEC/00-VISION/03-decisions-architecturales.md",
+      "ligne": 51,
+      "enonce": "Le front DOIT être découpé en modules ES d'au plus 400 lignes chacun, un module par domaine fonctionnel.",
+      "alias": []
+    },
+    {
+      "id": "DUC-V2-004",
+      "couche": "00-VISION",
+      "fichier": "SPEC/00-VISION/03-decisions-architecturales.md",
+      "ligne": 54,
+      "enonce": "Aucun module ne doit accéder à `window` pour lire un élément du DOM : les éléments sont passés en paramètre ou exposés via un registre central typé.",
+      "alias": []
+    },
+    {
+      "id": "DUC-V2-005",
+      "couche": "00-VISION",
+      "fichier": "SPEC/00-VISION/03-decisions-architecturales.md",
+      "ligne": 76,
+      "enonce": "Le schéma JSON Schema est normatif. Toute divergence du schéma livré est un défaut.",
+      "alias": []
+    },
+    {
+      "id": "DUC-V2-006",
+      "couche": "00-VISION",
+      "fichier": "SPEC/00-VISION/03-decisions-architecturales.md",
+      "ligne": 79,
+      "enonce": "Un test DOUT valider l'intégralité du catalogue contre le schéma, sans exception.",
+      "alias": []
+    },
+    {
+      "id": "DUC-V2-007",
+      "couche": "00-VISION",
+      "fichier": "SPEC/00-VISION/03-decisions-architecturales.md",
+      "ligne": 101,
+      "enonce": "Une épreuve nouvelle doit pouvoir être ajoutée sans modifier le moteur de tirage.",
+      "alias": [
+        {
+          "fichier": "SPEC/20-MODELE-DONNEES/01-entites-et-liens.md",
+          "ligne": 164
+        },
+        {
+          "fichier": "SPEC/30-FONCTIONNEL/01-modes-et-epreuves.md",
+          "ligne": 212
+        }
+      ]
+    },
+    {
+      "id": "DUC-V2-008",
+      "couche": "00-VISION",
+      "fichier": "SPEC/00-VISION/03-decisions-architecturales.md",
+      "ligne": 104,
+      "enonce": "Le plan de composition d'une épreuve DOUT être validable par JSON Schema, et un plan invalide DOUT empêcher l'épreuve d'être proposée.",
+      "alias": [
+        {
+          "fichier": "SPEC/20-MODELE-DONNEES/01-entites-et-liens.md",
+          "ligne": 167
+        }
+      ]
+    },
+    {
+      "id": "DUC-V2-009",
+      "couche": "00-VISION",
+      "fichier": "SPEC/00-VISION/03-decisions-architecturales.md",
+      "ligne": 125,
+      "enonce": "Le mode hors-ligne DOUT couvrir l'intégralité des trois modes de révision et le parcours de spécialité.",
+      "alias": [
+        {
+          "fichier": "SPEC/20-MODELE-DONNEES/05-base-locale-dexie.md",
+          "ligne": 9
+        }
+      ]
+    },
+    {
+      "id": "DUC-V2-010",
+      "couche": "00-VISION",
+      "fichier": "SPEC/00-VISION/03-decisions-architecturales.md",
+      "ligne": 128,
+      "enonce": "Une action utilisateur DOUT être persistée localement avant toute tentative de synchronisation.",
+      "alias": [
+        {
+          "fichier": "SPEC/30-FONCTIONNEL/10-synchronisation-cloud.md",
+          "ligne": 22
+        }
+      ]
+    },
+    {
+      "id": "DUC-V2-011",
+      "couche": "00-VISION",
+      "fichier": "SPEC/00-VISION/03-decisions-architecturales.md",
+      "ligne": 148,
+      "enonce": "Un candidat non autorisé DOUT être refusé à la connexion, avec un message explicite.",
+      "alias": [
+        {
+          "fichier": "SPEC/20-MODELE-DONNEES/01-entites-et-liens.md",
+          "ligne": 251
+        },
+        {
+          "fichier": "SPEC/30-FONCTIONNEL/07-authentification-et-comptes.md",
+          "ligne": 53
+        },
+        {
+          "fichier": "SPEC/30-FONCTIONNEL/07-authentification-et-comptes.md",
+          "ligne": 82
+        }
+      ]
+    },
+    {
+      "id": "DUC-V2-012",
+      "couche": "00-VISION",
+      "fichier": "SPEC/00-VISION/03-decisions-architecturales.md",
+      "ligne": 151,
+      "enonce": "Un utilisateur non-admin DOUT être refusé à l'espace de gestion, côté client **et** côté base.",
+      "alias": [
+        {
+          "fichier": "SPEC/20-MODELE-DONNEES/01-entites-et-liens.md",
+          "ligne": 255
+        },
+        {
+          "fichier": "SPEC/30-FONCTIONNEL/07-authentification-et-comptes.md",
+          "ligne": 121
+        },
+        {
+          "fichier": "SPEC/30-FONCTIONNEL/07-authentification-et-comptes.md",
+          "ligne": 135
+        },
+        {
+          "fichier": "SPEC/30-FONCTIONNEL/09-signalements-et-suivi.md",
+          "ligne": 127
+        }
+      ]
+    },
+    {
+      "id": "DUC-V2-013",
+      "couche": "00-VISION",
+      "fichier": "SPEC/00-VISION/03-decisions-architecturales.md",
+      "ligne": 172,
+      "enonce": "Le catalogue livré DOUT contenir exactement 1 360 questions issues de la migration, chacune traçable vers son identifiant V1.",
+      "alias": [
+        {
+          "fichier": "SPEC/20-MODELE-DONNEES/07-taxonomie-et-migration.md",
+          "ligne": 310
+        }
+      ]
+    },
+    {
+      "id": "DUC-V2-014",
+      "couche": "00-VISION",
+      "fichier": "SPEC/00-VISION/03-decisions-architecturales.md",
+      "ligne": 176,
+      "enonce": "Le manifeste du catalogue DOUT porter une version sémantique et une empreinte par domaine.",
+      "alias": [
+        {
+          "fichier": "SPEC/20-MODELE-DONNEES/09-catalogue-et-manifeste.md",
+          "ligne": 110
+        }
+      ]
+    },
+    {
+      "id": "DUC-V2-015",
+      "couche": "00-VISION",
+      "fichier": "SPEC/00-VISION/03-decisions-architecturales.md",
+      "ligne": 179,
+      "enonce": "Le client DOUT pouvoir recharger uniquement les domaines modifiés depuis sa dernière version.",
+      "alias": [
+        {
+          "fichier": "SPEC/20-MODELE-DONNEES/05-base-locale-dexie.md",
+          "ligne": 69
+        },
+        {
+          "fichier": "SPEC/20-MODELE-DONNEES/09-catalogue-et-manifeste.md",
+          "ligne": 256
+        }
+      ]
+    },
+    {
+      "id": "DUC-V2-016",
+      "couche": "00-VISION",
+      "fichier": "SPEC/00-VISION/03-decisions-architecturales.md",
+      "ligne": 202,
+      "enonce": "L'import d'un lot DOUT être atomique et réversible.",
+      "alias": [
+        {
+          "fichier": "SPEC/50-CONTENU/01-chaine-production.md",
+          "ligne": 51
+        },
+        {
+          "fichier": "SPEC/50-CONTENU/03-regles-validation.md",
+          "ligne": 259
+        }
+      ]
+    },
+    {
+      "id": "DUC-V2-017",
+      "couche": "00-VISION",
+      "fichier": "SPEC/00-VISION/03-decisions-architecturales.md",
+      "ligne": 205,
+      "enonce": "Le pipeline DOUT disposer d'un point d'entrée unique et de chemins relatifs.",
+      "alias": [
+        {
+          "fichier": "SPEC/50-CONTENU/01-chaine-production.md",
+          "ligne": 201
+        }
+      ]
+    },
+    {
+      "id": "DUC-V2-018",
+      "couche": "00-VISION",
+      "fichier": "SPEC/00-VISION/03-decisions-architecturales.md",
+      "ligne": 208,
+      "enonce": "La compilation DOUT fusionner les domaines existants et ne JAMAIS produire un catalogue vide sans confirmation explicite.",
+      "alias": []
+    },
+    {
+      "id": "DUC-V2-019",
+      "couche": "00-VISION",
+      "fichier": "SPEC/00-VISION/03-decisions-architecturales.md",
+      "ligne": 232,
+      "enonce": "Le contrôleur de lot DOUT refuser un lot non conforme, et son rapport doit énumérer chaque rejet avec sa cause.",
+      "alias": [
+        {
+          "fichier": "SPEC/50-CONTENU/03-regles-validation.md",
+          "ligne": 16
+        }
+      ]
+    },
+    {
+      "id": "DUC-V2-020",
+      "couche": "00-VISION",
+      "fichier": "SPEC/00-VISION/03-decisions-architecturales.md",
+      "ligne": 235,
+      "enonce": "L'intégration d'un lot DOUT préserver l'intégrité des questions déjà présentes.",
+      "alias": [
+        {
+          "fichier": "SPEC/50-CONTENU/03-regles-validation.md",
+          "ligne": 262
+        }
+      ]
+    },
+    {
+      "id": "DUC-V2-021",
+      "couche": "00-VISION",
+      "fichier": "SPEC/00-VISION/03-decisions-architecturales.md",
+      "ligne": 256,
+      "enonce": "Toute exigence `DUC-V2-###` DOIT avoir au moins un critère de test référencé dans la table de traçabilité.",
+      "alias": [
+        {
+          "fichier": "SPEC/60-TESTS/01-strategie-et-plan.md",
+          "ligne": 12
+        }
+      ]
+    },
+    {
+      "id": "DUC-V2-022",
+      "couche": "00-VISION",
+      "fichier": "SPEC/00-VISION/03-decisions-architecturales.md",
+      "ligne": 259,
+      "enonce": "La suite de tests DOUT s'exécuter sans navigateur et sans accès réseau.",
+      "alias": [
+        {
+          "fichier": "SPEC/60-TESTS/01-strategie-et-plan.md",
+          "ligne": 15
+        }
+      ]
+    },
+    {
+      "id": "DUC-V2-023",
+      "couche": "00-VISION",
+      "fichier": "SPEC/00-VISION/03-decisions-architecturales.md",
+      "ligne": 281,
+      "enonce": "La migration DOUT produire une table de correspondance exhaustive identifiant V1 → identifiant V2.",
+      "alias": []
+    },
+    {
+      "id": "DUC-V2-024",
+      "couche": "00-VISION",
+      "fichier": "SPEC/00-VISION/03-decisions-architecturales.md",
+      "ligne": 284,
+      "enonce": "La migration DOUT être idempotente : l'exécuter deux fois produit le même résultat.",
+      "alias": []
+    },
+    {
+      "id": "DUC-V2-025",
+      "couche": "00-VISION",
+      "fichier": "SPEC/00-VISION/03-decisions-architecturales.md",
+      "ligne": 304,
+      "enonce": "Le moteur de quiz DOIT être paramétrable entièrement par un plan d'épreuve, sans condition sur le mode.",
+      "alias": []
+    },
+    {
+      "id": "DUC-V2-026",
+      "couche": "00-VISION",
+      "fichier": "SPEC/00-VISION/03-decisions-architecturales.md",
+      "ligne": 307,
+      "enonce": "Le tirage du concours blanc global DOUT déclarer explicitement les domaines tirés, et ne DOUT plus filtrer sur une catégorie ambiguë.",
+      "alias": [
+        {
+          "fichier": "SPEC/30-FONCTIONNEL/01-modes-et-epreuves.md",
+          "ligne": 62
+        }
+      ]
+    },
+    {
+      "id": "DUC-V2-027",
+      "couche": "00-VISION",
+      "fichier": "SPEC/00-VISION/04-glossaire.md",
+      "ligne": 44,
+      "enonce": "Tout identifiant de question DOUT respecter le format `{PREFIXE}-{DOMAINE}-{NNNN}` et être unique dans le catalogue.",
+      "alias": []
+    },
+    {
+      "id": "DUC-V2-028",
+      "couche": "00-VISION",
+      "fichier": "SPEC/00-VISION/04-glossaire.md",
+      "ligne": 47,
+      "enonce": "Un identifiant retiré du catalogue DOUT être marqué comme réservé dans `data/catalogue/reserved-ids.json`.",
+      "alias": [
+        {
+          "fichier": "SPEC/20-MODELE-DONNEES/09-catalogue-et-manifeste.md",
+          "ligne": 218
+        }
+      ]
+    },
+    {
+      "id": "DUC-V2-029",
+      "couche": "00-VISION",
+      "fichier": "SPEC/00-VISION/05-conventions-normatives.md",
+      "ligne": 25,
+      "enonce": "Toute exigence DOUT être énoncée sous la forme `**DUC-V2-###.**` suivie d'un énoncé normatif comportant un verbe d'obligation ou de permission explicite.",
+      "alias": []
+    },
+    {
+      "id": "DUC-V2-030",
+      "couche": "00-VISION",
+      "fichier": "SPEC/00-VISION/05-conventions-normatives.md",
+      "ligne": 29,
+      "enonce": "Un énoncé d'exigence ne DOIT PAS employer de verbe non normatif (« devrait », « serait souhaitable », « on peut éventuellement »).",
+      "alias": []
+    },
+    {
+      "id": "DUC-V2-031",
+      "couche": "00-VISION",
+      "fichier": "SPEC/00-VISION/05-conventions-normatives.md",
+      "ligne": 48,
+      "enonce": "Une exigence DOUT porter sur un comportement unique et vérifiable.",
+      "alias": []
+    },
+    {
+      "id": "DUC-V2-032",
+      "couche": "00-VISION",
+      "fichier": "SPEC/00-VISION/05-conventions-normatives.md",
+      "ligne": 51,
+      "enonce": "Une exigence dont l'application est conditionnelle DOUT énoncer sa condition.",
+      "alias": []
+    },
+    {
+      "id": "DUC-V2-033",
+      "couche": "00-VISION",
+      "fichier": "SPEC/00-VISION/05-conventions-normatives.md",
+      "ligne": 54,
+      "enonce": "Une exigence ne DOIT pas prescrire une implémentation interne ; elle décrit un comportement observable.",
+      "alias": []
+    },
+    {
+      "id": "DUC-V2-034",
+      "couche": "00-VISION",
+      "fichier": "SPEC/00-VISION/05-conventions-normatives.md",
+      "ligne": 57,
+      "enonce": "L'interface et la spécification DOIVENT être rédigées en français.",
+      "alias": []
+    },
+    {
+      "id": "DUC-V2-035",
+      "couche": "00-VISION",
+      "fichier": "SPEC/00-VISION/05-conventions-normatives.md",
+      "ligne": 79,
+      "enonce": "L'identifiant d'une exigence DOUT appartenir à la bande réservée de sa couche, et le validateur ne DOIT accepter aucune exigence hors bande.",
+      "alias": []
+    },
+    {
+      "id": "DUC-V2-036",
+      "couche": "00-VISION",
+      "fichier": "SPEC/00-VISION/05-conventions-normatives.md",
+      "ligne": 83,
+      "enonce": "L'attribution d'un identifiant à une nouvelle exigence ne DOUT modifier l'identifiant d'aucune exigence existante.",
+      "alias": []
+    },
+    {
+      "id": "DUC-V2-037",
+      "couche": "00-VISION",
+      "fichier": "SPEC/00-VISION/05-conventions-normatives.md",
+      "ligne": 87,
+      "enonce": "Les numéros libres de chaque bande DOIVENT être déclarés comme réserves dans le registre, et ne DOIVENT jamais être attribués à une autre exigence.",
+      "alias": []
+    },
+    {
+      "id": "DUC-V2-038",
+      "couche": "00-VISION",
+      "fichier": "SPEC/00-VISION/05-conventions-normatives.md",
+      "ligne": 91,
+      "enonce": "L'attribution des identifiants DOIT être réalisée par un outil, et non à la main.",
+      "alias": []
+    },
+    {
+      "id": "DUC-V2-039",
+      "couche": "00-VISION",
+      "fichier": "SPEC/00-VISION/05-conventions-normatives.md",
+      "ligne": 102,
+      "enonce": "Les outils de la spécification DOIVENT être reproductibles : deux exécutions successives sur un dépôt inchangé doivent produire des artefacts identiques.",
+      "alias": []
+    },
+    {
+      "id": "DUC-V2-040",
+      "couche": "00-VISION",
+      "fichier": "SPEC/00-VISION/05-conventions-normatives.md",
+      "ligne": 106,
+      "enonce": "Le validateur DOUT sortir avec le code `0` uniquement si l'ensemble des contrôles passe.",
+      "alias": []
+    },
+    {
+      "id": "DUC-V2-041",
+      "couche": "00-VISION",
+      "fichier": "SPEC/00-VISION/05-conventions-normatives.md",
+      "ligne": 109,
+      "enonce": "Le validateur DOIT vérifier au minimum : le format et la bande des identifiants, l'unicité des définitions, la résolution de toutes les références, l'absence d'alias orphelin, la couverture de traçabilité, la présence des artefacts obligatoires et la couverture de l'arborescence.",
+      "alias": []
+    },
+    {
+      "id": "DUC-V2-042",
+      "couche": "00-VISION",
+      "fichier": "SPEC/00-VISION/05-conventions-normatives.md",
+      "ligne": 126,
+      "enonce": "Le dépôt V2 ne DOUT pas être créé avant que la validation de la spécification et la recette soient concluantes.",
+      "alias": []
+    },
+    {
+      "id": "DUC-V2-061",
+      "couche": "10-ARBORESCENCE",
+      "fichier": "SPEC/10-ARBORESCENCE/01-arborescence-cible.md",
+      "ligne": 218,
+      "enonce": "L'arborescence ci-dessus est normative : un fichier qui n'y figure pas ne doit pas exister, un fichier qui y figure doit exister.",
+      "alias": []
+    },
+    {
+      "id": "DUC-V2-062",
+      "couche": "10-ARBORESCENCE",
+      "fichier": "SPEC/10-ARBORESCENCE/01-arborescence-cible.md",
+      "ligne": 222,
+      "enonce": "`data/catalogue/` est un **artefact de build versionné**. Il n'est jamais régénéré par une commande destructive : la commande de compilation fusionne, elle ne remplace pas.",
+      "alias": []
+    },
+    {
+      "id": "DUC-V2-063",
+      "couche": "10-ARBORESCENCE",
+      "fichier": "SPEC/10-ARBORESCENCE/01-arborescence-cible.md",
+      "ligne": 238,
+      "enonce": "`outils/`, `tests/`, `scripts/`, `docs/`, `sql/` et `SPEC/` ne sont jamais servis en production. La configuration de déploiement doit les exclure.",
+      "alias": [
+        {
+          "fichier": "SPEC/70-DEPLOIEMENT/01-pipeline-ci.md",
+          "ligne": 103
+        }
+      ]
+    },
+    {
+      "id": "DUC-V2-064",
+      "couche": "10-ARBORESCENCE",
+      "fichier": "SPEC/10-ARBORESCENCE/01-arborescence-cible.md",
+      "ligne": 226,
+      "enonce": "Un dossier déclaré dans l'arborescence est",
+      "alias": []
+    },
+    {
+      "id": "DUC-V2-065",
+      "couche": "10-ARBORESCENCE",
+      "fichier": "SPEC/10-ARBORESCENCE/01-arborescence-cible.md",
+      "ligne": 234,
+      "enonce": "Les bibliothèques tierces utilisées par l'application (Dexie, Supabase, Chart.js) DOIVENT être servies **localement** depuis `assets/vendor/`, sans aucune dépendance à un CDN externe.",
+      "alias": []
+    },
+    {
+      "id": "DUC-V2-091",
+      "couche": "20-MODELE-DONNEES",
+      "fichier": "SPEC/20-MODELE-DONNEES/01-entites-et-liens.md",
+      "ligne": 72,
+      "enonce": "Toute question DOIT porter un `domaine` explicite et un `theme` non vide.",
+      "alias": []
+    },
+    {
+      "id": "DUC-V2-092",
+      "couche": "20-MODELE-DONNEES",
+      "fichier": "SPEC/20-MODELE-DONNEES/01-entites-et-liens.md",
+      "ligne": 75,
+      "enonce": "Le couple `domaine` / `theme` DOIT être unique dans le catalogue.",
+      "alias": []
+    },
+    {
+      "id": "DUC-V2-093",
+      "couche": "20-MODELE-DONNEES",
+      "fichier": "SPEC/20-MODELE-DONNEES/01-entites-et-liens.md",
+      "ligne": 78,
+      "enonce": "Une question `statut != 'publie'` DOUT être exclue de tout tirage.",
+      "alias": []
+    },
+    {
+      "id": "DUC-V2-094",
+      "couche": "20-MODELE-DONNEES",
+      "fichier": "SPEC/20-MODELE-DONNEES/01-entites-et-liens.md",
+      "ligne": 81,
+      "enonce": "Une question DOIT avoir `statut = 'publie'` pour être comptée dans les compteurs de disponibilité d'une spécialité.",
+      "alias": []
+    },
+    {
+      "id": "DUC-V2-095",
+      "couche": "20-MODELE-DONNEES",
+      "fichier": "SPEC/20-MODELE-DONNEES/01-entites-et-liens.md",
+      "ligne": 84,
+      "enonce": "Une modification du contenu d'une question DOUT incrémenter `version` et mettre à jour `date_derniere_modification`.",
+      "alias": []
+    },
+    {
+      "id": "DUC-V2-096",
+      "couche": "20-MODELE-DONNEES",
+      "fichier": "SPEC/20-MODELE-DONNEES/01-entites-et-liens.md",
+      "ligne": 117,
+      "enonce": "Le référentiel des domaines est une liste fermée de 15 valeurs, identique dans le schéma JSON, dans le code et dans la documentation.",
+      "alias": []
+    },
+    {
+      "id": "DUC-V2-097",
+      "couche": "20-MODELE-DONNEES",
+      "fichier": "SPEC/20-MODELE-DONNEES/01-entites-et-liens.md",
+      "ligne": 121,
+      "enonce": "Un domaine sans question DOIT rester visible dans le référentiel et DOUT être signalé comme « banque vide » plutôt que masqué.",
+      "alias": []
+    },
+    {
+      "id": "DUC-V2-098",
+      "couche": "20-MODELE-DONNEES",
+      "fichier": "SPEC/20-MODELE-DONNEES/01-entites-et-liens.md",
+      "ligne": 138,
+      "enonce": "Un thème DOUT appartenir à exactement un domaine.",
+      "alias": []
+    },
+    {
+      "id": "DUC-V2-099",
+      "couche": "20-MODELE-DONNEES",
+      "fichier": "SPEC/20-MODELE-DONNEES/01-entites-et-liens.md",
+      "ligne": 141,
+      "enonce": "Chaque thème DOIT avoir un libellé affichable, dérivé automatiquement ou déclaré.",
+      "alias": []
+    },
+    {
+      "id": "DUC-V2-100",
+      "couche": "20-MODELE-DONNEES",
+      "fichier": "SPEC/20-MODELE-DONNEES/01-entites-et-liens.md",
+      "ligne": 161,
+      "enonce": "Le total des quotas de `sections` DOUT être exactement égal à la longueur de l'épreuve.",
+      "alias": [
+        {
+          "fichier": "SPEC/30-FONCTIONNEL/01-modes-et-epreuves.md",
+          "ligne": 66
+        }
+      ]
+    },
+    {
+      "id": "DUC-V2-101",
+      "couche": "20-MODELE-DONNEES",
+      "fichier": "SPEC/20-MODELE-DONNEES/01-entites-et-liens.md",
+      "ligne": 192,
+      "enonce": "Une session DOUT persister son état après",
+      "alias": []
+    },
+    {
+      "id": "DUC-V2-102",
+      "couche": "20-MODELE-DONNEES",
+      "fichier": "SPEC/20-MODELE-DONNEES/01-entites-et-liens.md",
+      "ligne": 195,
+      "enonce": "`duree_secondes` DOUT être calculée par différence d'horodatages, jamais par `total_questions × 60 − temps restant`.",
+      "alias": [
+        {
+          "fichier": "SPEC/20-MODELE-DONNEES/06-session-et-statistiques.md",
+          "ligne": 49
+        },
+        {
+          "fichier": "SPEC/30-FONCTIONNEL/04-session-et-chronometre.md",
+          "ligne": 148
+        },
+        {
+          "fichier": "SPEC/30-FONCTIONNEL/04-session-et-chronometre.md",
+          "ligne": 196
+        }
+      ]
+    },
+    {
+      "id": "DUC-V2-103",
+      "couche": "20-MODELE-DONNEES",
+      "fichier": "SPEC/20-MODELE-DONNEES/01-entites-et-liens.md",
+      "ligne": 198,
+      "enonce": "`duree_secondes` doit être nulle ou positive, et ne doit pas dépasser `duree_minutes × 60` majoré d'une tolérance de 30 s (arrondi de l'horloge du navigateur).",
+      "alias": [
+        {
+          "fichier": "SPEC/20-MODELE-DONNEES/06-session-et-statistiques.md",
+          "ligne": 52
+        }
+      ]
+    },
+    {
+      "id": "DUC-V2-104",
+      "couche": "20-MODELE-DONNEES",
+      "fichier": "SPEC/20-MODELE-DONNEES/01-entites-et-liens.md",
+      "ligne": 202,
+      "enonce": "La durée d'une épreuve sans chronomètre (`duree_minutes = null`) DOUT être enregistrée telle quelle, sans plafond.",
+      "alias": [
+        {
+          "fichier": "SPEC/20-MODELE-DONNEES/06-session-et-statistiques.md",
+          "ligne": 55
+        }
+      ]
+    },
+    {
+      "id": "DUC-V2-105",
+      "couche": "20-MODELE-DONNEES",
+      "fichier": "SPEC/20-MODELE-DONNEES/01-entites-et-liens.md",
+      "ligne": 216,
+      "enonce": "Le tri Leitner DOUT placer en tête les questions jamais vues, puis celles ayant le plus fort taux d'échec.",
+      "alias": [
+        {
+          "fichier": "SPEC/30-FONCTIONNEL/06-statistiques-et-leitner.md",
+          "ligne": 66
+        }
+      ]
+    },
+    {
+      "id": "DUC-V2-106",
+      "couche": "20-MODELE-DONNEES",
+      "fichier": "SPEC/20-MODELE-DONNEES/01-entites-et-liens.md",
+      "ligne": 230,
+      "enonce": "Un candidat DOUT pouvoir signaler une question depuis n'importe quel écran de session.",
+      "alias": [
+        {
+          "fichier": "SPEC/30-FONCTIONNEL/04-session-et-chronometre.md",
+          "ligne": 253
+        },
+        {
+          "fichier": "SPEC/30-FONCTIONNEL/09-signalements-et-suivi.md",
+          "ligne": 11
+        }
+      ]
+    },
+    {
+      "id": "DUC-V2-107",
+      "couche": "20-MODELE-DONNEES",
+      "fichier": "SPEC/20-MODELE-DONNEES/01-entites-et-liens.md",
+      "ligne": 233,
+      "enonce": "Un même candidat DOUT pouvoir signaler une même question **une seule fois** ; une seconde tentative ne crée pas de doublon et informe le candidat.",
+      "alias": [
+        {
+          "fichier": "SPEC/30-FONCTIONNEL/09-signalements-et-suivi.md",
+          "ligne": 52
+        }
+      ]
+    },
+    {
+      "id": "DUC-V2-108",
+      "couche": "20-MODELE-DONNEES",
+      "fichier": "SPEC/20-MODELE-DONNEES/01-entites-et-liens.md",
+      "ligne": 237,
+      "enonce": "Le signalement DOUT être persisté localement avant toute tentative de synchronisation.",
+      "alias": [
+        {
+          "fichier": "SPEC/30-FONCTIONNEL/09-signalements-et-suivi.md",
+          "ligne": 56
+        }
+      ]
+    },
+    {
+      "id": "DUC-V2-109",
+      "couche": "20-MODELE-DONNEES",
+      "fichier": "SPEC/20-MODELE-DONNEES/01-entites-et-liens.md",
+      "ligne": 272,
+      "enonce": "Tout changement de statut d'un signalement DOUT produire une entrée de suivi.",
+      "alias": [
+        {
+          "fichier": "SPEC/30-FONCTIONNEL/09-signalements-et-suivi.md",
+          "ligne": 124
+        }
+      ]
+    },
+    {
+      "id": "DUC-V2-110",
+      "couche": "20-MODELE-DONNEES",
+      "fichier": "SPEC/20-MODELE-DONNEES/01-entites-et-liens.md",
+      "ligne": 275,
+      "enonce": "L'espace de gestion DOUT permettre de consulter l'historique complet d'un signalement.",
+      "alias": [
+        {
+          "fichier": "SPEC/30-FONCTIONNEL/09-signalements-et-suivi.md",
+          "ligne": 138
+        }
+      ]
+    },
+    {
+      "id": "DUC-V2-111",
+      "couche": "20-MODELE-DONNEES",
+      "fichier": "SPEC/20-MODELE-DONNEES/05-base-locale-dexie.md",
+      "ligne": 66,
+      "enonce": "Le catalogue DOUT être stocké décodé dans IndexedDB.",
+      "alias": []
+    },
+    {
+      "id": "DUC-V2-112",
+      "couche": "20-MODELE-DONNEES",
+      "fichier": "SPEC/20-MODELE-DONNEES/05-base-locale-dexie.md",
+      "ligne": 93,
+      "enonce": "Une session terminée DOUT être conservée au moins 24 mois, puis purgable par une commande de maintenance explicite.",
+      "alias": []
+    },
+    {
+      "id": "DUC-V2-113",
+      "couche": "20-MODELE-DONNEES",
+      "fichier": "SPEC/20-MODELE-DONNEES/05-base-locale-dexie.md",
+      "ligne": 96,
+      "enonce": "La liste `questions` d'une session DOIT être figée au tirage : une modification ultérieure du catalogue ne doit pas modifier une session en cours.",
+      "alias": []
+    },
+    {
+      "id": "DUC-V2-114",
+      "couche": "20-MODELE-DONNEES",
+      "fichier": "SPEC/20-MODELE-DONNEES/05-base-locale-dexie.md",
+      "ligne": 114,
+      "enonce": "Un élément en échec ne doit jamais bloquer les éléments suivants de la file.",
+      "alias": [
+        {
+          "fichier": "SPEC/30-FONCTIONNEL/10-synchronisation-cloud.md",
+          "ligne": 40
+        }
+      ]
+    },
+    {
+      "id": "DUC-V2-115",
+      "couche": "20-MODELE-DONNEES",
+      "fichier": "SPEC/20-MODELE-DONNEES/05-base-locale-dexie.md",
+      "ligne": 117,
+      "enonce": "La synchronisation DOUT être idempotente : réenvoyer une session déjà synchronisée ne doit pas créer de doublon côté cloud.",
+      "alias": []
+    },
+    {
+      "id": "DUC-V2-116",
+      "couche": "20-MODELE-DONNEES",
+      "fichier": "SPEC/20-MODELE-DONNEES/05-base-locale-dexie.md",
+      "ligne": 132,
+      "enonce": "Une seule séance en cours peut coexister ; le démarrage d'une nouvelle séance demande confirmation et remplace l'ancienne après sauvegarde.",
+      "alias": []
+    },
+    {
+      "id": "DUC-V2-117",
+      "couche": "20-MODELE-DONNEES",
+      "fichier": "SPEC/20-MODELE-DONNEES/05-base-locale-dexie.md",
+      "ligne": 147,
+      "enonce": "Une réponse donnée doit mettre à jour la statistique de la question **avant** la fin de la session, afin qu'une fermeture brutale ne perde pas l'information.",
+      "alias": [
+        {
+          "fichier": "SPEC/30-FONCTIONNEL/06-statistiques-et-leitner.md",
+          "ligne": 40
+        }
+      ]
+    },
+    {
+      "id": "DUC-V2-118",
+      "couche": "20-MODELE-DONNEES",
+      "fichier": "SPEC/20-MODELE-DONNEES/05-base-locale-dexie.md",
+      "ligne": 163,
+      "enonce": "Un même candidat ne DOUT avoir qu'un signalement par question ; la contrainte d'unicité composite `[question_id+user_id]` est déclarée dans le schéma Dexie.",
+      "alias": []
+    },
+    {
+      "id": "DUC-V2-119",
+      "couche": "20-MODELE-DONNEES",
+      "fichier": "SPEC/20-MODELE-DONNEES/05-base-locale-dexie.md",
+      "ligne": 186,
+      "enonce": "Le remplacement d'un domaine DOUT s'effectuer dans une transaction Dexie unique : en cas d'échec, l'ancien domaine est intact.",
+      "alias": []
+    },
+    {
+      "id": "DUC-V2-120",
+      "couche": "20-MODELE-DONNEES",
+      "fichier": "SPEC/20-MODELE-DONNEES/05-base-locale-dexie.md",
+      "ligne": 190,
+      "enonce": "Un catalogue qui échoue à se charger en ligne ne DOUT pas empêcher l'application de démarrer si un catalogue local existe.",
+      "alias": []
+    },
+    {
+      "id": "DUC-V2-121",
+      "couche": "20-MODELE-DONNEES",
+      "fichier": "SPEC/20-MODELE-DONNEES/05-base-locale-dexie.md",
+      "ligne": 194,
+      "enonce": "Un domaine qui échoue à la validation DOUT conserver sa version précédente, et l'erreur doit être visible dans la console **et** dans le journal applicatif.",
+      "alias": []
+    },
+    {
+      "id": "DUC-V2-122",
+      "couche": "20-MODELE-DONNEES",
+      "fichier": "SPEC/20-MODELE-DONNEES/05-base-locale-dexie.md",
+      "ligne": 221,
+      "enonce": "Le temps restant DOUT être recalculé depuis un horodatage absolu à chaque affichage, afin de survivre à la mise en veille du téléphone ou à la suspension de l'onglet.",
+      "alias": [
+        {
+          "fichier": "SPEC/30-FONCTIONNEL/04-session-et-chronometre.md",
+          "ligne": 144
+        }
+      ]
+    },
+    {
+      "id": "DUC-V2-123",
+      "couche": "20-MODELE-DONNEES",
+      "fichier": "SPEC/20-MODELE-DONNEES/05-base-locale-dexie.md",
+      "ligne": 225,
+      "enonce": "Une session chronométrée dont le temps est écoulé pendant l'absence du candidat DOIT être clôturée automatiquement et son bilan affiché.",
+      "alias": [
+        {
+          "fichier": "SPEC/30-FONCTIONNEL/04-session-et-chronometre.md",
+          "ligne": 171
+        }
+      ]
+    },
+    {
+      "id": "DUC-V2-124",
+      "couche": "20-MODELE-DONNEES",
+      "fichier": "SPEC/20-MODELE-DONNEES/05-base-locale-dexie.md",
+      "ligne": 229,
+      "enonce": "La reprise DOUT restituer l'état exact : mêmes questions, même ordre des propositions, mêmes réponses déjà données.",
+      "alias": [
+        {
+          "fichier": "SPEC/30-FONCTIONNEL/04-session-et-chronometre.md",
+          "ligne": 231
+        }
+      ]
+    },
+    {
+      "id": "DUC-V2-125",
+      "couche": "20-MODELE-DONNEES",
+      "fichier": "SPEC/20-MODELE-DONNEES/05-base-locale-dexie.md",
+      "ligne": 240,
+      "enonce": "Une purge ne DOUT jamais supprimer le catalogue local.",
+      "alias": [
+        {
+          "fichier": "SPEC/30-FONCTIONNEL/06-statistiques-et-leitner.md",
+          "ligne": 196
+        }
+      ]
+    },
+    {
+      "id": "DUC-V2-126",
+      "couche": "20-MODELE-DONNEES",
+      "fichier": "SPEC/20-MODELE-DONNEES/05-base-locale-dexie.md",
+      "ligne": 243,
+      "enonce": "Aucune action de l'application ne DOUT entraîner la perte d'une donnée locale déjà enregistrée : session, statistique, signalement, reprise ou progression.",
+      "alias": []
+    },
+    {
+      "id": "DUC-V2-127",
+      "couche": "20-MODELE-DONNEES",
+      "fichier": "SPEC/20-MODELE-DONNEES/05-base-locale-dexie.md",
+      "ligne": 247,
+      "enonce": "La réinitialisation DOIT demander une confirmation explicite listant ce qui sera effacé.",
+      "alias": [
+        {
+          "fichier": "SPEC/30-FONCTIONNEL/06-statistiques-et-leitner.md",
+          "ligne": 192
+        }
+      ]
+    },
+    {
+      "id": "DUC-V2-128",
+      "couche": "20-MODELE-DONNEES",
+      "fichier": "SPEC/20-MODELE-DONNEES/05-base-locale-dexie.md",
+      "ligne": 258,
+      "enonce": "L'application DOUT détecter l'échec d'écriture IndexedDB (quota ou mode privé) et basculer sur un mode dégradé",
+      "alias": []
+    },
+    {
+      "id": "DUC-V2-129",
+      "couche": "20-MODELE-DONNEES",
+      "fichier": "SPEC/20-MODELE-DONNEES/05-base-locale-dexie.md",
+      "ligne": 271,
+      "enonce": "Le mode dégradé DOUT être annoncé au candidat par un bandeau persistant.",
+      "alias": []
+    },
+    {
+      "id": "DUC-V2-130",
+      "couche": "20-MODELE-DONNEES",
+      "fichier": "SPEC/20-MODELE-DONNEES/06-session-et-statistiques.md",
+      "ligne": 24,
+      "enonce": "En mode `single`, une réponse est juste si et seulement si exactement une proposition est sélectionnée et qu'elle est correcte.",
+      "alias": [
+        {
+          "fichier": "SPEC/30-FONCTIONNEL/04-session-et-chronometre.md",
+          "ligne": 103
+        }
+      ]
+    },
+    {
+      "id": "DUC-V2-131",
+      "couche": "20-MODELE-DONNEES",
+      "fichier": "SPEC/20-MODELE-DONNEES/06-session-et-statistiques.md",
+      "ligne": 28,
+      "enonce": "En mode `multiple`, une réponse est juste si et seulement si l'ensemble des propositions sélectionnées est **exactement** l'ensemble des bonnes réponses (ni plus, ni moins).",
+      "alias": [
+        {
+          "fichier": "SPEC/30-FONCTIONNEL/04-session-et-chronometre.md",
+          "ligne": 107
+        }
+      ]
+    },
+    {
+      "id": "DUC-V2-132",
+      "couche": "20-MODELE-DONNEES",
+      "fichier": "SPEC/20-MODELE-DONNEES/06-session-et-statistiques.md",
+      "ligne": 40,
+      "enonce": "Les trois mentions et leurs seuils (80 % et 50 %) DOIVENT être conservés à l'identique par rapport à la V1.",
+      "alias": [
+        {
+          "fichier": "SPEC/30-FONCTIONNEL/04-session-et-chronometre.md",
+          "ligne": 200
+        },
+        {
+          "fichier": "SPEC/30-FONCTIONNEL/05-correction-et-bilan.md",
+          "ligne": 46
+        }
+      ]
+    },
+    {
+      "id": "DUC-V2-133",
+      "couche": "20-MODELE-DONNEES",
+      "fichier": "SPEC/20-MODELE-DONNEES/06-session-et-statistiques.md",
+      "ligne": 58,
+      "enonce": "Une session reprise après une longue absence affiche la durée **réelle** de travail, hors temps d'absence : le temps d'absence est retranché de la durée d'absence cumulée, mais la durée de travail reste la somme des segments actifs.",
+      "alias": []
+    },
+    {
+      "id": "DUC-V2-134",
+      "couche": "20-MODELE-DONNEES",
+      "fichier": "SPEC/20-MODELE-DONNEES/06-session-et-statistiques.md",
+      "ligne": 73,
+      "enonce": "Chaque réponse donnée en mode non-entraînement DOUT mettre à jour la statistique de la question concernée.",
+      "alias": [
+        {
+          "fichier": "SPEC/30-FONCTIONNEL/06-statistiques-et-leitner.md",
+          "ligne": 31
+        }
+      ]
+    },
+    {
+      "id": "DUC-V2-135",
+      "couche": "20-MODELE-DONNEES",
+      "fichier": "SPEC/20-MODELE-DONNEES/06-session-et-statistiques.md",
+      "ligne": 76,
+      "enonce": "Une bonne réponse DOUT faire progresser la question d'une boîte de Leitner, plafonnée à 5.",
+      "alias": [
+        {
+          "fichier": "SPEC/30-FONCTIONNEL/06-statistiques-et-leitner.md",
+          "ligne": 34
+        }
+      ]
+    },
+    {
+      "id": "DUC-V2-136",
+      "couche": "20-MODELE-DONNEES",
+      "fichier": "SPEC/20-MODELE-DONNEES/06-session-et-statistiques.md",
+      "ligne": 79,
+      "enonce": "Une mauvaise réponse DOUT ramener la question à la boîte 1.",
+      "alias": [
+        {
+          "fichier": "SPEC/30-FONCTIONNEL/06-statistiques-et-leitner.md",
+          "ligne": 37
+        }
+      ]
+    },
+    {
+      "id": "DUC-V2-137",
+      "couche": "20-MODELE-DONNEES",
+      "fichier": "SPEC/20-MODELE-DONNEES/06-session-et-statistiques.md",
+      "ligne": 99,
+      "enonce": "La couverture DOUT être calculée par rapport au nombre total de questions du catalogue **chargé**, et non par rapport à un nombre figé.",
+      "alias": [
+        {
+          "fichier": "SPEC/30-FONCTIONNEL/06-statistiques-et-leitner.md",
+          "ligne": 103
+        }
+      ]
+    },
+    {
+      "id": "DUC-V2-138",
+      "couche": "20-MODELE-DONNEES",
+      "fichier": "SPEC/20-MODELE-DONNEES/06-session-et-statistiques.md",
+      "ligne": 111,
+      "enonce": "Une valeur « 0 » ne DOUT PAS être affichée comme « — ».",
+      "alias": [
+        {
+          "fichier": "SPEC/30-FONCTIONNEL/02-navigation-et-ecrans.md",
+          "ligne": 125
+        }
+      ]
+    },
+    {
+      "id": "DUC-V2-139",
+      "couche": "20-MODELE-DONNEES",
+      "fichier": "SPEC/20-MODELE-DONNEES/06-session-et-statistiques.md",
+      "ligne": 125,
+      "enonce": "La série active DOUT être interrompue par un jour sans session, et doit être tolérante au cas où la dernière session date d'hier.",
+      "alias": [
+        {
+          "fichier": "SPEC/30-FONCTIONNEL/06-statistiques-et-leitner.md",
+          "ligne": 107
+        }
+      ]
+    },
+    {
+      "id": "DUC-V2-140",
+      "couche": "20-MODELE-DONNEES",
+      "fichier": "SPEC/20-MODELE-DONNEES/06-session-et-statistiques.md",
+      "ligne": 129,
+      "enonce": "La série active DOUT être calculée sur les dates locales, en tenant compte du fuseau horaire de l'appareil.",
+      "alias": [
+        {
+          "fichier": "SPEC/30-FONCTIONNEL/06-statistiques-et-leitner.md",
+          "ligne": 121
+        }
+      ]
+    },
+    {
+      "id": "DUC-V2-141",
+      "couche": "20-MODELE-DONNEES",
+      "fichier": "SPEC/20-MODELE-DONNEES/06-session-et-statistiques.md",
+      "ligne": 140,
+      "enonce": "Le score moyen DOUT porter sur les sessions terminées, jamais sur les sessions abandonnées.",
+      "alias": [
+        {
+          "fichier": "SPEC/30-FONCTIONNEL/06-statistiques-et-leitner.md",
+          "ligne": 111
+        }
+      ]
+    },
+    {
+      "id": "DUC-V2-142",
+      "couche": "20-MODELE-DONNEES",
+      "fichier": "SPEC/20-MODELE-DONNEES/06-session-et-statistiques.md",
+      "ligne": 161,
+      "enonce": "Le tableau de bord DOUT présenter une progression par domaine, avec le nombre de questions vues et le taux de réussite.",
+      "alias": [
+        {
+          "fichier": "SPEC/30-FONCTIONNEL/06-statistiques-et-leitner.md",
+          "ligne": 134
+        }
+      ]
+    },
+    {
+      "id": "DUC-V2-143",
+      "couche": "20-MODELE-DONNEES",
+      "fichier": "SPEC/20-MODELE-DONNEES/06-session-et-statistiques.md",
+      "ligne": 165,
+      "enonce": "Un domaine DOIT être considéré comme « acquis » lorsque son taux de réussite atteint le seuil défini par le plan d'épreuve (60 % par défaut).",
+      "alias": [
+        {
+          "fichier": "SPEC/30-FONCTIONNEL/06-statistiques-et-leitner.md",
+          "ligne": 138
+        }
+      ]
+    },
+    {
+      "id": "DUC-V2-144",
+      "couche": "20-MODELE-DONNEES",
+      "fichier": "SPEC/20-MODELE-DONNEES/06-session-et-statistiques.md",
+      "ligne": 181,
+      "enonce": "Le bilan DOUT afficher la progression par rapport à la session précédente de la même épreuve.",
+      "alias": [
+        {
+          "fichier": "SPEC/30-FONCTIONNEL/05-correction-et-bilan.md",
+          "ligne": 98
+        }
+      ]
+    },
+    {
+      "id": "DUC-V2-145",
+      "couche": "20-MODELE-DONNEES",
+      "fichier": "SPEC/20-MODELE-DONNEES/06-session-et-statistiques.md",
+      "ligne": 194,
+      "enonce": "Le tableau d'accueil DOUT proposer au moins un conseil contextuel calculé à partir des statistiques réelles du candidat.",
+      "alias": [
+        {
+          "fichier": "SPEC/30-FONCTIONNEL/06-statistiques-et-leitner.md",
+          "ligne": 176
+        }
+      ]
+    },
+    {
+      "id": "DUC-V2-146",
+      "couche": "20-MODELE-DONNEES",
+      "fichier": "SPEC/20-MODELE-DONNEES/06-session-et-statistiques.md",
+      "ligne": 198,
+      "enonce": "Un conseil ne DOUT jamais être affiché si sa condition n'est pas remplie.",
+      "alias": [
+        {
+          "fichier": "SPEC/30-FONCTIONNEL/06-statistiques-et-leitner.md",
+          "ligne": 180
+        }
+      ]
+    },
+    {
+      "id": "DUC-V2-147",
+      "couche": "20-MODELE-DONNEES",
+      "fichier": "SPEC/20-MODELE-DONNEES/06-session-et-statistiques.md",
+      "ligne": 211,
+      "enonce": "Les statistiques d'apprentissage ne DOIVENT pas être synchronisées vers le cloud.",
+      "alias": [
+        {
+          "fichier": "SPEC/30-FONCTIONNEL/06-statistiques-et-leitner.md",
+          "ligne": 13
+        },
+        {
+          "fichier": "SPEC/30-FONCTIONNEL/10-synchronisation-cloud.md",
+          "ligne": 178
+        }
+      ]
+    },
+    {
+      "id": "DUC-V2-148",
+      "couche": "20-MODELE-DONNEES",
+      "fichier": "SPEC/20-MODELE-DONNEES/06-session-et-statistiques.md",
+      "ligne": 214,
+      "enonce": "La synchronisation cloud DOUT porter sur les sessions et les signalements, et ne doit porter sur aucune statistique d'apprentissage.",
+      "alias": [
+        {
+          "fichier": "SPEC/30-FONCTIONNEL/06-statistiques-et-leitner.md",
+          "ligne": 209
+        }
+      ]
+    },
+    {
+      "id": "DUC-V2-149",
+      "couche": "20-MODELE-DONNEES",
+      "fichier": "SPEC/20-MODELE-DONNEES/07-taxonomie-et-migration.md",
+      "ligne": 36,
+      "enonce": "La taxonomie V2 ne comporte qu'un axe de vérité (`domaine`) ; `categorie` devient un attribut dérivé, jamais utilisé comme filtre de tirage.",
+      "alias": []
+    },
+    {
+      "id": "DUC-V2-150",
+      "couche": "20-MODELE-DONNEES",
+      "fichier": "SPEC/20-MODELE-DONNEES/07-taxonomie-et-migration.md",
+      "ligne": 67,
+      "enonce": "La migration DOUT suivre la table du §4 sans exception, et toute question non couverte doit faire l'objet d'une décision explicite enregistrée dans `rapport-audit-v1.json`.",
+      "alias": []
+    },
+    {
+      "id": "DUC-V2-151",
+      "couche": "20-MODELE-DONNEES",
+      "fichier": "SPEC/20-MODELE-DONNEES/07-taxonomie-et-migration.md",
+      "ligne": 71,
+      "enonce": "Une question migrée DOUT conserver son énoncé, ses quatre propositions, sa réponse et son explication",
+      "alias": []
+    },
+    {
+      "id": "DUC-V2-152",
+      "couche": "20-MODELE-DONNEES",
+      "fichier": "SPEC/20-MODELE-DONNEES/07-taxonomie-et-migration.md",
+      "ligne": 76,
+      "enonce": "Le nombre de questions migrées DOUT être exactement 1 360.",
+      "alias": []
+    },
+    {
+      "id": "DUC-V2-153",
+      "couche": "20-MODELE-DONNEES",
+      "fichier": "SPEC/20-MODELE-DONNEES/07-taxonomie-et-migration.md",
+      "ligne": 101,
+      "enonce": "Un identifiant V1 DOIT être conservé dans `Question.origine.v1_id`, et la migration DOUT produire une table de correspondance exhaustive dans `data/migrations/table-correspondance-v1-v2.json`.",
+      "alias": []
+    },
+    {
+      "id": "DUC-V2-154",
+      "couche": "20-MODELE-DONNEES",
+      "fichier": "SPEC/20-MODELE-DONNEES/07-taxonomie-et-migration.md",
+      "ligne": 106,
+      "enonce": "Un identifiant V1 retiré du catalogue DOUT figurer dans `data/catalogue/reserved-ids.json` avec la raison du retrait, et ne DOUT jamais être réattribué.",
+      "alias": [
+        {
+          "fichier": "SPEC/50-CONTENU/02-format-des-lots.md",
+          "ligne": 133
+        }
+      ]
+    },
+    {
+      "id": "DUC-V2-155",
+      "couche": "20-MODELE-DONNEES",
+      "fichier": "SPEC/20-MODELE-DONNEES/07-taxonomie-et-migration.md",
+      "ligne": 272,
+      "enonce": "Les 460 questions `general`/`general` de la V1 DOIVENT être regroupées sous le domaine explicite `questions_mixtes`, et ne PLUS servir de source implicite de questions de spécialité.",
+      "alias": []
+    },
+    {
+      "id": "DUC-V2-156",
+      "couche": "20-MODELE-DONNEES",
+      "fichier": "SPEC/20-MODELE-DONNEES/07-taxonomie-et-migration.md",
+      "ligne": 314,
+      "enonce": "`data/migrations/rapport-audit-v1.json` DOIT consigner le détail du rattachement des 225 questions `culture_generale` × `burkinafaso` (dont 150 `FR_` et 75 `NEW_BUR_`), la fusion des 5 couples de thèmes synonymes, et la décision de retrait de `questions_prod_backup.json`.",
+      "alias": []
+    },
+    {
+      "id": "DUC-V2-157",
+      "couche": "20-MODELE-DONNEES",
+      "fichier": "SPEC/20-MODELE-DONNEES/07-taxonomie-et-migration.md",
+      "ligne": 320,
+      "enonce": "`questions_prod_backup.json` et ses 2 550 questions ne DOIVENT pas faire partie du catalogue V2.",
+      "alias": []
+    },
+    {
+      "id": "DUC-V2-158",
+      "couche": "20-MODELE-DONNEES",
+      "fichier": "SPEC/20-MODELE-DONNEES/07-taxonomie-et-migration.md",
+      "ligne": 356,
+      "enonce": "Toute question migrée DOUT avoir `statut = 'publie'`, sauf celle explicitement listée comme retirée dans le rapport d'audit.",
+      "alias": []
+    },
+    {
+      "id": "DUC-V2-159",
+      "couche": "20-MODELE-DONNEES",
+      "fichier": "SPEC/20-MODELE-DONNEES/07-taxonomie-et-migration.md",
+      "ligne": 360,
+      "enonce": "Une question migrée DOUT recevoir une `difficulte` ; si la valeur est absente en V1, la valeur par défaut `intermediaire` est affectée et l'affectation est consignée dans `migration_note`.",
+      "alias": []
+    },
+    {
+      "id": "DUC-V2-160",
+      "couche": "20-MODELE-DONNEES",
+      "fichier": "SPEC/20-MODELE-DONNEES/07-taxonomie-et-migration.md",
+      "ligne": 365,
+      "enonce": "Les 20 questions énergie DOIVENT conserver leurs `references` et leur `difficulte` d'origine.",
+      "alias": []
+    },
+    {
+      "id": "DUC-V2-161",
+      "couche": "20-MODELE-DONNEES",
+      "fichier": "SPEC/20-MODELE-DONNEES/07-taxonomie-et-migration.md",
+      "ligne": 377,
+      "enonce": "Les points listés au §7 DOIVENT être résolus ou explicitement assumés dans le rapport d'audit avant la publication de la V2.",
+      "alias": []
+    },
+    {
+      "id": "DUC-V2-162",
+      "couche": "20-MODELE-DONNEES",
+      "fichier": "SPEC/20-MODELE-DONNEES/08-base64-et-obfuscation.md",
+      "ligne": 26,
+      "enonce": "Le catalogue livré DOUT encoder en Base64 les champs `reponses_correctes` et `explication`, et les décoder au chargement.",
+      "alias": []
+    },
+    {
+      "id": "DUC-V2-163",
+      "couche": "20-MODELE-DONNEES",
+      "fichier": "SPEC/20-MODELE-DONNEES/08-base64-et-obfuscation.md",
+      "ligne": 30,
+      "enonce": "La documentation DOUT présenter cet encodage comme une obfuscation sans valeur de sécurité.",
+      "alias": []
+    },
+    {
+      "id": "DUC-V2-164",
+      "couche": "20-MODELE-DONNEES",
+      "fichier": "SPEC/20-MODELE-DONNEES/08-base64-et-obfuscation.md",
+      "ligne": 33,
+      "enonce": "Aucune donnée personnelle ne doit résider dans un fichier encodé de cette manière : l'encodage ne remplace pas un contrôle d'accès.",
+      "alias": []
+    },
+    {
+      "id": "DUC-V2-165",
+      "couche": "20-MODELE-DONNEES",
+      "fichier": "SPEC/20-MODELE-DONNEES/08-base64-et-obfuscation.md",
+      "ligne": 80,
+      "enonce": "Le décodage DOUT être tolerant : un caractère Base64 invalide ou un padding absent ne doit pas faire échouer le chargement entier du catalogue.",
+      "alias": []
+    },
+    {
+      "id": "DUC-V2-166",
+      "couche": "20-MODELE-DONNEES",
+      "fichier": "SPEC/20-MODELE-DONNEES/08-base64-et-obfuscation.md",
+      "ligne": 84,
+      "enonce": "Un décodage en échec doit produire une question marquée `statut = 'suspendue'` et non une exception qui bloque l'application.",
+      "alias": []
+    },
+    {
+      "id": "DUC-V2-167",
+      "couche": "20-MODELE-DONNEES",
+      "fichier": "SPEC/20-MODELE-DONNEES/08-base64-et-obfuscation.md",
+      "ligne": 103,
+      "enonce": "Seuls `reponses_correctes` et `explication` doivent être encodés dans le format livré.",
+      "alias": []
+    },
+    {
+      "id": "DUC-V2-168",
+      "couche": "20-MODELE-DONNEES",
+      "fichier": "SPEC/20-MODELE-DONNEES/08-base64-et-obfuscation.md",
+      "ligne": 126,
+      "enonce": "L'encodage UTF-8 DOUT passer par `TextEncoder`, jamais par `unescape(encodeURIComponent(...))`.",
+      "alias": []
+    },
+    {
+      "id": "DUC-V2-169",
+      "couche": "20-MODELE-DONNEES",
+      "fichier": "SPEC/20-MODELE-DONNEES/08-base64-et-obfuscation.md",
+      "ligne": 144,
+      "enonce": "Le décodeur DOUT accepter les variantes URL-safe (`-`/`_`) par tolérance, tout en émettant le format standard.",
+      "alias": []
+    },
+    {
+      "id": "DUC-V2-170",
+      "couche": "20-MODELE-DONNEES",
+      "fichier": "SPEC/20-MODELE-DONNEES/08-base64-et-obfuscation.md",
+      "ligne": 167,
+      "enonce": "Le pipeline DOUT produire un Base64 déterministe, reproductible bit à bit entre deux exécutions sur la même entrée.",
+      "alias": []
+    },
+    {
+      "id": "DUC-V2-171",
+      "couche": "20-MODELE-DONNEES",
+      "fichier": "SPEC/20-MODELE-DONNEES/08-base64-et-obfuscation.md",
+      "ligne": 171,
+      "enonce": "Un test de non-régression DOUT vérifier que l'encodeur JavaScript et l'encodeur Python produisent la **même chaîne** pour un jeu d'échantillon.",
+      "alias": []
+    },
+    {
+      "id": "DUC-V2-172",
+      "couche": "20-MODELE-DONNEES",
+      "fichier": "SPEC/20-MODELE-DONNEES/08-base64-et-obfuscation.md",
+      "ligne": 185,
+      "enonce": "Aucune fonctionnalité de la V2 ne doit reposer sur l'obfuscation pour garantir une intégrité ou un secret.",
+      "alias": []
+    },
+    {
+      "id": "DUC-V2-173",
+      "couche": "20-MODELE-DONNEES",
+      "fichier": "SPEC/20-MODELE-DONNEES/08-base64-et-obfuscation.md",
+      "ligne": 188,
+      "enonce": "Les scores affichés au candidat DOIVENT être présentés comme des indicateurs d'apprentissage, jamais comme une attestation d'intégrité.",
+      "alias": []
+    },
+    {
+      "id": "DUC-V2-174",
+      "couche": "20-MODELE-DONNEES",
+      "fichier": "SPEC/20-MODELE-DONNEES/08-base64-et-obfuscation.md",
+      "ligne": 209,
+      "enonce": "L'empreinte d'un domaine DOUT être calculée sur le contenu décodé canonique, et non sur le fichier livré.",
+      "alias": []
+    },
+    {
+      "id": "DUC-V2-175",
+      "couche": "20-MODELE-DONNEES",
+      "fichier": "SPEC/20-MODELE-DONNEES/08-base64-et-obfuscation.md",
+      "ligne": 212,
+      "enonce": "Le manifeste DOUT permettre de détecter un domaine modifié sans recharger le catalogue entier.",
+      "alias": []
+    },
+    {
+      "id": "DUC-V2-176",
+      "couche": "20-MODELE-DONNEES",
+      "fichier": "SPEC/20-MODELE-DONNEES/09-catalogue-et-manifeste.md",
+      "ligne": 31,
+      "enonce": "Tous les 15 domaines doivent avoir un fichier, même vide. Un domaine sans fichier est traité comme un domaine sans question.",
+      "alias": []
+    },
+    {
+      "id": "DUC-V2-177",
+      "couche": "20-MODELE-DONNEES",
+      "fichier": "SPEC/20-MODELE-DONNEES/09-catalogue-et-manifeste.md",
+      "ligne": 35,
+      "enonce": "Chaque fichier de domaine DOUT contenir un tableau JSON d'objets Question, et rien d'autre.",
+      "alias": []
+    },
+    {
+      "id": "DUC-V2-178",
+      "couche": "20-MODELE-DONNEES",
+      "fichier": "SPEC/20-MODELE-DONNEES/09-catalogue-et-manifeste.md",
+      "ligne": 114,
+      "enonce": "La somme des `nombre` par domaine doit être exactement égale à `nombre_questions`.",
+      "alias": []
+    },
+    {
+      "id": "DUC-V2-179",
+      "couche": "20-MODELE-DONNEES",
+      "fichier": "SPEC/20-MODELE-DONNEES/09-catalogue-et-manifeste.md",
+      "ligne": 146,
+      "enonce": "Le `slug` de chaque entrée du manifeste DOUT être obtenu par la règle `slug = domaine.replace('_', '-')`, et le champ `fichier` DOUT valoir `slug + '.json'`.",
+      "alias": []
+    },
+    {
+      "id": "DUC-V2-180",
+      "couche": "20-MODELE-DONNEES",
+      "fichier": "SPEC/20-MODELE-DONNEES/09-catalogue-et-manifeste.md",
+      "ligne": 150,
+      "enonce": "Le client DOUT résoudre le fichier d'un domaine par cette même règle, et ne DOUT maintenir aucune table de correspondance séparée.",
+      "alias": []
+    },
+    {
+      "id": "DUC-V2-181",
+      "couche": "20-MODELE-DONNEES",
+      "fichier": "SPEC/20-MODELE-DONNEES/09-catalogue-et-manifeste.md",
+      "ligne": 154,
+      "enonce": "Le `domaine` porté par chaque question d'un fichier DOUT être exactement le domaine dont le nom dérive ce fichier, vérifié par la règle inverse `fichier.removesuffix('.json').replace('-', '_')`.",
+      "alias": []
+    },
+    {
+      "id": "DUC-V2-182",
+      "couche": "20-MODELE-DONNEES",
+      "fichier": "SPEC/20-MODELE-DONNEES/09-catalogue-et-manifeste.md",
+      "ligne": 158,
+      "enonce": "La version du manifeste doit suivre le semver :",
+      "alias": []
+    },
+    {
+      "id": "DUC-V2-183",
+      "couche": "20-MODELE-DONNEES",
+      "fichier": "SPEC/20-MODELE-DONNEES/09-catalogue-et-manifeste.md",
+      "ligne": 187,
+      "enonce": "La compilation DOUT être atomique : en cas d'erreur, aucun fichier du catalogue n'est modifié.",
+      "alias": [
+        {
+          "fichier": "SPEC/50-CONTENU/01-chaine-production.md",
+          "ligne": 159
+        }
+      ]
+    },
+    {
+      "id": "DUC-V2-184",
+      "couche": "20-MODELE-DONNEES",
+      "fichier": "SPEC/20-MODELE-DONNEES/09-catalogue-et-manifeste.md",
+      "ligne": 190,
+      "enonce": "La compilation DOUT échouer si le catalogue est vide, et refuser de publier un catalogue de moins de 1 000 questions sans `--force-explicite` et une raison fournie.",
+      "alias": []
+    },
+    {
+      "id": "DUC-V2-185",
+      "couche": "20-MODELE-DONNEES",
+      "fichier": "SPEC/20-MODELE-DONNEES/09-catalogue-et-manifeste.md",
+      "ligne": 194,
+      "enonce": "La compilation DOUT échouer si un domaine contient moins de 3 questions `publie` alors que le domaine est listé comme actif dans une épreuve.",
+      "alias": []
+    },
+    {
+      "id": "DUC-V2-186",
+      "couche": "20-MODELE-DONNEES",
+      "fichier": "SPEC/20-MODELE-DONNEES/09-catalogue-et-manifeste.md",
+      "ligne": 198,
+      "enonce": "Le manifeste ne DOUT être écrit que si tous les contrôles préalables passent.",
+      "alias": []
+    },
+    {
+      "id": "DUC-V2-187",
+      "couche": "20-MODELE-DONNEES",
+      "fichier": "SPEC/20-MODELE-DONNEES/09-catalogue-et-manifeste.md",
+      "ligne": 221,
+      "enonce": "La compilation DOUT échouer si un identifiant figure à la fois dans le catalogue et dans la liste des réservés.",
+      "alias": []
+    },
+    {
+      "id": "DUC-V2-188",
+      "couche": "20-MODELE-DONNEES",
+      "fichier": "SPEC/20-MODELE-DONNEES/09-catalogue-et-manifeste.md",
+      "ligne": 241,
+      "enonce": "Les contrôles bloquants DOIVENT faire échouer la compilation.",
+      "alias": []
+    },
+    {
+      "id": "DUC-V2-189",
+      "couche": "20-MODELE-DONNEES",
+      "fichier": "SPEC/20-MODELE-DONNEES/09-catalogue-et-manifeste.md",
+      "ligne": 244,
+      "enonce": "Les avertissements DOIVENT être listés dans le rapport de compilation, avec le compte par type.",
+      "alias": []
+    },
+    {
+      "id": "DUC-V2-190",
+      "couche": "20-MODELE-DONNEES",
+      "fichier": "SPEC/20-MODELE-DONNEES/09-catalogue-et-manifeste.md",
+      "ligne": 247,
+      "enonce": "La distribution des bonnes réponses sur les 1 360 questions DOUT être vérifiée à la compilation, et l'écart entre l'indice le plus et le moins fréquent doit être ≤ 1 pour 1 000 questions.",
+      "alias": []
+    },
+    {
+      "id": "DUC-V2-191",
+      "couche": "20-MODELE-DONNEES",
+      "fichier": "SPEC/20-MODELE-DONNEES/09-catalogue-et-manifeste.md",
+      "ligne": 253,
+      "enonce": "Le client DOUT comparer la version du manifeste distant à la version locale avant tout téléchargement.",
+      "alias": []
+    },
+    {
+      "id": "DUC-V2-192",
+      "couche": "20-MODELE-DONNEES",
+      "fichier": "SPEC/20-MODELE-DONNEES/09-catalogue-et-manifeste.md",
+      "ligne": 259,
+      "enonce": "Un domaine dont le téléchargement échoue DOUT conserver sa version locale, et l'échec ne doit pas empêcher l'utilisation du reste du catalogue.",
+      "alias": []
+    },
+    {
+      "id": "DUC-V2-193",
+      "couche": "20-MODELE-DONNEES",
+      "fichier": "SPEC/20-MODELE-DONNEES/09-catalogue-et-manifeste.md",
+      "ligne": 263,
+      "enonce": "Le manifeste DOIT être mis en cache par le service worker, afin que la comparaison de version fonctionne hors-ligne.",
+      "alias": []
+    },
+    {
+      "id": "DUC-V2-194",
+      "couche": "20-MODELE-DONNEES",
+      "fichier": "SPEC/20-MODELE-DONNEES/10-base-cloud.md",
+      "ligne": 11,
+      "enonce": "Le fichier `sql/supabase-schema.sql` du dépôt V2 DOUT être une copie exacte du fichier normatif `SPEC/20-MODELE-DONNEES/04-sql-supabase.sql`, régénérée par la chaîne d'outils.",
+      "alias": []
+    },
+    {
+      "id": "DUC-V2-195",
+      "couche": "20-MODELE-DONNEES",
+      "fichier": "SPEC/20-MODELE-DONNEES/10-base-cloud.md",
+      "ligne": 16,
+      "enonce": "Un seul chemin d'exécution du DDL cloud ne DOIT être cité dans la documentation : `sql/supabase-schema.sql`.",
+      "alias": []
+    },
+    {
+      "id": "DUC-V2-196",
+      "couche": "20-MODELE-DONNEES",
+      "fichier": "SPEC/20-MODELE-DONNEES/10-base-cloud.md",
+      "ligne": 41,
+      "enonce": "Les énumérations DOIVENT être représentées par des tables de référence, et non par des types `enum` : ajouter une valeur ne doit pas nécessiter une migration destructrice.",
+      "alias": []
+    },
+    {
+      "id": "DUC-V2-197",
+      "couche": "20-MODELE-DONNEES",
+      "fichier": "SPEC/20-MODELE-DONNEES/10-base-cloud.md",
+      "ligne": 45,
+      "enonce": "La table `modes_session` DOIT contenir exactement les quatre modes `standard`, `unidisciplinaire`, `entrainement` et `specialite`, et la contrainte de clé étrangère sur `exam_sessions.mode` DOIT les accepter tous les quatre.",
+      "alias": [
+        {
+          "fichier": "SPEC/30-FONCTIONNEL/01-modes-et-epreuves.md",
+          "ligne": 196
+        }
+      ]
+    },
+    {
+      "id": "DUC-V2-198",
+      "couche": "20-MODELE-DONNEES",
+      "fichier": "SPEC/20-MODELE-DONNEES/10-base-cloud.md",
+      "ligne": 96,
+      "enonce": "La colonne `question_id` DOIT être en `varchar(64)` — et non `varchar(32)` comme en V1 — afin d'accepter les identifiants normalisés `{PREFIXE}-{DOMAINE}-{NNNN}`, et la contrainte `unique (user_id, question_id)` DOUT exister.",
+      "alias": []
+    },
+    {
+      "id": "DUC-V2-199",
+      "couche": "20-MODELE-DONNEES",
+      "fichier": "SPEC/20-MODELE-DONNEES/10-base-cloud.md",
+      "ligne": 123,
+      "enonce": "`est_admin()` DOIT être une fonction `SECURITY DEFINER` avec `search_path` fixé, et EXÉCUTE DOIT être révoqué à `anon` et `public`, accordé à `authenticated`.",
+      "alias": []
+    },
+    {
+      "id": "DUC-V2-200",
+      "couche": "20-MODELE-DONNEES",
+      "fichier": "SPEC/20-MODELE-DONNEES/10-base-cloud.md",
+      "ligne": 127,
+      "enonce": "Le profil `profiles` DOIT être créé automatiquement à l'inscription, par un déclencheur `AFTER INSERT ON auth.users`, et non par le client.",
+      "alias": [
+        {
+          "fichier": "SPEC/30-FONCTIONNEL/07-authentification-et-comptes.md",
+          "ligne": 57
+        }
+      ]
+    },
+    {
+      "id": "DUC-V2-201",
+      "couche": "20-MODELE-DONNEES",
+      "fichier": "SPEC/20-MODELE-DONNEES/10-base-cloud.md",
+      "ligne": 140,
+      "enonce": "La RLS DOIT être activée sur les quatre tables `profiles`, `exam_sessions`, `question_reports` et `report_reviews`.",
+      "alias": []
+    },
+    {
+      "id": "DUC-V2-202",
+      "couche": "20-MODELE-DONNEES",
+      "fichier": "SPEC/20-MODELE-DONNEES/10-base-cloud.md",
+      "ligne": 143,
+      "enonce": "Toutes les politiques d'administration DOIVENT s'appuyer sur `public.est_admin()`, et non sur une comparaison directe de rôle dans chaque politique.",
+      "alias": []
+    },
+    {
+      "id": "DUC-V2-203",
+      "couche": "20-MODELE-DONNEES",
+      "fichier": "SPEC/20-MODELE-DONNEES/10-base-cloud.md",
+      "ligne": 147,
+      "enonce": "Un utilisateur non-admin ne DOIT pouvoir lire que la ligne de profil qui le concerne.",
+      "alias": []
+    },
+    {
+      "id": "DUC-V2-204",
+      "couche": "20-MODELE-DONNEES",
+      "fichier": "SPEC/20-MODELE-DONNEES/10-base-cloud.md",
+      "ligne": 150,
+      "enonce": "La mise à jour de `est_autorise` DOIT être réservée : `UPDATE` global révoqué à `authenticated`, seul `UPDATE (est_autorise)` accordé, et la politique vérifie `est_admin()`.",
+      "alias": []
+    },
+    {
+      "id": "DUC-V2-205",
+      "couche": "20-MODELE-DONNEES",
+      "fichier": "SPEC/20-MODELE-DONNEES/10-base-cloud.md",
+      "ligne": 165,
+      "enonce": "Le rôle `anon` ne DOIT recevoir aucun droit en lecture ni en écriture sur les tables de la plateforme.",
+      "alias": []
+    },
+    {
+      "id": "DUC-V2-206",
+      "couche": "20-MODELE-DONNEES",
+      "fichier": "SPEC/20-MODELE-DONNEES/10-base-cloud.md",
+      "ligne": 178,
+      "enonce": "Le schéma cloud ne DOIT pas contenir de table `questions` : le catalogue est un artefact versionné dans le dépôt, embarqué dans l'application.",
+      "alias": []
+    },
+    {
+      "id": "DUC-V2-207",
+      "couche": "20-MODELE-DONNEES",
+      "fichier": "SPEC/20-MODELE-DONNEES/10-base-cloud.md",
+      "ligne": 195,
+      "enonce": "La promotion d'un compte en administrateur DOIT se faire par une instruction SQL explicite, jamais par l'interface.",
+      "alias": []
+    },
+    {
+      "id": "DUC-V2-251",
+      "couche": "30-FONCTIONNEL",
+      "fichier": "SPEC/30-FONCTIONNEL/01-modes-et-epreuves.md",
+      "ligne": 84,
+      "enonce": "L'entraînement par matière DOUT proposer uniquement les matières disposant d'au moins 3 questions publiées.",
+      "alias": []
+    },
+    {
+      "id": "DUC-V2-252",
+      "couche": "30-FONCTIONNEL",
+      "fichier": "SPEC/30-FONCTIONNEL/01-modes-et-epreuves.md",
+      "ligne": 87,
+      "enonce": "L'entraînement par matière DOUT tirer 40 questions de la matière choisie et durer 40 minutes.",
+      "alias": []
+    },
+    {
+      "id": "DUC-V2-253",
+      "couche": "30-FONCTIONNEL",
+      "fichier": "SPEC/30-FONCTIONNEL/01-modes-et-epreuves.md",
+      "ligne": 125,
+      "enonce": "Le mode révision libre ne DOIT PAS alimenter les statistiques par question.",
+      "alias": []
+    },
+    {
+      "id": "DUC-V2-254",
+      "couche": "30-FONCTIONNEL",
+      "fichier": "SPEC/30-FONCTIONNEL/01-modes-et-epreuves.md",
+      "ligne": 128,
+      "enonce": "Le mode révision libre ne DOUT PAS créer d'entrée de reprise de séance.",
+      "alias": [
+        {
+          "fichier": "SPEC/30-FONCTIONNEL/04-session-et-chronometre.md",
+          "ligne": 245
+        }
+      ]
+    },
+    {
+      "id": "DUC-V2-255",
+      "couche": "30-FONCTIONNEL",
+      "fichier": "SPEC/30-FONCTIONNEL/01-modes-et-epreuves.md",
+      "ligne": 131,
+      "enonce": "Une session de révision libre DOUT être enregistrée dans l'historique local.",
+      "alias": []
+    },
+    {
+      "id": "DUC-V2-256",
+      "couche": "30-FONCTIONNEL",
+      "fichier": "SPEC/30-FONCTIONNEL/01-modes-et-epreuves.md",
+      "ligne": 134,
+      "enonce": "Une session de révision libre DOUT être mise en file de synchronisation cloud comme toute autre session.",
+      "alias": []
+    },
+    {
+      "id": "DUC-V2-257",
+      "couche": "30-FONCTIONNEL",
+      "fichier": "SPEC/30-FONCTIONNEL/01-modes-et-epreuves.md",
+      "ligne": 137,
+      "enonce": "En révision libre, l'explication et la bonne réponse DOIVENT s'afficher immédiatement après la validation de la question.",
+      "alias": [
+        {
+          "fichier": "SPEC/30-FONCTIONNEL/04-session-et-chronometre.md",
+          "ligne": 111
+        }
+      ]
+    },
+    {
+      "id": "DUC-V2-258",
+      "couche": "30-FONCTIONNEL",
+      "fichier": "SPEC/30-FONCTIONNEL/01-modes-et-epreuves.md",
+      "ligne": 141,
+      "enonce": "En révision libre, le chronomètre DOUT être absent.",
+      "alias": []
+    },
+    {
+      "id": "DUC-V2-259",
+      "couche": "30-FONCTIONNEL",
+      "fichier": "SPEC/30-FONCTIONNEL/01-modes-et-epreuves.md",
+      "ligne": 144,
+      "enonce": "La longueur par défaut de la révision libre est de 20 questions.",
+      "alias": [
+        {
+          "fichier": "SPEC/30-FONCTIONNEL/02-navigation-et-ecrans.md",
+          "ligne": 168
+        }
+      ]
+    },
+    {
+      "id": "DUC-V2-260",
+      "couche": "30-FONCTIONNEL",
+      "fichier": "SPEC/30-FONCTIONNEL/01-modes-et-epreuves.md",
+      "ligne": 181,
+      "enonce": "Toutes les épreuves DOIVENT mélanger l'ordre des questions et l'ordre des propositions.",
+      "alias": []
+    },
+    {
+      "id": "DUC-V2-261",
+      "couche": "30-FONCTIONNEL",
+      "fichier": "SPEC/30-FONCTIONNEL/01-modes-et-epreuves.md",
+      "ligne": 184,
+      "enonce": "Après validation d'une réponse, le candidat ne DOUT PAS pouvoir revenir à la question précédente.",
+      "alias": [
+        {
+          "fichier": "SPEC/30-FONCTIONNEL/02-navigation-et-ecrans.md",
+          "ligne": 210
+        }
+      ]
+    },
+    {
+      "id": "DUC-V2-262",
+      "couche": "30-FONCTIONNEL",
+      "fichier": "SPEC/30-FONCTIONNEL/02-navigation-et-ecrans.md",
+      "ligne": 28,
+      "enonce": "L'application DOUT comporter exactement quatre écrans : accueil, session, bilan et administration.",
+      "alias": []
+    },
+    {
+      "id": "DUC-V2-263",
+      "couche": "30-FONCTIONNEL",
+      "fichier": "SPEC/30-FONCTIONNEL/02-navigation-et-ecrans.md",
+      "ligne": 31,
+      "enonce": "L'affichage d'un écran DOUT remonter la page en haut.",
+      "alias": []
+    },
+    {
+      "id": "DUC-V2-264",
+      "couche": "30-FONCTIONNEL",
+      "fichier": "SPEC/30-FONCTIONNEL/02-navigation-et-ecrans.md",
+      "ligne": 34,
+      "enonce": "Un écran non autorisé (administration pour un non-admin) ne DOUT pas être rendu.",
+      "alias": []
+    },
+    {
+      "id": "DUC-V2-265",
+      "couche": "30-FONCTIONNEL",
+      "fichier": "SPEC/30-FONCTIONNEL/02-navigation-et-ecrans.md",
+      "ligne": 47,
+      "enonce": "Chaque modale DOUT pouvoir être fermée par le bouton de fermeture, par la touche `Échap` et par un clic sur l'arrière-plan.",
+      "alias": []
+    },
+    {
+      "id": "DUC-V2-266",
+      "couche": "30-FONCTIONNEL",
+      "fichier": "SPEC/30-FONCTIONNEL/02-navigation-et-ecrans.md",
+      "ligne": 51,
+      "enonce": "Une modale ouverte DOUT piéger le focus et le renvoyer à la fermeture.",
+      "alias": [
+        {
+          "fichier": "SPEC/40-INTERFACE/02-composants.md",
+          "ligne": 146
+        }
+      ]
+    },
+    {
+      "id": "DUC-V2-267",
+      "couche": "30-FONCTIONNEL",
+      "fichier": "SPEC/30-FONCTIONNEL/02-navigation-et-ecrans.md",
+      "ligne": 111,
+      "enonce": "Le bandeau de reprise DOUT être visible sur l'écran d'accueil lorsqu'une session est en cours.",
+      "alias": []
+    },
+    {
+      "id": "DUC-V2-268",
+      "couche": "30-FONCTIONNEL",
+      "fichier": "SPEC/30-FONCTIONNEL/02-navigation-et-ecrans.md",
+      "ligne": 114,
+      "enonce": "Le bandeau de reprise DOUT afficher la position, la matière et le nombre total de questions.",
+      "alias": []
+    },
+    {
+      "id": "DUC-V2-269",
+      "couche": "30-FONCTIONNEL",
+      "fichier": "SPEC/30-FONCTIONNEL/02-navigation-et-ecrans.md",
+      "ligne": 122,
+      "enonce": "Les quatre statistiques rapides DOIVENT être calculées à partir des données locales réelles.",
+      "alias": []
+    },
+    {
+      "id": "DUC-V2-270",
+      "couche": "30-FONCTIONNEL",
+      "fichier": "SPEC/30-FONCTIONNEL/02-navigation-et-ecrans.md",
+      "ligne": 139,
+      "enonce": "La section progression DOUT afficher la couverture, la barre, le décompte, le détail par matière, l'évolution et les conseils.",
+      "alias": []
+    },
+    {
+      "id": "DUC-V2-271",
+      "couche": "30-FONCTIONNEL",
+      "fichier": "SPEC/30-FONCTIONNEL/02-navigation-et-ecrans.md",
+      "ligne": 143,
+      "enonce": "Le détail par matière ne DOUT afficher que les domaines effectivement travaillés.",
+      "alias": []
+    },
+    {
+      "id": "DUC-V2-272",
+      "couche": "30-FONCTIONNEL",
+      "fichier": "SPEC/30-FONCTIONNEL/02-navigation-et-ecrans.md",
+      "ligne": 162,
+      "enonce": "Les sélecteurs de matière DOIVENT être construits à partir du catalogue chargé, jamais d'une liste figée.",
+      "alias": []
+    },
+    {
+      "id": "DUC-V2-273",
+      "couche": "30-FONCTIONNEL",
+      "fichier": "SPEC/30-FONCTIONNEL/02-navigation-et-ecrans.md",
+      "ligne": 165,
+      "enonce": "Le sélecteur de matière DOIT exclure les domaines disposant de moins de 3 questions publiées.",
+      "alias": []
+    },
+    {
+      "id": "DUC-V2-274",
+      "couche": "30-FONCTIONNEL",
+      "fichier": "SPEC/30-FONCTIONNEL/02-navigation-et-ecrans.md",
+      "ligne": 203,
+      "enonce": "L'écran de session DOUT afficher le chronomètre, la matière, le compteur de questions, la barre de progression, l'énoncé, les quatre propositions et l'action principale.",
+      "alias": []
+    },
+    {
+      "id": "DUC-V2-275",
+      "couche": "30-FONCTIONNEL",
+      "fichier": "SPEC/30-FONCTIONNEL/02-navigation-et-ecrans.md",
+      "ligne": 207,
+      "enonce": "Les propositions DOIVENT être identifiées par les lettres A, B, C, D.",
+      "alias": []
+    },
+    {
+      "id": "DUC-V2-276",
+      "couche": "30-FONCTIONNEL",
+      "fichier": "SPEC/30-FONCTIONNEL/02-navigation-et-ecrans.md",
+      "ligne": 213,
+      "enonce": "Le bouton de retour à l'accueil DOUT demander confirmation si des réponses ont déjà été données.",
+      "alias": []
+    },
+    {
+      "id": "DUC-V2-277",
+      "couche": "30-FONCTIONNEL",
+      "fichier": "SPEC/30-FONCTIONNEL/02-navigation-et-ecrans.md",
+      "ligne": 245,
+      "enonce": "L'écran d'administration DOIT être accessible uniquement à un utilisateur de rôle `admin`.",
+      "alias": []
+    },
+    {
+      "id": "DUC-V2-278",
+      "couche": "30-FONCTIONNEL",
+      "fichier": "SPEC/30-FONCTIONNEL/02-navigation-et-ecrans.md",
+      "ligne": 248,
+      "enonce": "L'écran d'administration DOUT présenter les KPI, le graphique, la table des comptes et la table des signalements.",
+      "alias": []
+    },
+    {
+      "id": "DUC-V2-279",
+      "couche": "30-FONCTIONNEL",
+      "fichier": "SPEC/30-FONCTIONNEL/02-navigation-et-ecrans.md",
+      "ligne": 264,
+      "enonce": "Chaque navigation DOUT être réversible par une action explicite, à l'exception de la fin de session.",
+      "alias": []
+    },
+    {
+      "id": "DUC-V2-280",
+      "couche": "30-FONCTIONNEL",
+      "fichier": "SPEC/30-FONCTIONNEL/02-navigation-et-ecrans.md",
+      "ligne": 267,
+      "enonce": "Toute navigation qui interrompt une session en cours DOUT demander confirmation.",
+      "alias": []
+    },
+    {
+      "id": "DUC-V2-281",
+      "couche": "30-FONCTIONNEL",
+      "fichier": "SPEC/30-FONCTIONNEL/02-navigation-et-ecrans.md",
+      "ligne": 278,
+      "enonce": "La mise en page DOUT être utilisable à 360 px de large.",
+      "alias": [
+        {
+          "fichier": "SPEC/40-INTERFACE/03-responsive-et-accessibilite.md",
+          "ligne": 54
+        }
+      ]
+    },
+    {
+      "id": "DUC-V2-282",
+      "couche": "30-FONCTIONNEL",
+      "fichier": "SPEC/30-FONCTIONNEL/02-navigation-et-ecrans.md",
+      "ligne": 281,
+      "enonce": "Aucun élément interactif ne DOUT avoir une cible tactile inférieure à 44 × 44 px sur mobile.",
+      "alias": [
+        {
+          "fichier": "SPEC/40-INTERFACE/03-responsive-et-accessibilite.md",
+          "ligne": 57
+        }
+      ]
+    },
+    {
+      "id": "DUC-V2-283",
+      "couche": "30-FONCTIONNEL",
+      "fichier": "SPEC/30-FONCTIONNEL/02-navigation-et-ecrans.md",
+      "ligne": 284,
+      "enonce": "Les tableaux d'administration DOIVENT être scrollables horizontalement sur mobile, sans tronquer les colonnes.",
+      "alias": [
+        {
+          "fichier": "SPEC/40-INTERFACE/02-composants.md",
+          "ligne": 167
+        }
+      ]
+    },
+    {
+      "id": "DUC-V2-284",
+      "couche": "30-FONCTIONNEL",
+      "fichier": "SPEC/30-FONCTIONNEL/02-navigation-et-ecrans.md",
+      "ligne": 299,
+      "enonce": "Le compteur de questions DOIT être annoncé par un lecteur d'écran lors du changement.",
+      "alias": [
+        {
+          "fichier": "SPEC/40-INTERFACE/03-responsive-et-accessibilite.md",
+          "ligne": 112
+        }
+      ]
+    },
+    {
+      "id": "DUC-V2-285",
+      "couche": "30-FONCTIONNEL",
+      "fichier": "SPEC/30-FONCTIONNEL/02-navigation-et-ecrans.md",
+      "ligne": 302,
+      "enonce": "Les animations DOIVENT être désactivées si `prefers-reduced-motion: reduce` est actif.",
+      "alias": [
+        {
+          "fichier": "SPEC/40-INTERFACE/01-design-system.md",
+          "ligne": 211
+        },
+        {
+          "fichier": "SPEC/40-INTERFACE/03-responsive-et-accessibilite.md",
+          "ligne": 139
+        }
+      ]
+    },
+    {
+      "id": "DUC-V2-286",
+      "couche": "30-FONCTIONNEL",
+      "fichier": "SPEC/30-FONCTIONNEL/02-navigation-et-ecrans.md",
+      "ligne": 305,
+      "enonce": "Toute action déclenchable au pointeur DOIT l'être aussi au clavier.",
+      "alias": []
+    },
+    {
+      "id": "DUC-V2-287",
+      "couche": "30-FONCTIONNEL",
+      "fichier": "SPEC/30-FONCTIONNEL/03-tirage-et-composition.md",
+      "ligne": 15,
+      "enonce": "Le moteur de tirage DOIT être une fonction pure, sans effet de bord, paramétrable par une source d'aléatoire.",
+      "alias": []
+    },
+    {
+      "id": "DUC-V2-288",
+      "couche": "30-FONCTIONNEL",
+      "fichier": "SPEC/30-FONCTIONNEL/03-tirage-et-composition.md",
+      "ligne": 58,
+      "enonce": "Le tirage doit produire un **rapport de composition** indiquant le nombre de questions effectivement tirées par domaine et par thème, et le déficit éventuel.",
+      "alias": []
+    },
+    {
+      "id": "DUC-V2-289",
+      "couche": "30-FONCTIONNEL",
+      "fichier": "SPEC/30-FONCTIONNEL/03-tirage-et-composition.md",
+      "ligne": 62,
+      "enonce": "Si le déficit est supérieur à zéro, l'épreuve ne DOIT PAS être proposée au candidat ; un message explicite doit indiquer ce qui manque.",
+      "alias": []
+    },
+    {
+      "id": "DUC-V2-290",
+      "couche": "30-FONCTIONNEL",
+      "fichier": "SPEC/30-FONCTIONNEL/03-tirage-et-composition.md",
+      "ligne": 77,
+      "enonce": "La répartition proportionnelle DOUT utiliser la formule `max(1, min(disponibles, round(quota × disponibles / total_disponible)))`.",
+      "alias": []
+    },
+    {
+      "id": "DUC-V2-291",
+      "couche": "30-FONCTIONNEL",
+      "fichier": "SPEC/30-FONCTIONNEL/03-tirage-et-composition.md",
+      "ligne": 99,
+      "enonce": "L'ajustement DOUT garantir que la somme des quotas par section est exactement égale au quota de la section, dès que le total disponible le permet.",
+      "alias": []
+    },
+    {
+      "id": "DUC-V2-292",
+      "couche": "30-FONCTIONNEL",
+      "fichier": "SPEC/30-FONCTIONNEL/03-tirage-et-composition.md",
+      "ligne": 113,
+      "enonce": "Les trois modes de répartition DOIVENT être implémentés et testés.",
+      "alias": []
+    },
+    {
+      "id": "DUC-V2-293",
+      "couche": "30-FONCTIONNEL",
+      "fichier": "SPEC/30-FONCTIONNEL/03-tirage-et-composition.md",
+      "ligne": 137,
+      "enonce": "Le mélange des propositions DOUT recalculer les index des bonnes réponses après permutation.",
+      "alias": []
+    },
+    {
+      "id": "DUC-V2-294",
+      "couche": "30-FONCTIONNEL",
+      "fichier": "SPEC/30-FONCTIONNEL/03-tirage-et-composition.md",
+      "ligne": 140,
+      "enonce": "Une question `multiple` DOUT conserver l'ensemble de ses bonnes réponses après permutation, et l'ordre des propositions ne doit pas changer la justesse.",
+      "alias": []
+    },
+    {
+      "id": "DUC-V2-295",
+      "couche": "30-FONCTIONNEL",
+      "fichier": "SPEC/30-FONCTIONNEL/03-tirage-et-composition.md",
+      "ligne": 144,
+      "enonce": "Le tirage DOUT produire des questions",
+      "alias": []
+    },
+    {
+      "id": "DUC-V2-296",
+      "couche": "30-FONCTIONNEL",
+      "fichier": "SPEC/30-FONCTIONNEL/03-tirage-et-composition.md",
+      "ligne": 173,
+      "enonce": "Le tirage de la culture générale DOUT alterner entre les thèmes prioritaires, afin qu'aucun thème ne dépasse 40 % du quota.",
+      "alias": []
+    },
+    {
+      "id": "DUC-V2-297",
+      "couche": "30-FONCTIONNEL",
+      "fichier": "SPEC/30-FONCTIONNEL/03-tirage-et-composition.md",
+      "ligne": 177,
+      "enonce": "Le tirage de la culture générale DOUT compléter par les thèmes complémentaires si les thèmes prioritaires sont insuffisants.",
+      "alias": []
+    },
+    {
+      "id": "DUC-V2-298",
+      "couche": "30-FONCTIONNEL",
+      "fichier": "SPEC/30-FONCTIONNEL/03-tirage-et-composition.md",
+      "ligne": 181,
+      "enonce": "Si le quota de culture générale reste impossible à satisfaire, l'épreuve DOUT être refusée avec un message nommant le nombre de questions manquantes.",
+      "alias": []
+    },
+    {
+      "id": "DUC-V2-299",
+      "couche": "30-FONCTIONNEL",
+      "fichier": "SPEC/30-FONCTIONNEL/03-tirage-et-composition.md",
+      "ligne": 189,
+      "enonce": "L'ordre des questions DOUT être tiré aléatoirement à chaque lancement d'épreuve.",
+      "alias": []
+    },
+    {
+      "id": "DUC-V2-300",
+      "couche": "30-FONCTIONNEL",
+      "fichier": "SPEC/30-FONCTIONNEL/03-tirage-et-composition.md",
+      "ligne": 192,
+      "enonce": "Deux lancements successifs de la même épreuve sur le même catalogue ne DOIVENT pas produire le même ordre, sauf si la source d'aléatoire est explicitement injectée (cas de test).",
+      "alias": []
+    },
+    {
+      "id": "DUC-V2-301",
+      "couche": "30-FONCTIONNEL",
+      "fichier": "SPEC/30-FONCTIONNEL/03-tirage-et-composition.md",
+      "ligne": 210,
+      "enonce": "Le moteur de tirage DOUT accepter une source d'aléatoire injectable, afin que les tests soient reproductibles.",
+      "alias": []
+    },
+    {
+      "id": "DUC-V2-302",
+      "couche": "30-FONCTIONNEL",
+      "fichier": "SPEC/30-FONCTIONNEL/03-tirage-et-composition.md",
+      "ligne": 213,
+      "enonce": "Un tirage avec source déterministe DOUT produire exactement la même liste de questions à chaque exécution.",
+      "alias": []
+    },
+    {
+      "id": "DUC-V2-303",
+      "couche": "30-FONCTIONNEL",
+      "fichier": "SPEC/30-FONCTIONNEL/03-tirage-et-composition.md",
+      "ligne": 220,
+      "enonce": "Le moteur de tirage DOUT exclure toute question dont le `statut` n'est pas `publie`.",
+      "alias": []
+    },
+    {
+      "id": "DUC-V2-304",
+      "couche": "30-FONCTIONNEL",
+      "fichier": "SPEC/30-FONCTIONNEL/03-tirage-et-composition.md",
+      "ligne": 231,
+      "enonce": "Le tirage DOUT s'appuyer sur le catalogue local (IndexedDB), jamais sur un appel réseau.",
+      "alias": []
+    },
+    {
+      "id": "DUC-V2-305",
+      "couche": "30-FONCTIONNEL",
+      "fichier": "SPEC/30-FONCTIONNEL/03-tirage-et-composition.md",
+      "ligne": 248,
+      "enonce": "Le rapport de composition DOUT être journalisé (console + journal applicatif) à chaque lancement d'épreuve.",
+      "alias": []
+    },
+    {
+      "id": "DUC-V2-306",
+      "couche": "30-FONCTIONNEL",
+      "fichier": "SPEC/30-FONCTIONNEL/04-session-et-chronometre.md",
+      "ligne": 69,
+      "enonce": "Le démarrage d'une session DOUT être refusé avec un message explicite si la composition est incomplète.",
+      "alias": []
+    },
+    {
+      "id": "DUC-V2-307",
+      "couche": "30-FONCTIONNEL",
+      "fichier": "SPEC/30-FONCTIONNEL/04-session-et-chronometre.md",
+      "ligne": 72,
+      "enonce": "Une session abandonnée DOUT être enregistrée avec l'état `abandonnee` et ne pas compter dans les scores.",
+      "alias": [
+        {
+          "fichier": "SPEC/30-FONCTIONNEL/04-session-et-chronometre.md",
+          "ligne": 228
+        }
+      ]
+    },
+    {
+      "id": "DUC-V2-308",
+      "couche": "30-FONCTIONNEL",
+      "fichier": "SPEC/30-FONCTIONNEL/04-session-et-chronometre.md",
+      "ligne": 100,
+      "enonce": "Une question sans réponse sélectionnée DOUT être refusée, avec un message expliquant pourquoi.",
+      "alias": []
+    },
+    {
+      "id": "DUC-V2-309",
+      "couche": "30-FONCTIONNEL",
+      "fichier": "SPEC/30-FONCTIONNEL/04-session-et-chronometre.md",
+      "ligne": 115,
+      "enonce": "Une réponse validée ne DOIT PAS pouvoir être modifiée.",
+      "alias": []
+    },
+    {
+      "id": "DUC-V2-310",
+      "couche": "30-FONCTIONNEL",
+      "fichier": "SPEC/30-FONCTIONNEL/04-session-et-chronometre.md",
+      "ligne": 151,
+      "enonce": "Un dépassement du temps prévu de plus de 30 secondes DOUT être considéré comme une anomalie et journalisé.",
+      "alias": []
+    },
+    {
+      "id": "DUC-V2-311",
+      "couche": "30-FONCTIONNEL",
+      "fichier": "SPEC/30-FONCTIONNEL/04-session-et-chronometre.md",
+      "ligne": 154,
+      "enonce": "Le chronomètre DOUT être absent des épreuves sans chronomètre.",
+      "alias": []
+    },
+    {
+      "id": "DUC-V2-312",
+      "couche": "30-FONCTIONNEL",
+      "fichier": "SPEC/30-FONCTIONNEL/04-session-et-chronometre.md",
+      "ligne": 157,
+      "enonce": "Le chronomètre DOUT s'afficher au format `mm:ss`, avec deux chiffres pour les minutes et les secondes.",
+      "alias": []
+    },
+    {
+      "id": "DUC-V2-313",
+      "couche": "30-FONCTIONNEL",
+      "fichier": "SPEC/30-FONCTIONNEL/04-session-et-chronometre.md",
+      "ligne": 160,
+      "enonce": "Le chronomètre DOUT passer en état visuel « urgent » sous 5 minutes restantes.",
+      "alias": [
+        {
+          "fichier": "SPEC/40-INTERFACE/02-composants.md",
+          "ligne": 200
+        }
+      ]
+    },
+    {
+      "id": "DUC-V2-314",
+      "couche": "30-FONCTIONNEL",
+      "fichier": "SPEC/30-FONCTIONNEL/04-session-et-chronometre.md",
+      "ligne": 168,
+      "enonce": "Le retour au premier plan DOUT déclencher un recalcul immédiat du temps restant.",
+      "alias": []
+    },
+    {
+      "id": "DUC-V2-315",
+      "couche": "30-FONCTIONNEL",
+      "fichier": "SPEC/30-FONCTIONNEL/04-session-et-chronometre.md",
+      "ligne": 203,
+      "enonce": "Une session terminée DOUT être enregistrée localement et mise en file de synchronisation cloud.",
+      "alias": []
+    },
+    {
+      "id": "DUC-V2-316",
+      "couche": "30-FONCTIONNEL",
+      "fichier": "SPEC/30-FONCTIONNEL/04-session-et-chronometre.md",
+      "ligne": 206,
+      "enonce": "La clôture DOUT exempler la feuille de correction et afficher l'écran de bilan.",
+      "alias": []
+    },
+    {
+      "id": "DUC-V2-317",
+      "couche": "30-FONCTIONNEL",
+      "fichier": "SPEC/30-FONCTIONNEL/04-session-et-chronometre.md",
+      "ligne": 209,
+      "enonce": "La synchronisation cloud ne DOUT PAS bloquer l'affichage du bilan.",
+      "alias": []
+    },
+    {
+      "id": "DUC-V2-318",
+      "couche": "30-FONCTIONNEL",
+      "fichier": "SPEC/30-FONCTIONNEL/04-session-et-chronometre.md",
+      "ligne": 225,
+      "enonce": "L'écran d'accueil DOUT proposer la reprise d'une session en cours, avec la position et la matière.",
+      "alias": []
+    },
+    {
+      "id": "DUC-V2-319",
+      "couche": "30-FONCTIONNEL",
+      "fichier": "SPEC/30-FONCTIONNEL/04-session-et-chronometre.md",
+      "ligne": 242,
+      "enonce": "L'état de reprise DOUT être sauvegardé après **chaque** validation de réponse.",
+      "alias": []
+    },
+    {
+      "id": "DUC-V2-320",
+      "couche": "30-FONCTIONNEL",
+      "fichier": "SPEC/30-FONCTIONNEL/04-session-et-chronometre.md",
+      "ligne": 256,
+      "enonce": "Le signalement ne DOUT PAS interrompre la session ni perdre la réponse déjà validée.",
+      "alias": []
+    },
+    {
+      "id": "DUC-V2-321",
+      "couche": "30-FONCTIONNEL",
+      "fichier": "SPEC/30-FONCTIONNEL/04-session-et-chronometre.md",
+      "ligne": 269,
+      "enonce": "La clôture d'une session DOUT être idempotente : un double déclenchement ne doit créer qu'une seule entrée dans l'historique.",
+      "alias": []
+    },
+    {
+      "id": "DUC-V2-322",
+      "couche": "30-FONCTIONNEL",
+      "fichier": "SPEC/30-FONCTIONNEL/05-correction-et-bilan.md",
+      "ligne": 32,
+      "enonce": "Le bilan DOUT afficher le score, le maximum, le pourcentage, la durée, la matière, le mode et la date de la session.",
+      "alias": []
+    },
+    {
+      "id": "DUC-V2-323",
+      "couche": "30-FONCTIONNEL",
+      "fichier": "SPEC/30-FONCTIONNEL/05-correction-et-bilan.md",
+      "ligne": 35,
+      "enonce": "Le pourcentage DOIT être arrondi à l'entier le plus proche.",
+      "alias": []
+    },
+    {
+      "id": "DUC-V2-324",
+      "couche": "30-FONCTIONNEL",
+      "fichier": "SPEC/30-FONCTIONNEL/05-correction-et-bilan.md",
+      "ligne": 49,
+      "enonce": "La mention DOUT utiliser la couleur de la variable CSS correspondante, appliquée via une classe (et non un style inline), afin que le thème reste pilotable.",
+      "alias": []
+    },
+    {
+      "id": "DUC-V2-325",
+      "couche": "30-FONCTIONNEL",
+      "fichier": "SPEC/30-FONCTIONNEL/05-correction-et-bilan.md",
+      "ligne": 77,
+      "enonce": "La correction DOUT afficher, pour chaque question, la réponse du candidat, la bonne réponse et l'explication.",
+      "alias": []
+    },
+    {
+      "id": "DUC-V2-326",
+      "couche": "30-FONCTIONNEL",
+      "fichier": "SPEC/30-FONCTIONNEL/05-correction-et-bilan.md",
+      "ligne": 80,
+      "enonce": "Une question omise DOUT afficher « Aucune » comme réponse du candidat.",
+      "alias": []
+    },
+    {
+      "id": "DUC-V2-327",
+      "couche": "30-FONCTIONNEL",
+      "fichier": "SPEC/30-FONCTIONNEL/05-correction-et-bilan.md",
+      "ligne": 83,
+      "enonce": "Chaque entrée de correction DOUT permettre au candidat de signaler la question.",
+      "alias": []
+    },
+    {
+      "id": "DUC-V2-328",
+      "couche": "30-FONCTIONNEL",
+      "fichier": "SPEC/30-FONCTIONNEL/05-correction-et-bilan.md",
+      "ligne": 86,
+      "enonce": "La feuille de correction DOUT présenter les questions dans l'ordre de la session.",
+      "alias": []
+    },
+    {
+      "id": "DUC-V2-329",
+      "couche": "30-FONCTIONNEL",
+      "fichier": "SPEC/30-FONCTIONNEL/05-correction-et-bilan.md",
+      "ligne": 109,
+      "enonce": "Le bilan DOUT proposer « Refaire une session » et « Revoir les questions ratées ».",
+      "alias": []
+    },
+    {
+      "id": "DUC-V2-330",
+      "couche": "30-FONCTIONNEL",
+      "fichier": "SPEC/30-FONCTIONNEL/05-correction-et-bilan.md",
+      "ligne": 112,
+      "enonce": "« Revoir les questions ratées » DOUT ouvrir une session de révision libre ne contenant que les questions ratées, dans la limite de la longueur maximale.",
+      "alias": []
+    },
+    {
+      "id": "DUC-V2-331",
+      "couche": "30-FONCTIONNEL",
+      "fichier": "SPEC/30-FONCTIONNEL/05-correction-et-bilan.md",
+      "ligne": 122,
+      "enonce": "Le bilan DOUT être reconstruit depuis la session enregistrée.",
+      "alias": []
+    },
+    {
+      "id": "DUC-V2-332",
+      "couche": "30-FONCTIONNEL",
+      "fichier": "SPEC/30-FONCTIONNEL/05-correction-et-bilan.md",
+      "ligne": 125,
+      "enonce": "Un historique de sessions consultable DOUT permettre de revoir le bilan d'une session passée.",
+      "alias": []
+    },
+    {
+      "id": "DUC-V2-333",
+      "couche": "30-FONCTIONNEL",
+      "fichier": "SPEC/30-FONCTIONNEL/05-correction-et-bilan.md",
+      "ligne": 137,
+      "enonce": "La correction DOUT utiliser la copie des questions figée dans la session, afin qu'une modification ultérieure du catalogue ne modifie pas un bilan déjà rendu.",
+      "alias": []
+    },
+    {
+      "id": "DUC-V2-334",
+      "couche": "30-FONCTIONNEL",
+      "fichier": "SPEC/30-FONCTIONNEL/05-correction-et-bilan.md",
+      "ligne": 141,
+      "enonce": "Une session reprise après une longue absence DOUT afficher la durée **réelle** de travail, hors temps d'absence.",
+      "alias": []
+    },
+    {
+      "id": "DUC-V2-335",
+      "couche": "30-FONCTIONNEL",
+      "fichier": "SPEC/30-FONCTIONNEL/06-statistiques-et-leitner.md",
+      "ligne": 69,
+      "enonce": "Le tri DOIT être **stable** : à taux d'échec égal, l'ordre d'origine est conservé. En JavaScript, `Array.prototype.sort` est stable depuis ES2019 — le tri V1 n'a pas à être modifié, mais le comportement doit être verrouillé par un test.",
+      "alias": []
+    },
+    {
+      "id": "DUC-V2-336",
+      "couche": "30-FONCTIONNEL",
+      "fichier": "SPEC/30-FONCTIONNEL/06-statistiques-et-leitner.md",
+      "ligne": 74,
+      "enonce": "Le tri Leitner ne DOIT s'appliquer qu'au mode révision libre ; les autres épreuves sont tirées au hasard.",
+      "alias": []
+    },
+    {
+      "id": "DUC-V2-337",
+      "couche": "30-FONCTIONNEL",
+      "fichier": "SPEC/30-FONCTIONNEL/06-statistiques-et-leitner.md",
+      "ligne": 99,
+      "enonce": "Le tableau de bord DOUT afficher : questions vues, couverture, taux de réussite, série active, nombre de sessions, score moyen et temps de travail.",
+      "alias": []
+    },
+    {
+      "id": "DUC-V2-338",
+      "couche": "30-FONCTIONNEL",
+      "fichier": "SPEC/30-FONCTIONNEL/06-statistiques-et-leitner.md",
+      "ligne": 156,
+      "enonce": "Le tableau de bord DOUT présenter l'historique des sessions terminées, avec score et durée, et permettre d'en rouvrir le bilan.",
+      "alias": []
+    },
+    {
+      "id": "DUC-V2-339",
+      "couche": "30-FONCTIONNEL",
+      "fichier": "SPEC/30-FONCTIONNEL/06-statistiques-et-leitner.md",
+      "ligne": 160,
+      "enonce": "Les sessions abandonnées ne DOIVENT PAS apparaître dans l'historique par défaut ; un filtre DOUT permettre de les inclure.",
+      "alias": []
+    },
+    {
+      "id": "DUC-V2-340",
+      "couche": "30-FONCTIONNEL",
+      "fichier": "SPEC/30-FONCTIONNEL/07-authentification-et-comptes.md",
+      "ligne": 13,
+      "enonce": "L'application DOUT être pleinement utilisable sans compte.",
+      "alias": []
+    },
+    {
+      "id": "DUC-V2-341",
+      "couche": "30-FONCTIONNEL",
+      "fichier": "SPEC/30-FONCTIONNEL/07-authentification-et-comptes.md",
+      "ligne": 16,
+      "enonce": "Aucune fonctionnalité de révision ne DOIT dépendre d'un compte.",
+      "alias": []
+    },
+    {
+      "id": "DUC-V2-342",
+      "couche": "30-FONCTIONNEL",
+      "fichier": "SPEC/30-FONCTIONNEL/07-authentification-et-comptes.md",
+      "ligne": 50,
+      "enonce": "La validation du mot de passe DOUT exiger au moins 8 caractères, une lettre et un chiffre.",
+      "alias": []
+    },
+    {
+      "id": "DUC-V2-343",
+      "couche": "30-FONCTIONNEL",
+      "fichier": "SPEC/30-FONCTIONNEL/07-authentification-et-comptes.md",
+      "ligne": 61,
+      "enonce": "L'inscription ne DOUT pas révéler si un courriel existe déjà (codes d'erreur de Supabase neutralisés en un message unique).",
+      "alias": []
+    },
+    {
+      "id": "DUC-V2-344",
+      "couche": "30-FONCTIONNEL",
+      "fichier": "SPEC/30-FONCTIONNEL/07-authentification-et-comptes.md",
+      "ligne": 79,
+      "enonce": "Un échec d'authentification DOUT afficher un message unique, sans révéler si le courriel ou le mot de passe est en cause.",
+      "alias": []
+    },
+    {
+      "id": "DUC-V2-345",
+      "couche": "30-FONCTIONNEL",
+      "fichier": "SPEC/30-FONCTIONNEL/07-authentification-et-comptes.md",
+      "ligne": 85,
+      "enonce": "La connexion DOUT déclencher la synchronisation de la file d'attente locale.",
+      "alias": []
+    },
+    {
+      "id": "DUC-V2-346",
+      "couche": "30-FONCTIONNEL",
+      "fichier": "SPEC/30-FONCTIONNEL/07-authentification-et-comptes.md",
+      "ligne": 100,
+      "enonce": "La réinitialisation ne DOUT pas révéler l'existence d'un compte.",
+      "alias": []
+    },
+    {
+      "id": "DUC-V2-347",
+      "couche": "30-FONCTIONNEL",
+      "fichier": "SPEC/30-FONCTIONNEL/07-authentification-et-comptes.md",
+      "ligne": 103,
+      "enonce": "Le lien de réinitialisation DOUT rediriger vers l'origine de l'application, avec un fragment `#reinitialisation` permettant d'afficher le bon formulaire.",
+      "alias": []
+    },
+    {
+      "id": "DUC-V2-348",
+      "couche": "30-FONCTIONNEL",
+      "fichier": "SPEC/30-FONCTIONNEL/07-authentification-et-comptes.md",
+      "ligne": 117,
+      "enonce": "Le rôle DOUT être relu depuis la base à chaque changement de contexte, afin de prendre en compte une révocation sans rechargement complet.",
+      "alias": []
+    },
+    {
+      "id": "DUC-V2-349",
+      "couche": "30-FONCTIONNEL",
+      "fichier": "SPEC/30-FONCTIONNEL/07-authentification-et-comptes.md",
+      "ligne": 156,
+      "enonce": "Le graphique des sessions DOUT couvrir les 24 dernières heures, regroupées par heure.",
+      "alias": []
+    },
+    {
+      "id": "DUC-V2-350",
+      "couche": "30-FONCTIONNEL",
+      "fichier": "SPEC/30-FONCTIONNEL/07-authentification-et-comptes.md",
+      "ligne": 159,
+      "enonce": "Si la bibliothèque de graphique est indisponible, une représentation textuelle de remplacement DOIT être affichée.",
+      "alias": [
+        {
+          "fichier": "SPEC/40-INTERFACE/02-composants.md",
+          "ligne": 262
+        }
+      ]
+    },
+    {
+      "id": "DUC-V2-351",
+      "couche": "30-FONCTIONNEL",
+      "fichier": "SPEC/30-FONCTIONNEL/07-authentification-et-comptes.md",
+      "ligne": 174,
+      "enonce": "La table des comptes DOUT permettre la recherche par nom ou courriel.",
+      "alias": []
+    },
+    {
+      "id": "DUC-V2-352",
+      "couche": "30-FONCTIONNEL",
+      "fichier": "SPEC/30-FONCTIONNEL/07-authentification-et-comptes.md",
+      "ligne": 177,
+      "enonce": "La table des comptes DOUT permettre de filtrer par état d'autorisation et par activité.",
+      "alias": []
+    },
+    {
+      "id": "DUC-V2-353",
+      "couche": "30-FONCTIONNEL",
+      "fichier": "SPEC/30-FONCTIONNEL/07-authentification-et-comptes.md",
+      "ligne": 180,
+      "enonce": "L'export CSV DOUT produire un fichier UTF-8 **avec BOM**, afin que les tableurs français lisent correctement les accents.",
+      "alias": []
+    },
+    {
+      "id": "DUC-V2-354",
+      "couche": "30-FONCTIONNEL",
+      "fichier": "SPEC/30-FONCTIONNEL/07-authentification-et-comptes.md",
+      "ligne": 183,
+      "enonce": "Le CSV exporté DOUT échapper les caractères qui rompent le format : virgule, point-virgule, guillemet, saut de ligne.",
+      "alias": []
+    },
+    {
+      "id": "DUC-V2-355",
+      "couche": "30-FONCTIONNEL",
+      "fichier": "SPEC/30-FONCTIONNEL/07-authentification-et-comptes.md",
+      "ligne": 186,
+      "enonce": "L'export CSV DOUT être déclenché côté client, sans exposer de clé d'API.",
+      "alias": []
+    },
+    {
+      "id": "DUC-V2-356",
+      "couche": "30-FONCTIONNEL",
+      "fichier": "SPEC/30-FONCTIONNEL/07-authentification-et-comptes.md",
+      "ligne": 196,
+      "enonce": "Le détail d'activité d'un membre DOUT afficher ses 50 dernières séances.",
+      "alias": []
+    },
+    {
+      "id": "DUC-V2-357",
+      "couche": "30-FONCTIONNEL",
+      "fichier": "SPEC/30-FONCTIONNEL/07-authentification-et-comptes.md",
+      "ligne": 199,
+      "enonce": "L'espace de gestion DOUT respecter la RLS : toutes les requêtes passent par les politiques, jamais par un accès direct non filtré.",
+      "alias": []
+    },
+    {
+      "id": "DUC-V2-358",
+      "couche": "30-FONCTIONNEL",
+      "fichier": "SPEC/30-FONCTIONNEL/07-authentification-et-comptes.md",
+      "ligne": 216,
+      "enonce": "L'application DOUT démarrer sans configuration cloud, avec un bandeau explicite indiquant que les fonctions en ligne sont indisponibles.",
+      "alias": [
+        {
+          "fichier": "SPEC/70-DEPLOIEMENT/01-pipeline-ci.md",
+          "ligne": 215
+        }
+      ]
+    },
+    {
+      "id": "DUC-V2-359",
+      "couche": "30-FONCTIONNEL",
+      "fichier": "SPEC/30-FONCTIONNEL/07-authentification-et-comptes.md",
+      "ligne": 220,
+      "enonce": "La clé publique Supabase ne DOUT jamais être confondue avec une clé secrète ; elle est destinée à être exposée.",
+      "alias": []
+    },
+    {
+      "id": "DUC-V2-360",
+      "couche": "30-FONCTIONNEL",
+      "fichier": "SPEC/30-FONCTIONNEL/07-authentification-et-comptes.md",
+      "ligne": 233,
+      "enonce": "Le profil et le rôle DOIVENT être rafraîchis à chaque retour au premier plan, afin de prendre en compte une modification d'autorisation ou de rôle.",
+      "alias": []
+    },
+    {
+      "id": "DUC-V2-361",
+      "couche": "30-FONCTIONNEL",
+      "fichier": "SPEC/30-FONCTIONNEL/07-authentification-et-comptes.md",
+      "ligne": 247,
+      "enonce": "Aucun contenu provenant du catalogue ou de la base ne DOUT être inséré via `innerHTML` sans échappement.",
+      "alias": []
+    },
+    {
+      "id": "DUC-V2-362",
+      "couche": "30-FONCTIONNEL",
+      "fichier": "SPEC/30-FONCTIONNEL/07-authentification-et-comptes.md",
+      "ligne": 250,
+      "enonce": "Les jetons d'authentification ne DOIVENT PAS être journalisés dans la console.",
+      "alias": []
+    },
+    {
+      "id": "DUC-V2-363",
+      "couche": "30-FONCTIONNEL",
+      "fichier": "SPEC/30-FONCTIONNEL/08-parcours-specialite.md",
+      "ligne": 35,
+      "enonce": "Une spécialité DOIT déclarer ses domaines techniques, son libellé et son résumé.",
+      "alias": []
+    },
+    {
+      "id": "DUC-V2-364",
+      "couche": "30-FONCTIONNEL",
+      "fichier": "SPEC/30-FONCTIONNEL/08-parcours-specialite.md",
+      "ligne": 116,
+      "enonce": "La disponibilité d'un concours de spécialité DOUT exiger que **chaque** domaine déclare atteigne le seuil de 3 questions publiées.",
+      "alias": []
+    },
+    {
+      "id": "DUC-V2-365",
+      "couche": "30-FONCTIONNEL",
+      "fichier": "SPEC/30-FONCTIONNEL/08-parcours-specialite.md",
+      "ligne": 120,
+      "enonce": "Un concours de spécialité indisponible DOUT afficher la liste des domaines encore en préparation.",
+      "alias": []
+    },
+    {
+      "id": "DUC-V2-366",
+      "couche": "30-FONCTIONNEL",
+      "fichier": "SPEC/30-FONCTIONNEL/08-parcours-specialite.md",
+      "ligne": 123,
+      "enonce": "Le nombre de questions techniques disponibles DOUT être comparé au quota technique du plan.",
+      "alias": []
+    },
+    {
+      "id": "DUC-V2-367",
+      "couche": "30-FONCTIONNEL",
+      "fichier": "SPEC/30-FONCTIONNEL/08-parcours-specialite.md",
+      "ligne": 126,
+      "enonce": "La fonction d'évaluation de disponibilité DOIT être une fonction pure, testable sans DOM.",
+      "alias": []
+    },
+    {
+      "id": "DUC-V2-368",
+      "couche": "30-FONCTIONNEL",
+      "fichier": "SPEC/30-FONCTIONNEL/08-parcours-specialite.md",
+      "ligne": 159,
+      "enonce": "Chaque domaine du parcours DOUT afficher son nombre de questions disponibles et son état de préparation.",
+      "alias": []
+    },
+    {
+      "id": "DUC-V2-369",
+      "couche": "30-FONCTIONNEL",
+      "fichier": "SPEC/30-FONCTIONNEL/08-parcours-specialite.md",
+      "ligne": 162,
+      "enonce": "Le bouton du concours blanc de spécialité DOUT être désactivé tant que le parcours n'est pas prêt.",
+      "alias": []
+    },
+    {
+      "id": "DUC-V2-370",
+      "couche": "30-FONCTIONNEL",
+      "fichier": "SPEC/30-FONCTIONNEL/08-parcours-specialite.md",
+      "ligne": 165,
+      "enonce": "Un motif de désactivation DOUT être affiché sous le bouton.",
+      "alias": []
+    },
+    {
+      "id": "DUC-V2-371",
+      "couche": "30-FONCTIONNEL",
+      "fichier": "SPEC/30-FONCTIONNEL/08-parcours-specialite.md",
+      "ligne": 168,
+      "enonce": "Le parcours DOUT être rendu à partir des données du catalogue, sans donnée codée en dur dans l'interface.",
+      "alias": []
+    },
+    {
+      "id": "DUC-V2-372",
+      "couche": "30-FONCTIONNEL",
+      "fichier": "SPEC/30-FONCTIONNEL/08-parcours-specialite.md",
+      "ligne": 183,
+      "enonce": "Le concours de spécialité DOUT tirer 40 questions techniques réparties proportionnellement sur les domaines de la spécialité.",
+      "alias": []
+    },
+    {
+      "id": "DUC-V2-373",
+      "couche": "30-FONCTIONNEL",
+      "fichier": "SPEC/30-FONCTIONNEL/08-parcours-specialite.md",
+      "ligne": 187,
+      "enonce": "Le concours de spécialité DOUT tirer 20 questions de culture générale en alternance entre les thèmes prioritaires.",
+      "alias": []
+    },
+    {
+      "id": "DUC-V2-374",
+      "couche": "30-FONCTIONNEL",
+      "fichier": "SPEC/30-FONCTIONNEL/08-parcours-specialite.md",
+      "ligne": 190,
+      "enonce": "Le concours de spécialité DOUT totaliser 60 questions.",
+      "alias": []
+    },
+    {
+      "id": "DUC-V2-375",
+      "couche": "30-FONCTIONNEL",
+      "fichier": "SPEC/30-FONCTIONNEL/08-parcours-specialite.md",
+      "ligne": 193,
+      "enonce": "La répartition proportionnelle doit être **au moins égale à 1 question par domaine** disposant de questions (formule `max(1, …)`).",
+      "alias": []
+    },
+    {
+      "id": "DUC-V2-376",
+      "couche": "30-FONCTIONNEL",
+      "fichier": "SPEC/30-FONCTIONNEL/08-parcours-specialite.md",
+      "ligne": 208,
+      "enonce": "La quantité minimale de questions techniques pour débloquer le concours est de 40 réparties sur 7 domaines, chacun ayant au moins 3 questions. En pratique, il faut au moins 44 questions au total pour que la répartition proportionnelle reste possible avec 40 tirées.",
+      "alias": []
+    },
+    {
+      "id": "DUC-V2-377",
+      "couche": "30-FONCTIONNEL",
+      "fichier": "SPEC/30-FONCTIONNEL/08-parcours-specialite.md",
+      "ligne": 214,
+      "enonce": "L'écran de parcours DOUT afficher le nombre total de questions techniques disponibles, en plus du détail par domaine.",
+      "alias": []
+    },
+    {
+      "id": "DUC-V2-378",
+      "couche": "30-FONCTIONNEL",
+      "fichier": "SPEC/30-FONCTIONNEL/08-parcours-specialite.md",
+      "ligne": 234,
+      "enonce": "Un lot ne peut être intégré au catalogue qu'après avoir été validé par le contrôleur.",
+      "alias": [
+        {
+          "fichier": "SPEC/50-CONTENU/03-regles-validation.md",
+          "ligne": 19
+        }
+      ]
+    },
+    {
+      "id": "DUC-V2-379",
+      "couche": "30-FONCTIONNEL",
+      "fichier": "SPEC/30-FONCTIONNEL/08-parcours-specialite.md",
+      "ligne": 237,
+      "enonce": "Un lot ne peut être considéré comme validé pédagogiquement qu'après relecture manuelle ; la validation automatique ne vaut pas validation pédagogique.",
+      "alias": [
+        {
+          "fichier": "SPEC/50-CONTENU/01-chaine-production.md",
+          "ligne": 124
+        },
+        {
+          "fichier": "SPEC/50-CONTENU/03-regles-validation.md",
+          "ligne": 22
+        }
+      ]
+    },
+    {
+      "id": "DUC-V2-380",
+      "couche": "30-FONCTIONNEL",
+      "fichier": "SPEC/30-FONCTIONNEL/08-parcours-specialite.md",
+      "ligne": 253,
+      "enonce": "L'état de préparation des domaines DOUT être dérivé du catalogue, sans état stocké.",
+      "alias": []
+    },
+    {
+      "id": "DUC-V2-381",
+      "couche": "30-FONCTIONNEL",
+      "fichier": "SPEC/30-FONCTIONNEL/08-parcours-specialite.md",
+      "ligne": 256,
+      "enonce": "La progression personnelle du candidat dans le parcours DOUT être dérivée des statistiques locales.",
+      "alias": []
+    },
+    {
+      "id": "DUC-V2-382",
+      "couche": "30-FONCTIONNEL",
+      "fichier": "SPEC/30-FONCTIONNEL/08-parcours-specialite.md",
+      "ligne": 267,
+      "enonce": "L'affichage des parcours DOUT itérer sur les spécialités déclarées en données, sans code spécifique par spécialité.",
+      "alias": []
+    },
+    {
+      "id": "DUC-V2-383",
+      "couche": "30-FONCTIONNEL",
+      "fichier": "SPEC/30-FONCTIONNEL/08-parcours-specialite.md",
+      "ligne": 271,
+      "enonce": "L'ajout d'une spécialité ne DOIT PAS nécessiter de modification du moteur de tirage ni du moteur de quiz.",
+      "alias": []
+    },
+    {
+      "id": "DUC-V2-384",
+      "couche": "30-FONCTIONNEL",
+      "fichier": "SPEC/30-FONCTIONNEL/09-signalements-et-suivi.md",
+      "ligne": 59,
+      "enonce": "Le signalement DOUT être synchronisé immédiatement si le candidat est connecté et en ligne, et rester en file d'attente sinon.",
+      "alias": []
+    },
+    {
+      "id": "DUC-V2-385",
+      "couche": "30-FONCTIONNEL",
+      "fichier": "SPEC/30-FONCTIONNEL/09-signalements-et-suivi.md",
+      "ligne": 69,
+      "enonce": "Le motif du signalement DOUT être obligatoire.",
+      "alias": []
+    },
+    {
+      "id": "DUC-V2-386",
+      "couche": "30-FONCTIONNEL",
+      "fichier": "SPEC/30-FONCTIONNEL/09-signalements-et-suivi.md",
+      "ligne": 72,
+      "enonce": "Le commentaire du signalement ne DOUT pas dépasser 1 000 caractères.",
+      "alias": []
+    },
+    {
+      "id": "DUC-V2-387",
+      "couche": "30-FONCTIONNEL",
+      "fichier": "SPEC/30-FONCTIONNEL/09-signalements-et-suivi.md",
+      "ligne": 87,
+      "enonce": "La détection de doublon DOUT être effectuée indépendamment de la validation des autres critères d'un lot.",
+      "alias": [
+        {
+          "fichier": "SPEC/50-CONTENU/03-regles-validation.md",
+          "ligne": 105
+        }
+      ]
+    },
+    {
+      "id": "DUC-V2-388",
+      "couche": "30-FONCTIONNEL",
+      "fichier": "SPEC/30-FONCTIONNEL/09-signalements-et-suivi.md",
+      "ligne": 90,
+      "enonce": "Chaque anomalie DOUT être signalée",
+      "alias": [
+        {
+          "fichier": "SPEC/50-CONTENU/03-regles-validation.md",
+          "ligne": 108
+        },
+        {
+          "fichier": "SPEC/50-CONTENU/03-regles-validation.md",
+          "ligne": 237
+        }
+      ]
+    },
+    {
+      "id": "DUC-V2-389",
+      "couche": "30-FONCTIONNEL",
+      "fichier": "SPEC/30-FONCTIONNEL/09-signalements-et-suivi.md",
+      "ligne": 93,
+      "enonce": "Le rapport de contrôle d'un lot DOUT énumérer chaque rejet avec sa cause, sans doublon d'affichage.",
+      "alias": []
+    },
+    {
+      "id": "DUC-V2-390",
+      "couche": "30-FONCTIONNEL",
+      "fichier": "SPEC/30-FONCTIONNEL/09-signalements-et-suivi.md",
+      "ligne": 110,
+      "enonce": "L'espace de gestion DOUT présenter les signalements dans une table filtrable par statut.",
+      "alias": []
+    },
+    {
+      "id": "DUC-V2-391",
+      "couche": "30-FONCTIONNEL",
+      "fichier": "SPEC/30-FONCTIONNEL/09-signalements-et-suivi.md",
+      "ligne": 154,
+      "enonce": "Un signalement marqué « corrigé » DOUT être accompagné d'une note décrivant la correction apportée.",
+      "alias": []
+    },
+    {
+      "id": "DUC-V2-392",
+      "couche": "30-FONCTIONNEL",
+      "fichier": "SPEC/30-FONCTIONNEL/09-signalements-et-suivi.md",
+      "ligne": 157,
+      "enonce": "L'interface d'administration ne DOIT PAS prétendre modifier le catalogue en production ; le suivi doit renvoyer à la chaîne de publication.",
+      "alias": []
+    },
+    {
+      "id": "DUC-V2-393",
+      "couche": "30-FONCTIONNEL",
+      "fichier": "SPEC/30-FONCTIONNEL/09-signalements-et-suivi.md",
+      "ligne": 168,
+      "enonce": "Le compteur de signalements en attente DOUT être visible dans l'en-tête de l'espace de gestion.",
+      "alias": []
+    },
+    {
+      "id": "DUC-V2-394",
+      "couche": "30-FONCTIONNEL",
+      "fichier": "SPEC/30-FONCTIONNEL/09-signalements-et-suivi.md",
+      "ligne": 176,
+      "enonce": "Les signalements et leur historique de décisions ne DOIVENT pas être purgés par la commande de purge des sessions.",
+      "alias": []
+    },
+    {
+      "id": "DUC-V2-395",
+      "couche": "30-FONCTIONNEL",
+      "fichier": "SPEC/30-FONCTIONNEL/10-synchronisation-cloud.md",
+      "ligne": 25,
+      "enonce": "L'absence de réseau ou de compte ne DOUT produire aucune erreur visible ni aucune perte de données.",
+      "alias": []
+    },
+    {
+      "id": "DUC-V2-396",
+      "couche": "30-FONCTIONNEL",
+      "fichier": "SPEC/30-FONCTIONNEL/10-synchronisation-cloud.md",
+      "ligne": 37,
+      "enonce": "La file d'attente DOUT être ordonnée par horodatage d'insertion.",
+      "alias": []
+    },
+    {
+      "id": "DUC-V2-397",
+      "couche": "30-FONCTIONNEL",
+      "fichier": "SPEC/30-FONCTIONNEL/10-synchronisation-cloud.md",
+      "ligne": 43,
+      "enonce": "Un élément ayant échoué plus de 10 fois doit être marqué `echec` et retiré de la file active, sans être perdu : il reste consultable dans l'historique local.",
+      "alias": []
+    },
+    {
+      "id": "DUC-V2-398",
+      "couche": "30-FONCTIONNEL",
+      "fichier": "SPEC/30-FONCTIONNEL/10-synchronisation-cloud.md",
+      "ligne": 62,
+      "enonce": "La synchronisation ne DOUT jamais s'exécuter en parallèle avec elle-même.",
+      "alias": []
+    },
+    {
+      "id": "DUC-V2-399",
+      "couche": "30-FONCTIONNEL",
+      "fichier": "SPEC/30-FONCTIONNEL/10-synchronisation-cloud.md",
+      "ligne": 65,
+      "enonce": "La synchronisation DOIT être déclenchée automatiquement au retour du réseau (`online`), à la connexion d'un compte, et après chaque session terminée.",
+      "alias": []
+    },
+    {
+      "id": "DUC-V2-400",
+      "couche": "30-FONCTIONNEL",
+      "fichier": "SPEC/30-FONCTIONNEL/10-synchronisation-cloud.md",
+      "ligne": 69,
+      "enonce": "La synchronisation DOIT pouvoir être déclenchée manuellement depuis l'en-tête.",
+      "alias": []
+    },
+    {
+      "id": "DUC-V2-401",
+      "couche": "30-FONCTIONNEL",
+      "fichier": "SPEC/30-FONCTIONNEL/10-synchronisation-cloud.md",
+      "ligne": 86,
+      "enonce": "La synchronisation d'une session déjà synchronisée ne DOUT créer aucune seconde ligne.",
+      "alias": []
+    },
+    {
+      "id": "DUC-V2-402",
+      "couche": "30-FONCTIONNEL",
+      "fichier": "SPEC/30-FONCTIONNEL/10-synchronisation-cloud.md",
+      "ligne": 89,
+      "enonce": "La synchronisation d'un signalement déjà synchronisé ne DOUT créer aucune seconde ligne.",
+      "alias": []
+    },
+    {
+      "id": "DUC-V2-403",
+      "couche": "30-FONCTIONNEL",
+      "fichier": "SPEC/30-FONCTIONNEL/10-synchronisation-cloud.md",
+      "ligne": 92,
+      "enonce": "Le client DOUT utiliser `upsert` sur les clés d'idempotence, et non `insert`.",
+      "alias": []
+    },
+    {
+      "id": "DUC-V2-404",
+      "couche": "30-FONCTIONNEL",
+      "fichier": "SPEC/30-FONCTIONNEL/10-synchronisation-cloud.md",
+      "ligne": 106,
+      "enonce": "Une erreur 401 ne DOUT PAS provoquer la perte de la file d'attente.",
+      "alias": []
+    },
+    {
+      "id": "DUC-V2-405",
+      "couche": "30-FONCTIONNEL",
+      "fichier": "SPEC/30-FONCTIONNEL/10-synchronisation-cloud.md",
+      "ligne": 109,
+      "enonce": "Une erreur 409 DOIT être traitée comme une synchronisation réussie, puisque la donnée est déjà présente.",
+      "alias": []
+    },
+    {
+      "id": "DUC-V2-406",
+      "couche": "30-FONCTIONNEL",
+      "fichier": "SPEC/30-FONCTIONNEL/10-synchronisation-cloud.md",
+      "ligne": 112,
+      "enonce": "Toute erreur de synchronisation DOIT être visible dans l'interface (badge d'état), sans être bloquante.",
+      "alias": []
+    },
+    {
+      "id": "DUC-V2-407",
+      "couche": "30-FONCTIONNEL",
+      "fichier": "SPEC/30-FONCTIONNEL/10-synchronisation-cloud.md",
+      "ligne": 127,
+      "enonce": "L'en-tête DOUT afficher l'état de synchronisation courant.",
+      "alias": []
+    },
+    {
+      "id": "DUC-V2-408",
+      "couche": "30-FONCTIONNEL",
+      "fichier": "SPEC/30-FONCTIONNEL/10-synchronisation-cloud.md",
+      "ligne": 130,
+      "enonce": "L'état « hors ligne » DOUT être distinguable visuellement de l'état « local ».",
+      "alias": []
+    },
+    {
+      "id": "DUC-V2-409",
+      "couche": "30-FONCTIONNEL",
+      "fichier": "SPEC/30-FONCTIONNEL/10-synchronisation-cloud.md",
+      "ligne": 145,
+      "enonce": "La synchronisation entre deux appareils ne DOUT pas générer de conflit sur les sessions.",
+      "alias": []
+    },
+    {
+      "id": "DUC-V2-410",
+      "couche": "30-FONCTIONNEL",
+      "fichier": "SPEC/30-FONCTIONNEL/10-synchronisation-cloud.md",
+      "ligne": 148,
+      "enonce": "Le rattachement d'un candidat à un compte sur un second appareil ne DOUT pas écraser ses statistiques locales.",
+      "alias": []
+    },
+    {
+      "id": "DUC-V2-411",
+      "couche": "30-FONCTIONNEL",
+      "fichier": "SPEC/30-FONCTIONNEL/10-synchronisation-cloud.md",
+      "ligne": 160,
+      "enonce": "La file d'attente DOUT être purgée des éléments envoyés, afin de ne pas croître indéfiniment.",
+      "alias": []
+    },
+    {
+      "id": "DUC-V2-412",
+      "couche": "30-FONCTIONNEL",
+      "fichier": "SPEC/30-FONCTIONNEL/10-synchronisation-cloud.md",
+      "ligne": 163,
+      "enonce": "La synchronisation ne DOUT PAS s'exécuter pendant une session de quiz en cours, afin de ne pas perturber le chronomètre.",
+      "alias": []
+    },
+    {
+      "id": "DUC-V2-461",
+      "couche": "40-INTERFACE",
+      "fichier": "SPEC/40-INTERFACE/01-design-system.md",
+      "ligne": 68,
+      "enonce": "Les tokens de couleur de la V1 DOIVENT être reproduits à l'identique.",
+      "alias": []
+    },
+    {
+      "id": "DUC-V2-462",
+      "couche": "40-INTERFACE",
+      "fichier": "SPEC/40-INTERFACE/01-design-system.md",
+      "ligne": 71,
+      "enonce": "Aucun composant ne DOUT utiliser une couleur littérale hors tokens, à l'exception des valeurs de la V1 qui n'ont pas de token (documentées en §6).",
+      "alias": []
+    },
+    {
+      "id": "DUC-V2-463",
+      "couche": "40-INTERFACE",
+      "fichier": "SPEC/40-INTERFACE/01-design-system.md",
+      "ligne": 87,
+      "enonce": "La V2 DOIT charger la police Inter avec un repli système fonctionnel, et ne DOIT pas devenir inutilisable si la police est absente.",
+      "alias": []
+    },
+    {
+      "id": "DUC-V2-464",
+      "couche": "40-INTERFACE",
+      "fichier": "SPEC/40-INTERFACE/01-design-system.md",
+      "ligne": 91,
+      "enonce": "Les titres DOIVENT utiliser la pile serif (Georgia).",
+      "alias": []
+    },
+    {
+      "id": "DUC-V2-465",
+      "couche": "40-INTERFACE",
+      "fichier": "SPEC/40-INTERFACE/01-design-system.md",
+      "ligne": 124,
+      "enonce": "Le rayon asymétrique `5px 15px 5px 15px` des boutons DOIT être conservé : c'est un élément signature de l'interface V1.",
+      "alias": []
+    },
+    {
+      "id": "DUC-V2-466",
+      "couche": "40-INTERFACE",
+      "fichier": "SPEC/40-INTERFACE/01-design-system.md",
+      "ligne": 148,
+      "enonce": "La feuille de style V1 (1 378 lignes) DOUT être découpée en ces 9 fichiers, sans perte de règle.",
+      "alias": []
+    },
+    {
+      "id": "DUC-V2-467",
+      "couche": "40-INTERFACE",
+      "fichier": "SPEC/40-INTERFACE/01-design-system.md",
+      "ligne": 151,
+      "enonce": "L'ordre d'import CSS DOUT être : tokens → base → layout → composants → écrans → responsive.",
+      "alias": []
+    },
+    {
+      "id": "DUC-V2-468",
+      "couche": "40-INTERFACE",
+      "fichier": "SPEC/40-INTERFACE/01-design-system.md",
+      "ligne": 165,
+      "enonce": "Le masquage des écrans DOUT passer par la classe `.cache`, et non par `display: none` inline, afin que les transitions restent possibles.",
+      "alias": []
+    },
+    {
+      "id": "DUC-V2-469",
+      "couche": "40-INTERFACE",
+      "fichier": "SPEC/40-INTERFACE/01-design-system.md",
+      "ligne": 181,
+      "enonce": "La V2 ne DOUT utiliser que les seuils 400, 560, 768 et 1 024 px.",
+      "alias": []
+    },
+    {
+      "id": "DUC-V2-470",
+      "couche": "40-INTERFACE",
+      "fichier": "SPEC/40-INTERFACE/01-design-system.md",
+      "ligne": 184,
+      "enonce": "Aucun style ne DOUT être redéfini par une media query située après une couche de refonte qui le surchargeait en V1 : le découpage V2 place `responsive.css` en dernier.",
+      "alias": []
+    },
+    {
+      "id": "DUC-V2-471",
+      "couche": "40-INTERFACE",
+      "fichier": "SPEC/40-INTERFACE/01-design-system.md",
+      "ligne": 199,
+      "enonce": "Ces trois exceptions DOIVENT être documentées si elles sont conservées, ou converties en tokens.",
+      "alias": []
+    },
+    {
+      "id": "DUC-V2-472",
+      "couche": "40-INTERFACE",
+      "fichier": "SPEC/40-INTERFACE/01-design-system.md",
+      "ligne": 226,
+      "enonce": "Le texte informatif DOUT respecter un contraste d'au moins 4,5:1. `--ink-muted` est réservé aux éléments non textuels (icônes, ornements) ou aux textes ≥ 18 px semi-grands.",
+      "alias": [
+        {
+          "fichier": "SPEC/40-INTERFACE/03-responsive-et-accessibilite.md",
+          "ligne": 69
+        }
+      ]
+    },
+    {
+      "id": "DUC-V2-473",
+      "couche": "40-INTERFACE",
+      "fichier": "SPEC/40-INTERFACE/01-design-system.md",
+      "ligne": 239,
+      "enonce": "L'interface d'administration DOUT être visuellement distincte de l'espace candidat, tout en partageant le même design system.",
+      "alias": []
+    },
+    {
+      "id": "DUC-V2-474",
+      "couche": "40-INTERFACE",
+      "fichier": "SPEC/40-INTERFACE/02-composants.md",
+      "ligne": 28,
+      "enonce": "Les composants listés ci-dessus DOIVENT exister et être utilisés de façon cohérente sur les quatre écrans.",
+      "alias": []
+    },
+    {
+      "id": "DUC-V2-475",
+      "couche": "40-INTERFACE",
+      "fichier": "SPEC/40-INTERFACE/02-composants.md",
+      "ligne": 31,
+      "enonce": "Un composant de bouton DOIT avoir un état `:hover`, un état `:focus-visible` et un état `:disabled` visuellement distincts.",
+      "alias": []
+    },
+    {
+      "id": "DUC-V2-476",
+      "couche": "40-INTERFACE",
+      "fichier": "SPEC/40-INTERFACE/02-composants.md",
+      "ligne": 54,
+      "enonce": "Un bouton désactivé DOUT expliquer la raison de la désactivation dans un texte adjacent.",
+      "alias": []
+    },
+    {
+      "id": "DUC-V2-477",
+      "couche": "40-INTERFACE",
+      "fichier": "SPEC/40-INTERFACE/02-composants.md",
+      "ligne": 57,
+      "enonce": "Le libellé d'un bouton principal DOIT être un verbe d'action.",
+      "alias": []
+    },
+    {
+      "id": "DUC-V2-478",
+      "couche": "40-INTERFACE",
+      "fichier": "SPEC/40-INTERFACE/02-composants.md",
+      "ligne": 74,
+      "enonce": "Une carte actionnable DOIT être un élément natif (`<button>` ou `<a>`), afin d'être atteignable au clavier.",
+      "alias": []
+    },
+    {
+      "id": "DUC-V2-479",
+      "couche": "40-INTERFACE",
+      "fichier": "SPEC/40-INTERFACE/02-composants.md",
+      "ligne": 91,
+      "enonce": "Chaque champ de formulaire DOIT avoir un libellé associé par `for` / `id`.",
+      "alias": []
+    },
+    {
+      "id": "DUC-V2-480",
+      "couche": "40-INTERFACE",
+      "fichier": "SPEC/40-INTERFACE/02-composants.md",
+      "ligne": 94,
+      "enonce": "Les messages d'erreur de formulaire DOIVENT être associés au champ et annoncés.",
+      "alias": [
+        {
+          "fichier": "SPEC/40-INTERFACE/03-responsive-et-accessibilite.md",
+          "ligne": 115
+        }
+      ]
+    },
+    {
+      "id": "DUC-V2-481",
+      "couche": "40-INTERFACE",
+      "fichier": "SPEC/40-INTERFACE/02-composants.md",
+      "ligne": 110,
+      "enonce": "Le statut d'un domaine dans le parcours DOUT être signalé par un badge, en plus d'un texte.",
+      "alias": []
+    },
+    {
+      "id": "DUC-V2-482",
+      "couche": "40-INTERFACE",
+      "fichier": "SPEC/40-INTERFACE/02-composants.md",
+      "ligne": 126,
+      "enonce": "Les bandeaux informatifs DOIVENT utiliser `role=\"status\"`, et les bandeaux d'erreur `role=\"alert\"`.",
+      "alias": []
+    },
+    {
+      "id": "DUC-V2-483",
+      "couche": "40-INTERFACE",
+      "fichier": "SPEC/40-INTERFACE/02-composants.md",
+      "ligne": 149,
+      "enonce": "Une modale DOUT pouvoir être fermée par la touche `Échap`.",
+      "alias": []
+    },
+    {
+      "id": "DUC-V2-484",
+      "couche": "40-INTERFACE",
+      "fichier": "SPEC/40-INTERFACE/02-composants.md",
+      "ligne": 165,
+      "enonce": "Les en-têtes de colonne DOIVENT porter `scope=\"col\"`.",
+      "alias": []
+    },
+    {
+      "id": "DUC-V2-485",
+      "couche": "40-INTERFACE",
+      "fichier": "SPEC/40-INTERFACE/02-composants.md",
+      "ligne": 185,
+      "enonce": "Les chiffres des tuiles DOIVENT utiliser des chiffres tabulaires, pour éviter le décalage au changement de valeur.",
+      "alias": []
+    },
+    {
+      "id": "DUC-V2-486",
+      "couche": "40-INTERFACE",
+      "fichier": "SPEC/40-INTERFACE/02-composants.md",
+      "ligne": 218,
+      "enonce": "Les propositions DOIVENT être des `<button>` avec `aria-pressed` reflétant l'état de sélection.",
+      "alias": [
+        {
+          "fichier": "SPEC/40-INTERFACE/03-responsive-et-accessibilite.md",
+          "ligne": 123
+        }
+      ]
+    },
+    {
+      "id": "DUC-V2-487",
+      "couche": "40-INTERFACE",
+      "fichier": "SPEC/40-INTERFACE/02-composants.md",
+      "ligne": 221,
+      "enonce": "Après correction immédiate, la bonne réponse DOUT être identifiée visuellement **et** annoncée dans le texte de l'explication.",
+      "alias": []
+    },
+    {
+      "id": "DUC-V2-488",
+      "couche": "40-INTERFACE",
+      "fichier": "SPEC/40-INTERFACE/02-composants.md",
+      "ligne": 237,
+      "enonce": "Chaque entrée de correction DOUT signaler visuellement la justesse par une bordure gauche colorée.",
+      "alias": []
+    },
+    {
+      "id": "DUC-V2-489",
+      "couche": "40-INTERFACE",
+      "fichier": "SPEC/40-INTERFACE/02-composants.md",
+      "ligne": 249,
+      "enonce": "Les messages éphémères ne DOIVENT pas remplacer un message d'erreur persistant.",
+      "alias": []
+    },
+    {
+      "id": "DUC-V2-490",
+      "couche": "40-INTERFACE",
+      "fichier": "SPEC/40-INTERFACE/02-composants.md",
+      "ligne": 270,
+      "enonce": "Le CSV exporté DOUT être encodé en UTF-8 avec BOM et utiliser le point-virgule comme séparateur.",
+      "alias": []
+    },
+    {
+      "id": "DUC-V2-491",
+      "couche": "40-INTERFACE",
+      "fichier": "SPEC/40-INTERFACE/03-responsive-et-accessibilite.md",
+      "ligne": 12,
+      "enonce": "La grille des statistiques rapides DOIT passer à 2 colonnes sous 768 px et à 1 colonne sous 560 px.",
+      "alias": []
+    },
+    {
+      "id": "DUC-V2-492",
+      "couche": "40-INTERFACE",
+      "fichier": "SPEC/40-INTERFACE/03-responsive-et-accessibilite.md",
+      "ligne": 15,
+      "enonce": "La grille des domaines du parcours DOUT se réorganiser sans perte d'information, quel que soit le nombre de domaines.",
+      "alias": []
+    },
+    {
+      "id": "DUC-V2-493",
+      "couche": "40-INTERFACE",
+      "fichier": "SPEC/40-INTERFACE/03-responsive-et-accessibilite.md",
+      "ligne": 60,
+      "enonce": "La navigation principale DOUT rester accessible sur mobile par un bouton dédié.",
+      "alias": []
+    },
+    {
+      "id": "DUC-V2-494",
+      "couche": "40-INTERFACE",
+      "fichier": "SPEC/40-INTERFACE/03-responsive-et-accessibilite.md",
+      "ligne": 87,
+      "enonce": "Le style de focus visible ne DOUT jamais être supprimé.",
+      "alias": []
+    },
+    {
+      "id": "DUC-V2-495",
+      "couche": "40-INTERFACE",
+      "fichier": "SPEC/40-INTERFACE/03-responsive-et-accessibilite.md",
+      "ligne": 97,
+      "enonce": "Chaque écran ne DOUT avoir qu'un seul `<h1>`.",
+      "alias": []
+    },
+    {
+      "id": "DUC-V2-496",
+      "couche": "40-INTERFACE",
+      "fichier": "SPEC/40-INTERFACE/03-responsive-et-accessibilite.md",
+      "ligne": 99,
+      "enonce": "La hiérarchie des titres ne DOUT pas sauter de niveau.",
+      "alias": []
+    },
+    {
+      "id": "DUC-V2-497",
+      "couche": "40-INTERFACE",
+      "fichier": "SPEC/40-INTERFACE/03-responsive-et-accessibilite.md",
+      "ligne": 148,
+      "enonce": "Tout élément décoratif DOUT porter `aria-hidden=\"true\"`.",
+      "alias": []
+    },
+    {
+      "id": "DUC-V2-498",
+      "couche": "40-INTERFACE",
+      "fichier": "SPEC/40-INTERFACE/03-responsive-et-accessibilite.md",
+      "ligne": 162,
+      "enonce": "Les tests d'accessibilité DOIVENT être exécutables sans navigateur.",
+      "alias": []
+    },
+    {
+      "id": "DUC-V2-499",
+      "couche": "40-INTERFACE",
+      "fichier": "SPEC/40-INTERFACE/03-responsive-et-accessibilite.md",
+      "ligne": 184,
+      "enonce": "Un lien d'évitement vers le contenu principal DOUT être la première cible focusable de la page.",
+      "alias": []
+    },
+    {
+      "id": "DUC-V2-500",
+      "couche": "40-INTERFACE",
+      "fichier": "SPEC/40-INTERFACE/03-responsive-et-accessibilite.md",
+      "ligne": 187,
+      "enonce": "L'ordre de tabulation ne DOUT pas être perturbé par des éléments à `tabindex` positif.",
+      "alias": []
+    },
+    {
+      "id": "DUC-V2-501",
+      "couche": "40-INTERFACE",
+      "fichier": "SPEC/40-INTERFACE/03-responsive-et-accessibilite.md",
+      "ligne": 200,
+      "enonce": "L'état du réseau DOIT être exposé par une région live, et l'icône seule ne doit pas porter l'information.",
+      "alias": []
+    },
+    {
+      "id": "DUC-V2-541",
+      "couche": "50-CONTENU",
+      "fichier": "SPEC/50-CONTENU/01-chaine-production.md",
+      "ligne": 44,
+      "enonce": "La production de questions DOUT se faire hors de la plateforme ; l'application ne génère pas de questions.",
+      "alias": []
+    },
+    {
+      "id": "DUC-V2-542",
+      "couche": "50-CONTENU",
+      "fichier": "SPEC/50-CONTENU/01-chaine-production.md",
+      "ligne": 48,
+      "enonce": "Un lot ne DOUT franchir l'étape 4 qu'après être passé par les étapes 2 et 3.",
+      "alias": []
+    },
+    {
+      "id": "DUC-V2-543",
+      "couche": "50-CONTENU",
+      "fichier": "SPEC/50-CONTENU/01-chaine-production.md",
+      "ligne": 54,
+      "enonce": "L'étape 5 DOUT produire un manifeste à jour.",
+      "alias": []
+    },
+    {
+      "id": "DUC-V2-544",
+      "couche": "50-CONTENU",
+      "fichier": "SPEC/50-CONTENU/01-chaine-production.md",
+      "ligne": 84,
+      "enonce": "Un lot de production DOUT contenir exactement 20 questions appartenant à un seul domaine.",
+      "alias": []
+    },
+    {
+      "id": "DUC-V2-545",
+      "couche": "50-CONTENU",
+      "fichier": "SPEC/50-CONTENU/01-chaine-production.md",
+      "ligne": 87,
+      "enonce": "Un lot de production DOUT répartir les bonnes réponses exactement à raison de 5 par lettre.",
+      "alias": []
+    },
+    {
+      "id": "DUC-V2-546",
+      "couche": "50-CONTENU",
+      "fichier": "SPEC/50-CONTENU/01-chaine-production.md",
+      "ligne": 90,
+      "enonce": "Le prompt de génération DOIT être versionné dans le dépôt comme un artefact de spécification.",
+      "alias": []
+    },
+    {
+      "id": "DUC-V2-547",
+      "couche": "50-CONTENU",
+      "fichier": "SPEC/50-CONTENU/01-chaine-production.md",
+      "ligne": 108,
+      "enonce": "Le contrôleur DOUT produire un rapport lisible en français, listant chaque erreur et chaque avertissement, et un verdict final.",
+      "alias": []
+    },
+    {
+      "id": "DUC-V2-548",
+      "couche": "50-CONTENU",
+      "fichier": "SPEC/50-CONTENU/01-chaine-production.md",
+      "ligne": 112,
+      "enonce": "Le contrôleur ne DOUT modifier aucun fichier.",
+      "alias": []
+    },
+    {
+      "id": "DUC-V2-549",
+      "couche": "50-CONTENU",
+      "fichier": "SPEC/50-CONTENU/01-chaine-production.md",
+      "ligne": 143,
+      "enonce": "L'import DOUT être refusé si la trace de relecture est absente, sauf option explicite `--forcer-sans-relecture` réservée au mainteneur.",
+      "alias": []
+    },
+    {
+      "id": "DUC-V2-550",
+      "couche": "50-CONTENU",
+      "fichier": "SPEC/50-CONTENU/01-chaine-production.md",
+      "ligne": 147,
+      "enonce": "L'import DOUT archiver le lot et ses métadonnées.",
+      "alias": [
+        {
+          "fichier": "SPEC/50-CONTENU/03-regles-validation.md",
+          "ligne": 268
+        }
+      ]
+    },
+    {
+      "id": "DUC-V2-551",
+      "couche": "50-CONTENU",
+      "fichier": "SPEC/50-CONTENU/01-chaine-production.md",
+      "ligne": 173,
+      "enonce": "Une publication de contenu DOUT passer par la CI, qui rejoue la compilation et la validation du catalogue.",
+      "alias": []
+    },
+    {
+      "id": "DUC-V2-552",
+      "couche": "50-CONTENU",
+      "fichier": "SPEC/50-CONTENU/01-chaine-production.md",
+      "ligne": 176,
+      "enonce": "Le manifeste du catalogue DOUT être mis à jour dans la même commit que les questions.",
+      "alias": []
+    },
+    {
+      "id": "DUC-V2-553",
+      "couche": "50-CONTENU",
+      "fichier": "SPEC/50-CONTENU/01-chaine-production.md",
+      "ligne": 198,
+      "enonce": "La chaîne de production DOUT être rejouable depuis le dépôt seul, sans dépendance à un dossier local absent.",
+      "alias": []
+    },
+    {
+      "id": "DUC-V2-554",
+      "couche": "50-CONTENU",
+      "fichier": "SPEC/50-CONTENU/01-chaine-production.md",
+      "ligne": 204,
+      "enonce": "Tous les scripts du pipeline DOIVENT utiliser des chemins relatifs au dépôt, jamais des chemins absolus ni des séparateurs Windows codés en dur.",
+      "alias": []
+    },
+    {
+      "id": "DUC-V2-555",
+      "couche": "50-CONTENU",
+      "fichier": "SPEC/50-CONTENU/01-chaine-production.md",
+      "ligne": 208,
+      "enonce": "Toutes les dépendances Python du pipeline DOIVENT être déclarées dans `outils/requirements.txt`.",
+      "alias": []
+    },
+    {
+      "id": "DUC-V2-556",
+      "couche": "50-CONTENU",
+      "fichier": "SPEC/50-CONTENU/01-chaine-production.md",
+      "ligne": 211,
+      "enonce": "Le pipeline DOUT disposer de tests automatisés.",
+      "alias": []
+    },
+    {
+      "id": "DUC-V2-557",
+      "couche": "50-CONTENU",
+      "fichier": "SPEC/50-CONTENU/01-chaine-production.md",
+      "ligne": 214,
+      "enonce": "La compilation complète du catalogue (1 360 questions) DOUT s'exécuter en moins de 5 secondes.",
+      "alias": []
+    },
+    {
+      "id": "DUC-V2-558",
+      "couche": "50-CONTENU",
+      "fichier": "SPEC/50-CONTENU/02-format-des-lots.md",
+      "ligne": 63,
+      "enonce": "Le contrôleur DOUT accepter les alias de clés listés ci-dessus.",
+      "alias": [
+        {
+          "fichier": "SPEC/50-CONTENU/03-regles-validation.md",
+          "ligne": 147
+        }
+      ]
+    },
+    {
+      "id": "DUC-V2-559",
+      "couche": "50-CONTENU",
+      "fichier": "SPEC/50-CONTENU/02-format-des-lots.md",
+      "ligne": 78,
+      "enonce": "Le contrôleur DOUT refuser une désignation ambiguë de la bonne réponse.",
+      "alias": []
+    },
+    {
+      "id": "DUC-V2-560",
+      "couche": "50-CONTENU",
+      "fichier": "SPEC/50-CONTENU/02-format-des-lots.md",
+      "ligne": 81,
+      "enonce": "Le contrôleur DOUT accepter les trois formes de désignation de la bonne réponse : index, lettre et texte exact.",
+      "alias": [
+        {
+          "fichier": "SPEC/50-CONTENU/03-regles-validation.md",
+          "ligne": 157
+        }
+      ]
+    },
+    {
+      "id": "DUC-V2-561",
+      "couche": "50-CONTENU",
+      "fichier": "SPEC/50-CONTENU/02-format-des-lots.md",
+      "ligne": 85,
+      "enonce": "Si le texte désigné ne correspond à aucune proposition exactement, une correspondance normalisée est tentée ; en cas d'échec toujours, la question est rejetée.",
+      "alias": [
+        {
+          "fichier": "SPEC/50-CONTENU/03-regles-validation.md",
+          "ligne": 161
+        }
+      ]
+    },
+    {
+      "id": "DUC-V2-562",
+      "couche": "50-CONTENU",
+      "fichier": "SPEC/50-CONTENU/02-format-des-lots.md",
+      "ligne": 129,
+      "enonce": "L'identifiant final DOUT respecter le format `{PREFIXE}-{DOMAINE}-{NNNN}` et ne doit jamais entrer en collision avec un identifiant existant.",
+      "alias": []
+    },
+    {
+      "id": "DUC-V2-563",
+      "couche": "50-CONTENU",
+      "fichier": "SPEC/50-CONTENU/02-format-des-lots.md",
+      "ligne": 161,
+      "enonce": "La trace de relecture DOUT accompagner le lot archivé.",
+      "alias": [
+        {
+          "fichier": "SPEC/50-CONTENU/03-regles-validation.md",
+          "ligne": 307
+        }
+      ]
+    },
+    {
+      "id": "DUC-V2-564",
+      "couche": "50-CONTENU",
+      "fichier": "SPEC/50-CONTENU/02-format-des-lots.md",
+      "ligne": 178,
+      "enonce": "La source brute d'un lot et l'archive validée DOIVENT être conservées séparément.",
+      "alias": []
+    },
+    {
+      "id": "DUC-V2-565",
+      "couche": "50-CONTENU",
+      "fichier": "SPEC/50-CONTENU/03-regles-validation.md",
+      "ligne": 58,
+      "enonce": "Un lot contenant un motif interdit DOUT être rejeté.",
+      "alias": []
+    },
+    {
+      "id": "DUC-V2-566",
+      "couche": "50-CONTENU",
+      "fichier": "SPEC/50-CONTENU/03-regles-validation.md",
+      "ligne": 61,
+      "enonce": "La détection de motif interdit DOUT s'appliquer à l'énoncé **et** à chacune des quatre propositions.",
+      "alias": []
+    },
+    {
+      "id": "DUC-V2-567",
+      "couche": "50-CONTENU",
+      "fichier": "SPEC/50-CONTENU/03-regles-validation.md",
+      "ligne": 80,
+      "enonce": "Les avertissements DOIVENT tous figurer dans le rapport de contrôle et exigent une relecture ciblée.",
+      "alias": []
+    },
+    {
+      "id": "DUC-V2-568",
+      "couche": "50-CONTENU",
+      "fichier": "SPEC/50-CONTENU/03-regles-validation.md",
+      "ligne": 127,
+      "enonce": "La comparaison de similarité DOUT exclure la question courante de la liste des questions du lot.",
+      "alias": []
+    },
+    {
+      "id": "DUC-V2-569",
+      "couche": "50-CONTENU",
+      "fichier": "SPEC/50-CONTENU/03-regles-validation.md",
+      "ligne": 171,
+      "enonce": "La matière DOIT être normalisée avant contrôle, et les libellés accents/casse/espaces doivent être acceptés.",
+      "alias": []
+    },
+    {
+      "id": "DUC-V2-570",
+      "couche": "50-CONTENU",
+      "fichier": "SPEC/50-CONTENU/03-regles-validation.md",
+      "ligne": 184,
+      "enonce": "Le mode tolérant DOUT substituer un texte de relance explicite et DOUT émettre un avertissement correspondant.",
+      "alias": []
+    },
+    {
+      "id": "DUC-V2-571",
+      "couche": "50-CONTENU",
+      "fichier": "SPEC/50-CONTENU/03-regles-validation.md",
+      "ligne": 187,
+      "enonce": "Le mode tolérant ne DOUT jamais assouplir les règles de structure, de doublon ni de motif interdit.",
+      "alias": []
+    },
+    {
+      "id": "DUC-V2-572",
+      "couche": "50-CONTENU",
+      "fichier": "SPEC/50-CONTENU/03-regles-validation.md",
+      "ligne": 193,
+      "enonce": "L'intégration au catalogue DOUT se faire en mode strict.",
+      "alias": []
+    },
+    {
+      "id": "DUC-V2-573",
+      "couche": "50-CONTENU",
+      "fichier": "SPEC/50-CONTENU/03-regles-validation.md",
+      "ligne": 240,
+      "enonce": "Le rapport DOUT distinguer erreurs bloquantes et avertissements, et DOUT afficher la répartition des bonnes réponses.",
+      "alias": []
+    },
+    {
+      "id": "DUC-V2-574",
+      "couche": "50-CONTENU",
+      "fichier": "SPEC/50-CONTENU/03-regles-validation.md",
+      "ligne": 244,
+      "enonce": "Le rapport DOUT se terminer par un verdict explicite : « LOT VALIDÉ » ou « LOT REFUSÉ ».",
+      "alias": []
+    },
+    {
+      "id": "DUC-V2-575",
+      "couche": "50-CONTENU",
+      "fichier": "SPEC/50-CONTENU/03-regles-validation.md",
+      "ligne": 265,
+      "enonce": "Le fichier du catalogue ne DOIT être remplacé qu'après validation complète du contenu temporaire.",
+      "alias": []
+    },
+    {
+      "id": "DUC-V2-576",
+      "couche": "50-CONTENU",
+      "fichier": "SPEC/50-CONTENU/03-regles-validation.md",
+      "ligne": 285,
+      "enonce": "Chaque lot DOIT porter un identifiant conforme au format `{PREFIXE}-{DOMAINE}-{VERSION}`, avec un préfixe unique par domaine.",
+      "alias": []
+    },
+    {
+      "id": "DUC-V2-577",
+      "couche": "50-CONTENU",
+      "fichier": "SPEC/50-CONTENU/04-prompt-generation.md",
+      "ligne": 135,
+      "enonce": "Le prompt de génération DOIT rester versionné dans le dépôt et constituer la référence unique de production des lots techniques.",
+      "alias": []
+    },
+    {
+      "id": "DUC-V2-621",
+      "couche": "60-TESTS",
+      "fichier": "SPEC/60-TESTS/01-strategie-et-plan.md",
+      "ligne": 18,
+      "enonce": "Les tests DOIVENT être déterministes : aucune dépendance à `Math.random()` non injecté, à l'heure système ou à l'ordre d'exécution.",
+      "alias": []
+    },
+    {
+      "id": "DUC-V2-622",
+      "couche": "60-TESTS",
+      "fichier": "SPEC/60-TESTS/01-strategie-et-plan.md",
+      "ligne": 32,
+      "enonce": "Le runner de tests DOUT être intégré à Node (`node --test`), sans dépendance de runner supplémentaire.",
+      "alias": []
+    },
+    {
+      "id": "DUC-V2-623",
+      "couche": "60-TESTS",
+      "fichier": "SPEC/60-TESTS/01-strategie-et-plan.md",
+      "ligne": 35,
+      "enonce": "Le nombre de dépendances de développement ne DOUT pas dépasser 3 (`jsdom`, `ajv`, et un utilitaire de rapport facultatif).",
+      "alias": []
+    },
+    {
+      "id": "DUC-V2-624",
+      "couche": "60-TESTS",
+      "fichier": "SPEC/60-TESTS/01-strategie-et-plan.md",
+      "ligne": 55,
+      "enonce": "Une commande unique DOUT exécuter l'ensemble des tests et la validation de la spécification.",
+      "alias": []
+    },
+    {
+      "id": "DUC-V2-625",
+      "couche": "60-TESTS",
+      "fichier": "SPEC/60-TESTS/01-strategie-et-plan.md",
+      "ligne": 206,
+      "enonce": "Le pipeline DOUT disposer de tests automatisés couvrant l'acceptation, le refus et l'import.",
+      "alias": []
+    },
+    {
+      "id": "DUC-V2-626",
+      "couche": "60-TESTS",
+      "fichier": "SPEC/60-TESTS/01-strategie-et-plan.md",
+      "ligne": 211,
+      "enonce": "Les tests ne DOIVENT pas dépendre du catalogue de production pour tester la logique ; ils utilisent une fixture déterministe.",
+      "alias": []
+    },
+    {
+      "id": "DUC-V2-627",
+      "couche": "60-TESTS",
+      "fichier": "SPEC/60-TESTS/01-strategie-et-plan.md",
+      "ligne": 215,
+      "enonce": "Un test de non-régression DOUT toutefois valider le catalogue de production contre le schéma, pour garantir qu'il reste conforme.",
+      "alias": []
+    },
+    {
+      "id": "DUC-V2-628",
+      "couche": "60-TESTS",
+      "fichier": "SPEC/60-TESTS/01-strategie-et-plan.md",
+      "ligne": 237,
+      "enonce": "Les tests DOIVENT s'exécuter en moins de 20 secondes.",
+      "alias": []
+    },
+    {
+      "id": "DUC-V2-629",
+      "couche": "60-TESTS",
+      "fichier": "SPEC/60-TESTS/01-strategie-et-plan.md",
+      "ligne": 240,
+      "enonce": "Chaque test DOIT avoir un nom décrivant un comportement observable, et non une fonction interne.",
+      "alias": []
+    },
+    {
+      "id": "DUC-V2-661",
+      "couche": "70-DEPLOIEMENT",
+      "fichier": "SPEC/70-DEPLOIEMENT/01-pipeline-ci.md",
+      "ligne": 14,
+      "enonce": "L'application DOUT être déployable en statique, sans étape de build.",
+      "alias": []
+    },
+    {
+      "id": "DUC-V2-662",
+      "couche": "70-DEPLOIEMENT",
+      "fichier": "SPEC/70-DEPLOIEMENT/01-pipeline-ci.md",
+      "ligne": 17,
+      "enonce": "Le déploiement DOUT provenir de la branche `main` du dépôt GitHub, après passage de la CI.",
+      "alias": []
+    },
+    {
+      "id": "DUC-V2-663",
+      "couche": "70-DEPLOIEMENT",
+      "fichier": "SPEC/70-DEPLOIEMENT/01-pipeline-ci.md",
+      "ligne": 82,
+      "enonce": "La CSP de production ne DOUT PAS contenir `unsafe-inline` pour `script-src`.",
+      "alias": []
+    },
+    {
+      "id": "DUC-V2-664",
+      "couche": "70-DEPLOIEMENT",
+      "fichier": "SPEC/70-DEPLOIEMENT/01-pipeline-ci.md",
+      "ligne": 85,
+      "enonce": "Chart.js DOIT être servi localement, sans dépendance à un CDN externe.",
+      "alias": []
+    },
+    {
+      "id": "DUC-V2-665",
+      "couche": "70-DEPLOIEMENT",
+      "fichier": "SPEC/70-DEPLOIEMENT/01-pipeline-ci.md",
+      "ligne": 88,
+      "enonce": "La directive `connect-src` DOUT autoriser `https://*.supabase.co`.",
+      "alias": []
+    },
+    {
+      "id": "DUC-V2-666",
+      "couche": "70-DEPLOIEMENT",
+      "fichier": "SPEC/70-DEPLOIEMENT/01-pipeline-ci.md",
+      "ligne": 106,
+      "enonce": "Le fichier `SPEC/outils/valider_spec.py` ne DOIT PAS être accessible en production.",
+      "alias": []
+    },
+    {
+      "id": "DUC-V2-667",
+      "couche": "70-DEPLOIEMENT",
+      "fichier": "SPEC/70-DEPLOIEMENT/01-pipeline-ci.md",
+      "ligne": 157,
+      "enonce": "La CI DOUT exécuter les tests front, les tests du pipeline et la validation de la spécification.",
+      "alias": []
+    },
+    {
+      "id": "DUC-V2-668",
+      "couche": "70-DEPLOIEMENT",
+      "fichier": "SPEC/70-DEPLOIEMENT/01-pipeline-ci.md",
+      "ligne": 160,
+      "enonce": "La CI DOUT effectuer un audit de dépendances et une recherche de secrets.",
+      "alias": []
+    },
+    {
+      "id": "DUC-V2-669",
+      "couche": "70-DEPLOIEMENT",
+      "fichier": "SPEC/70-DEPLOIEMENT/01-pipeline-ci.md",
+      "ligne": 163,
+      "enonce": "La CI DOUT vérifier que `vercel.json` déclare les en-têtes de sécurité attendus.",
+      "alias": []
+    },
+    {
+      "id": "DUC-V2-670",
+      "couche": "70-DEPLOIEMENT",
+      "fichier": "SPEC/70-DEPLOIEMENT/01-pipeline-ci.md",
+      "ligne": 186,
+      "enonce": "Le service worker DOUT servir l'application hors-ligne complètement, y compris le catalogue.",
+      "alias": []
+    },
+    {
+      "id": "DUC-V2-671",
+      "couche": "70-DEPLOIEMENT",
+      "fichier": "SPEC/70-DEPLOIEMENT/01-pipeline-ci.md",
+      "ligne": 189,
+      "enonce": "Le service worker ne DOUT PAS mettre en cache les requêtes vers Supabase.",
+      "alias": []
+    },
+    {
+      "id": "DUC-V2-672",
+      "couche": "70-DEPLOIEMENT",
+      "fichier": "SPEC/70-DEPLOIEMENT/01-pipeline-ci.md",
+      "ligne": 192,
+      "enonce": "Le catalogue DOUT suivre une stratégie stale-while-revalidate, afin qu'une mise à jour du contenu soit visible sans invalidation en dur.",
+      "alias": []
+    },
+    {
+      "id": "DUC-V2-673",
+      "couche": "70-DEPLOIEMENT",
+      "fichier": "SPEC/70-DEPLOIEMENT/01-pipeline-ci.md",
+      "ligne": 196,
+      "enonce": "Une nouvelle version du service worker DOUT proposer l'activation immédiate à l'utilisateur.",
+      "alias": []
+    },
+    {
+      "id": "DUC-V2-674",
+      "couche": "70-DEPLOIEMENT",
+      "fichier": "SPEC/70-DEPLOIEMENT/01-pipeline-ci.md",
+      "ligne": 212,
+      "enonce": "Aucune clé secrète Supabase ne DOUT être présente dans le dépôt ni dans le code client.",
+      "alias": []
+    },
+    {
+      "id": "DUC-V2-675",
+      "couche": "70-DEPLOIEMENT",
+      "fichier": "SPEC/70-DEPLOIEMENT/01-pipeline-ci.md",
+      "ligne": 227,
+      "enonce": "La confirmation par courriel DOIT être activée : c'est la barrière qui empêche l'usage abusif de la plateforme.",
+      "alias": []
+    },
+    {
+      "id": "DUC-V2-676",
+      "couche": "70-DEPLOIEMENT",
+      "fichier": "SPEC/70-DEPLOIEMENT/01-pipeline-ci.md",
+      "ligne": 252,
+      "enonce": "Le manifeste DOUT déclarer `lang: \"fr\"` et `dir: \"ltr\"`.",
+      "alias": []
+    },
+    {
+      "id": "DUC-V2-677",
+      "couche": "70-DEPLOIEMENT",
+      "fichier": "SPEC/70-DEPLOIEMENT/01-pipeline-ci.md",
+      "ligne": 255,
+      "enonce": "L'icône DOIT être un SVG unique, distinct et utilisable à toutes les tailles.",
+      "alias": []
+    },
+    {
+      "id": "DUC-V2-678",
+      "couche": "70-DEPLOIEMENT",
+      "fichier": "SPEC/70-DEPLOIEMENT/01-pipeline-ci.md",
+      "ligne": 267,
+      "enonce": "Le déploiement DOUT être vérifié manuellement sur l'URL de production après chaque fusion.",
+      "alias": []
+    },
+    {
+      "id": "DUC-V2-679",
+      "couche": "70-DEPLOIEMENT",
+      "fichier": "SPEC/70-DEPLOIEMENT/01-pipeline-ci.md",
+      "ligne": 279,
+      "enonce": "La perte du cache local DOUT être acceptée et documentée : les statistiques d'apprentissage ne sont pas synchronisées.",
+      "alias": []
+    },
+    {
+      "id": "DUC-V2-680",
+      "couche": "70-DEPLOIEMENT",
+      "fichier": "SPEC/70-DEPLOIEMENT/01-pipeline-ci.md",
+      "ligne": 294,
+      "enonce": "L'application DOUT rester pleinement fonctionnelle pour la révision si Supabase ou le réseau sont indisponibles.",
+      "alias": []
+    },
+    {
+      "id": "DUC-V2-721",
+      "couche": "90-TRACABILITE",
+      "fichier": "SPEC/90-TRACABILITE/03-checklist-recette.md",
+      "ligne": 12,
+      "enonce": "Les scénarios de cette checklist DOIVENT être exécutés manuellement et validés avant toute livraison.",
+      "alias": []
+    },
+    {
+      "id": "DUC-V2-722",
+      "couche": "90-TRACABILITE",
+      "fichier": "SPEC/90-TRACABILITE/03-checklist-recette.md",
+      "ligne": 15,
+      "enonce": "Les scénarios DOIVENT être exécutés dans l'ordre indiqué, chaque scénario partant de l'état laissé par le précédent.",
+      "alias": []
+    },
+    {
+      "id": "DUC-V2-723",
+      "couche": "90-TRACABILITE",
+      "fichier": "SPEC/90-TRACABILITE/03-checklist-recette.md",
+      "ligne": 19,
+      "enonce": "Chaque scénario DOUT indiquer le résultat attendu et le résultat observé, en cas d'échec.",
+      "alias": []
+    },
+    {
+      "id": "DUC-V2-724",
+      "couche": "90-TRACABILITE",
+      "fichier": "SPEC/90-TRACABILITE/03-checklist-recette.md",
+      "ligne": 32,
+      "enonce": "Les cinq conditions préalables DOIVENT être vérifiées et satisfaites avant l'exécution des scénarios.",
+      "alias": []
+    },
+    {
+      "id": "DUC-V2-725",
+      "couche": "90-TRACABILITE",
+      "fichier": "SPEC/90-TRACABILITE/03-checklist-recette.md",
+      "ligne": 135,
+      "enonce": "La recette n'est validée que si les douze scénarios ont été exécutés, que leur résultat observé est conforme au résultat attendu, et que le tableau de la §5 est entièrement rempli.",
+      "alias": []
+    }
+  ]
+}

@@ -1,0 +1,19 @@
+{
+  "cle": "ingenieur_application_energie",
+  "nom": "Ingénieur en application de l'énergie",
+  "description": "Parcours de concours centré sur les chaînes de production et de conversion de l'énergie.",
+  "domaines": [
+    "technologie_generale",
+    "electrotechnique",
+    "electronique",
+    "energies_renouvelables",
+    "energie_photovoltaique",
+    "machines_industrielles",
+    "transformateurs"
+  ],
+  "seuil_par_domaine": 3,
+  "questions_techniques_minimales": 44,
+  "plan": "concours-specialite-energie",
+  "verrouille": true,
+  "raison_verrou": "Les banques de questions techniques ne sont pas encore constituées : le parcours reste verrouillé tant que chaque domaine n'a pas 3 questions publiées."
+}

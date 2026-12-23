@@ -50,6 +50,8 @@ Elle associe chaque exigence à au moins un artefact de test.
 | `DUC-V2-061` | `10-ARBORESCENCE` | L'arborescence ci-dessus est normative : un fichier qui n'y figure pas ne doit pas exister, un fichier qui y figure doit exister. | `scripts/verifier-arborescence.js` |
 | `DUC-V2-062` | `10-ARBORESCENCE` | `data/catalogue/` est un **artefact de build versionné**. Il n'est jamais régénéré par une commande destructive : la commande de compilation fusionne, elle ne remplace pas. | `scripts/verifier-arborescence.js` |
 | `DUC-V2-063` | `10-ARBORESCENCE` | `outils/`, `tests/`, `scripts/`, `docs/`, `sql/` et `SPEC/` ne sont jamais servis en production. La configuration de déploiement doit les exclure. | `scripts/verifier-arborescence.js` |
+| `DUC-V2-064` | `10-ARBORESCENCE` | Un dossier déclaré dans l'arborescence est | `scripts/verifier-arborescence.js` |
+| `DUC-V2-065` | `10-ARBORESCENCE` | Les bibliothèques tierces utilisées par l'application (Dexie, Supabase, Chart.js) DOIVENT être servies **localement** depuis `assets/vendor/`, sans aucune dépendance à un CDN externe. | `scripts/verifier-arborescence.js` |
 | `DUC-V2-091` | `20-MODELE-DONNEES` | Toute question DOIT porter un `domaine` explicite et un `theme` non vide. | `tests/test-schemas.test.js` |
 | `DUC-V2-092` | `20-MODELE-DONNEES` | Le couple `domaine` / `theme` DOIT être unique dans le catalogue. | `tests/test-schemas.test.js` |
 | `DUC-V2-093` | `20-MODELE-DONNEES` | Une question `statut != 'publie'` DOUT être exclue de tout tirage. | `tests/test-schemas.test.js` |

@@ -1,0 +1,181 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://duc-concours.bf/schemas/question.schema.json",
+  "title": "Question",
+  "description": "Entité Question canonique (forme source, non encodée). La forme livrée au navigateur applique l'encodage Base64 à `reponses_correctes` et `explication` — voir 09-base64-et-obfuscation.md.",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "id",
+    "domaine",
+    "theme",
+    "type",
+    "question",
+    "options",
+    "reponses_correctes",
+    "explication",
+    "version",
+    "date_creation",
+    "date_derniere_modification",
+    "statut"
+  ],
+  "properties": {
+    "id": {
+      "type": "string",
+      "pattern": "^[A-Z]{3,6}-[A-Z0-9]{2,12}-[0-9]{4}$",
+      "description": "Identifiant unique et immuable. Format {PREFIXE}-{DOMAINE}-{NNNN}.",
+      "examples": ["IAE-ELEC-0001", "FR-ELEC-0037", "GEN-MIXT-0512"]
+    },
+    "domaine": {
+      "type": "string",
+      "enum": [
+        "mathematiques",
+        "physique",
+        "chimie",
+        "biologie",
+        "svt",
+        "culture_generale",
+        "burkina_faso",
+        "questions_mixtes",
+        "technologie_generale",
+        "electrotechnique",
+        "electronique",
+        "energies_renouvelables",
+        "energie_photovoltaique",
+        "machines_industrielles",
+        "transformateurs"
+      ],
+      "description": "Domaine de rattachement obligatoire. Remplace le couple categorie/matiere de la V1."
+    },
+    "theme": {
+      "type": "string",
+      "minLength": 2,
+      "maxLength": 80,
+      "description": "Thème de second niveau, unique au sein d'un domaine.",
+      "examples": ["Lois fondamentales", "Transformateurs", "AES", "Histoire BF"]
+    },
+    "type": {
+      "type": "string",
+      "enum": ["single", "multiple"],
+      "description": "single = une seule bonne réponse ; multiple = plusieurs."
+    },
+    "question": {
+      "type": "string",
+      "minLength": 20,
+      "maxLength": 1200,
+      "description": "Énoncé. Doit être autonome : aucune information implicite dans le contexte."
+    },
+    "options": {
+      "type": "array",
+      "minItems": 4,
+      "maxItems": 4,
+      "uniqueItems": true,
+      "items": {
+        "type": "string",
+        "minLength": 1,
+        "maxLength": 600
+      },
+      "description": "Exactement quatre propositions, distinctes, non vides."
+    },
+    "reponses_correctes": {
+      "type": "array",
+      "minItems": 1,
+      "maxItems": 4,
+      "uniqueItems": true,
+      "items": {
+        "type": "integer",
+        "minimum": 0,
+        "maximum": 3
+      },
+      "description": "Index 0-based des propositions correctes. Pour type=single, exactement un index."
+    },
+    "explication": {
+      "type": "string",
+      "minLength": 25,
+      "maxLength": 3000,
+      "description": "Justification affichée au candidat. Doit expliquer le raisonnement ou le calcul."
+    },
+    "difficulte": {
+      "type": "string",
+      "enum": ["facile", "intermediaire", "avancee"],
+      "description": "Facultatif en V1, obligatoire pour les contenus issus de lots contrôlés."
+    },
+    "references": {
+      "type": "array",
+      "maxItems": 10,
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": ["titre"],
+        "properties": {
+          "titre": { "type": "string", "minLength": 3, "maxLength": 300 },
+          "organisme_ou_auteur": { "type": "string", "maxLength": 200 },
+          "url": {
+            "type": "string",
+            "format": "uri",
+            "maxLength": 600,
+            "description": "URL exacte et vérifiable. Absente si la source n'a pas pu être vérifiée."
+          },
+          "date_consultation": {
+            "type": "string",
+            "pattern": "^[0-9]{4}-[0-9]{2}-[0-9]{2}$"
+          }
+        }
+      }
+    },
+    "version": {
+      "type": "integer",
+      "minimum": 1,
+      "description": "Incrémentée à chaque modification du contenu de la question."
+    },
+    "date_creation": {
+      "type": "string",
+      "pattern": "^[0-9]{4}-[0-9]{2}-[0-9]{2}$"
+    },
+    "date_derniere_modification": {
+      "type": "string",
+      "pattern": "^[0-9]{4}-[0-9]{2}-[0-9]{2}$"
+    },
+    "statut": {
+      "type": "string",
+      "enum": ["publie", "en_relecture", "retire", "suspendu"],
+      "description": "Les questions 'publie' seulement sont tirées dans une épreuve."
+    },
+    "origine": {
+      "type": "object",
+      "description": "Traçabilité de la question. Conservée pour toutes les questions migrées.",
+      "additionalProperties": false,
+      "properties": {
+        "v1_id": {
+          "type": "string",
+          "description": "Identifiant de la question dans le catalogue V1. Non vide pour toute question migrée."
+        },
+        "famille": {
+          "type": "string",
+          "description": "Préfixe de l'identifiant V1, conservé pour retrouver le lot d'origine.",
+          "examples": ["FR", "NEW_BUR", "NEW_GEN", "IAE"]
+        },
+        "lot": {
+          "type": "string",
+          "description": "Fichier de lot d'origine, si la question provient d'un lot contrôlé.",
+          "examples": ["ELEC-001"]
+        },
+        "migration_note": {
+          "type": "string",
+          "maxLength": 400,
+          "description": "Justification de la décision de rattachement lors de la migration V1 → V2."
+        }
+      }
+    }
+  },
+  "allOf": [
+    {
+      "if": { "properties": { "type": { "const": "single" } }, "required": ["type"] },
+      "then": { "properties": { "reponses_correctes": { "minItems": 1, "maxItems": 1 } } }
+    },
+    {
+      "if": { "properties": { "statut": { "const": "publie" } }, "required": ["statut"] },
+      "then": { "required": ["difficulte"] }
+    }
+  ]
+}

@@ -1,0 +1,2378 @@
+[
+  {
+    "id": "NOUV-PHYS-0001",
+    "domaine": "physique",
+    "theme": "Physique nucléaire",
+    "type": "single",
+    "question": "Quelle particule est émise lors d'une désintégration alpha ?",
+    "options": [
+      "Un neutron",
+      "Un électron",
+      "Un photon",
+      "Un noyau d'hélium"
+    ],
+    "reponses_correctes": "WzNd",
+    "explication": "VW5lIHBhcnRpY3VsZSBhbHBoYSBlc3QgdW4gbm95YXUgZCdIw6lsaXVtIDQgKDIgcHJvdG9ucywgMiBuZXV0cm9ucyku",
+    "difficulte": "facile",
+    "references": [],
+    "version": 1,
+    "date_creation": "2026-10-07",
+    "date_derniere_modification": "2026-10-07",
+    "statut": "publie",
+    "origine": {
+      "v1_id": "NEW_PHY_0011",
+      "famille": "NOUV",
+      "lot": "PHY",
+      "migration_note": "Rattachement par la matière V1 ; thème déduit de la catégorie V1. Difficulté estimée par heuristique, à confirmer en relecture. Ordre des propositions rééquilibré pour l'équilibre des bonnes réponses."
+    }
+  },
+  {
+    "id": "NOUV-PHYS-0002",
+    "domaine": "physique",
+    "theme": "Électricité",
+    "type": "single",
+    "question": "La loi des nœuds est une conséquence de la conservation de :",
+    "options": [
+      "La charge électrique",
+      "La masse",
+      "L'énergie",
+      "La tension"
+    ],
+    "reponses_correctes": "WzBd",
+    "explication": "TGEgc29tbWUgZGVzIGNvdXJhbnRzIGVudHJhbnRzIMOpZ2FsZSBsYSBzb21tZSBkZXMgY291cmFudHMgc29ydGFudHMgY2FyIGxhIGNoYXJnZSBuZSBzJ2FjY3VtdWxlIHBhcy4=",
+    "difficulte": "facile",
+    "references": [],
+    "version": 1,
+    "date_creation": "2026-10-07",
+    "date_derniere_modification": "2026-10-07",
+    "statut": "publie",
+    "origine": {
+      "v1_id": "NEW_PHY_0012",
+      "famille": "NOUV",
+      "lot": "PHY",
+      "migration_note": "Rattachement par la matière V1 ; thème déduit de la catégorie V1. Difficulté estimée par heuristique, à confirmer en relecture. Ordre des propositions rééquilibré pour l'équilibre des bonnes réponses."
+    }
+  },
+  {
+    "id": "NOUV-PHYS-0003",
+    "domaine": "physique",
+    "theme": "Mécanique",
+    "type": "single",
+    "question": "Le théorème de l'énergie cinétique énonce que Delta(Ec) est égal à :",
+    "options": [
+      "La puissance mécanique",
+      "La somme des travaux des forces",
+      "L'énergie potentielle",
+      "La variation de vitesse"
+    ],
+    "reponses_correctes": "WzFd",
+    "explication": "TGEgdmFyaWF0aW9uIGQnw6luZXJnaWUgY2luw6l0aXF1ZSBlc3Qgw6lnYWxlIMOgIGxhIHNvbW1lIGFsZ8OpYnJpcXVlIGRlcyB0cmF2YXV4IGRlcyBmb3JjZXMgYXBwbGlxdcOpZXMu",
+    "difficulte": "facile",
+    "references": [],
+    "version": 1,
+    "date_creation": "2026-10-07",
+    "date_derniere_modification": "2026-10-07",
+    "statut": "publie",
+    "origine": {
+      "v1_id": "NEW_PHY_0014",
+      "famille": "NOUV",
+      "lot": "PHY",
+      "migration_note": "Rattachement par la matière V1 ; thème déduit de la catégorie V1. Difficulté estimée par heuristique, à confirmer en relecture. Ordre des propositions rééquilibré pour l'équilibre des bonnes réponses."
+    }
+  },
+  {
+    "id": "NOUV-PHYS-0004",
+    "domaine": "physique",
+    "theme": "Ondes",
+    "type": "single",
+    "question": "La distance entre deux points consécutifs en phase sur une onde périodique est :",
+    "options": [
+      "L'amplitude",
+      "La période",
+      "La longueur d'onde",
+      "La fréquence"
+    ],
+    "reponses_correctes": "WzJd",
+    "explication": "Qydlc3QgbGEgZMOpZmluaXRpb24gc3BhdGlhbGUgZGUgbGEgbG9uZ3VldXIgZCdvbmRlIChsYW1iZGEpLg==",
+    "difficulte": "facile",
+    "references": [],
+    "version": 1,
+    "date_creation": "2026-10-07",
+    "date_derniere_modification": "2026-10-07",
+    "statut": "publie",
+    "origine": {
+      "v1_id": "NEW_PHY_0016",
+      "famille": "NOUV",
+      "lot": "PHY",
+      "migration_note": "Rattachement par la matière V1 ; thème déduit de la catégorie V1. Difficulté estimée par heuristique, à confirmer en relecture. Ordre des propositions rééquilibré pour l'équilibre des bonnes réponses."
+    }
+  },
+  {
+    "id": "NOUV-PHYS-0005",
+    "domaine": "physique",
+    "theme": "Optique",
+    "type": "single",
+    "question": "Un miroir plan donne d'un objet réel une image :",
+    "options": [
+      "Réelle et renversée",
+      "Sur le miroir",
+      "Plus petite",
+      "Virtuelle et droite"
+    ],
+    "reponses_correctes": "WzNd",
+    "explication": "TCdpbWFnZSBlc3Qgc3ltw6l0cmlxdWUgcGFyIHJhcHBvcnQgYXUgcGxhbiBkdSBtaXJvaXIu",
+    "difficulte": "facile",
+    "references": [],
+    "version": 1,
+    "date_creation": "2026-10-07",
+    "date_derniere_modification": "2026-10-07",
+    "statut": "publie",
+    "origine": {
+      "v1_id": "NEW_PHY_0018",
+      "famille": "NOUV",
+      "lot": "PHY",
+      "migration_note": "Rattachement par la matière V1 ; thème déduit de la catégorie V1. Difficulté estimée par heuristique, à confirmer en relecture. Ordre des propositions rééquilibré pour l'équilibre des bonnes réponses."
+    }
+  },
+  {
+    "id": "NOUV-PHYS-0006",
+    "domaine": "physique",
+    "theme": "Thermodynamique",
+    "type": "single",
+    "question": "Le zéro absolu correspond à :",
+    "options": [
+      "-273,15°C",
+      "-100 K",
+      "100°C",
+      "0°C"
+    ],
+    "reponses_correctes": "WzBd",
+    "explication": "MCBLZWx2aW4gPSAtMjczLDE1IENlbHNpdXMu",
+    "difficulte": "facile",
+    "references": [],
+    "version": 1,
+    "date_creation": "2026-10-07",
+    "date_derniere_modification": "2026-10-07",
+    "statut": "publie",
+    "origine": {
+      "v1_id": "NEW_PHY_0020",
+      "famille": "NOUV",
+      "lot": "PHY",
+      "migration_note": "Rattachement par la matière V1 ; thème déduit de la catégorie V1. Difficulté estimée par heuristique, à confirmer en relecture. Ordre des propositions rééquilibré pour l'équilibre des bonnes réponses."
+    }
+  },
+  {
+    "id": "NOUV-PHYS-0007",
+    "domaine": "physique",
+    "theme": "Fluides",
+    "type": "single",
+    "question": "La poussée d'Archimède dépend de :",
+    "options": [
+      "La profondeur",
+      "Le volume de fluide déplacé",
+      "La masse du corps",
+      "La forme du récipient"
+    ],
+    "reponses_correctes": "WzFd",
+    "explication": "UGEgPSBSaG8gKiBWX2ltbWVyZ8OpICogZy4=",
+    "difficulte": "facile",
+    "references": [],
+    "version": 1,
+    "date_creation": "2026-10-07",
+    "date_derniere_modification": "2026-10-07",
+    "statut": "publie",
+    "origine": {
+      "v1_id": "NEW_PHY_0022",
+      "famille": "NOUV",
+      "lot": "PHY",
+      "migration_note": "Rattachement par la matière V1 ; thème déduit de la catégorie V1. Difficulté estimée par heuristique, à confirmer en relecture. Ordre des propositions rééquilibré pour l'équilibre des bonnes réponses."
+    }
+  },
+  {
+    "id": "NOUV-PHYS-0008",
+    "domaine": "physique",
+    "theme": "Relativité",
+    "type": "single",
+    "question": "La formule E=mc² exprime l'équivalence entre :",
+    "options": [
+      "Vitesse et lumière",
+      "Masse et temps",
+      "Énergie et masse",
+      "Énergie et vitesse"
+    ],
+    "reponses_correctes": "WzJd",
+    "explication": "RWluc3RlaW4gcG9zdHVsZSBxdWUgbGEgbWFzc2UgZXN0IHVuZSBmb3JtZSBkJ8OpbmVyZ2llLg==",
+    "difficulte": "facile",
+    "references": [],
+    "version": 1,
+    "date_creation": "2026-10-07",
+    "date_derniere_modification": "2026-10-07",
+    "statut": "publie",
+    "origine": {
+      "v1_id": "NEW_PHY_0024",
+      "famille": "NOUV",
+      "lot": "PHY",
+      "migration_note": "Rattachement par la matière V1 ; thème déduit de la catégorie V1. Difficulté estimée par heuristique, à confirmer en relecture. Ordre des propositions rééquilibré pour l'équilibre des bonnes réponses."
+    }
+  },
+  {
+    "id": "NOUV-PHYS-0009",
+    "domaine": "physique",
+    "theme": "Électricité",
+    "type": "single",
+    "question": "La loi de Lenz-Faraday sur l'induction s'écrit :",
+    "options": [
+      "P = UI",
+      "e = RI",
+      "F = qE",
+      "e = - dΦ/dt"
+    ],
+    "reponses_correctes": "WzNd",
+    "explication": "TGUgc2lnbmUgJy0nIGluZGlxdWUgcXVlIGwnZWZmZXQgcydvcHBvc2Ugw6AgbGEgY2F1c2UgcXVpIGx1aSBhIGRvbm7DqSBuYWlzc2FuY2Uu",
+    "difficulte": "facile",
+    "references": [],
+    "version": 1,
+    "date_creation": "2026-10-07",
+    "date_derniere_modification": "2026-10-07",
+    "statut": "publie",
+    "origine": {
+      "v1_id": "NEW_PHY_0071",
+      "famille": "NOUV",
+      "lot": "PHY",
+      "migration_note": "Rattachement par la matière V1 ; thème déduit de la catégorie V1. Difficulté estimée par heuristique, à confirmer en relecture. Ordre des propositions rééquilibré pour l'équilibre des bonnes réponses."
+    }
+  },
+  {
+    "id": "NOUV-PHYS-0010",
+    "domaine": "physique",
+    "theme": "Thermodynamique",
+    "type": "single",
+    "question": "Le second principe de la thermodynamique introduit la notion de :",
+    "options": [
+      "Entropie",
+      "Pression",
+      "Température",
+      "Enthalpie"
+    ],
+    "reponses_correctes": "WzBd",
+    "explication": "TCdlbnRyb3BpZSBkJ3VuIHN5c3TDqG1lIGlzb2zDqSBuZSBwZXV0IHF1ZSBjcm/DrnRyZSAoaXJyw6l2ZXJzaWJpbGl0w6kpLg==",
+    "difficulte": "facile",
+    "references": [],
+    "version": 1,
+    "date_creation": "2026-10-07",
+    "date_derniere_modification": "2026-10-07",
+    "statut": "publie",
+    "origine": {
+      "v1_id": "NEW_PHY_0072",
+      "famille": "NOUV",
+      "lot": "PHY",
+      "migration_note": "Rattachement par la matière V1 ; thème déduit de la catégorie V1. Difficulté estimée par heuristique, à confirmer en relecture. Ordre des propositions rééquilibré pour l'équilibre des bonnes réponses."
+    }
+  },
+  {
+    "id": "NOUV-PHYS-0011",
+    "domaine": "physique",
+    "theme": "Optique",
+    "type": "single",
+    "question": "Le phénomène d'interférence lumineuse prouve le caractère :",
+    "options": [
+      "Invisible de la lumière",
+      "Ondulatoire de la lumière",
+      "Rectiligne de la lumière",
+      "Corpusculaire de la lumière"
+    ],
+    "reponses_correctes": "WzFd",
+    "explication": "U2V1bGVzIGxlcyBvbmRlcyBwZXV2ZW50IGludGVyZsOpcmVyIChzb21tZSBkJ2FtcGxpdHVkZXMpLg==",
+    "difficulte": "facile",
+    "references": [],
+    "version": 1,
+    "date_creation": "2026-10-07",
+    "date_derniere_modification": "2026-10-07",
+    "statut": "publie",
+    "origine": {
+      "v1_id": "NEW_PHY_0073",
+      "famille": "NOUV",
+      "lot": "PHY",
+      "migration_note": "Rattachement par la matière V1 ; thème déduit de la catégorie V1. Difficulté estimée par heuristique, à confirmer en relecture. Ordre des propositions rééquilibré pour l'équilibre des bonnes réponses."
+    }
+  },
+  {
+    "id": "NOUV-PHYS-0012",
+    "domaine": "physique",
+    "theme": "Mécanique",
+    "type": "single",
+    "question": "La vitesse de libération de la Terre dépend de :",
+    "options": [
+      "La direction du lancement",
+      "La masse de l'objet",
+      "La masse de la Terre et son rayon",
+      "L'heure du lancement"
+    ],
+    "reponses_correctes": "WzJd",
+    "explication": "ViA9IOKImigyR00vUikuIExhIG1hc3NlIGRlIGwnb2JqZXQgbGFuY8OpIG4naW50ZXJ2aWVudCBwYXMu",
+    "difficulte": "facile",
+    "references": [],
+    "version": 1,
+    "date_creation": "2026-10-07",
+    "date_derniere_modification": "2026-10-07",
+    "statut": "publie",
+    "origine": {
+      "v1_id": "NEW_PHY_0074",
+      "famille": "NOUV",
+      "lot": "PHY",
+      "migration_note": "Rattachement par la matière V1 ; thème déduit de la catégorie V1. Difficulté estimée par heuristique, à confirmer en relecture. Ordre des propositions rééquilibré pour l'équilibre des bonnes réponses."
+    }
+  },
+  {
+    "id": "NOUV-PHYS-0013",
+    "domaine": "physique",
+    "theme": "Mécanique quantique",
+    "type": "single",
+    "question": "La relation de De Broglie lie la longueur d'onde à :",
+    "options": [
+      "La charge",
+      "La température",
+      "L'énergie",
+      "La quantité de mouvement (p)"
+    ],
+    "reponses_correctes": "WzNd",
+    "explication": "zrsgPSBoL3AuIFRvdXQgY29ycHMgZW4gbW91dmVtZW50IGEgdW5lIG5hdHVyZSBvbmR1bGF0b2lyZSBhc3NvY2nDqWUu",
+    "difficulte": "facile",
+    "references": [],
+    "version": 1,
+    "date_creation": "2026-10-07",
+    "date_derniere_modification": "2026-10-07",
+    "statut": "publie",
+    "origine": {
+      "v1_id": "NEW_PHY_0075",
+      "famille": "NOUV",
+      "lot": "PHY",
+      "migration_note": "Rattachement par la matière V1 ; thème déduit de la catégorie V1. Difficulté estimée par heuristique, à confirmer en relecture. Ordre des propositions rééquilibré pour l'équilibre des bonnes réponses."
+    }
+  },
+  {
+    "id": "NOUV-PHYS-0014",
+    "domaine": "physique",
+    "theme": "Physique nucléaire",
+    "type": "single",
+    "question": "La demi-vie d'un isotope est le temps nécessaire pour que :",
+    "options": [
+      "La moitié des noyaux se désintègrent",
+      "Tous les noyaux disparaissent",
+      "Le noyau double de volume",
+      "La température baisse de moitié"
+    ],
+    "reponses_correctes": "WzBd",
+    "explication": "Qydlc3QgdW5lIGNvbnN0YW50ZSBzdGF0aXN0aXF1ZSBwcm9wcmUgw6AgY2hhcXVlIHJhZGlvw6lsw6ltZW50Lg==",
+    "difficulte": "facile",
+    "references": [],
+    "version": 1,
+    "date_creation": "2026-10-07",
+    "date_derniere_modification": "2026-10-07",
+    "statut": "publie",
+    "origine": {
+      "v1_id": "NEW_PHY_0076",
+      "famille": "NOUV",
+      "lot": "PHY",
+      "migration_note": "Rattachement par la matière V1 ; thème déduit de la catégorie V1. Difficulté estimée par heuristique, à confirmer en relecture. Ordre des propositions rééquilibré pour l'équilibre des bonnes réponses."
+    }
+  },
+  {
+    "id": "NOUV-PHYS-0015",
+    "domaine": "physique",
+    "theme": "Électricité",
+    "type": "single",
+    "question": "Dans un circuit RLC série à la résonance, l'impédance est :",
+    "options": [
+      "Nulle",
+      "Minimale (égale à R)",
+      "Infinie",
+      "Maximale"
+    ],
+    "reponses_correctes": "WzFd",
+    "explication": "TGVzIHLDqWFjdGFuY2VzIGNhcGFjaXRpdmUgZXQgaW5kdWN0aXZlIHMnYW5udWxlbnQu",
+    "difficulte": "facile",
+    "references": [],
+    "version": 1,
+    "date_creation": "2026-10-07",
+    "date_derniere_modification": "2026-10-07",
+    "statut": "publie",
+    "origine": {
+      "v1_id": "NEW_PHY_0077",
+      "famille": "NOUV",
+      "lot": "PHY",
+      "migration_note": "Rattachement par la matière V1 ; thème déduit de la catégorie V1. Difficulté estimée par heuristique, à confirmer en relecture. Ordre des propositions rééquilibré pour l'équilibre des bonnes réponses."
+    }
+  },
+  {
+    "id": "NOUV-PHYS-0016",
+    "domaine": "physique",
+    "theme": "Fluides",
+    "type": "single",
+    "question": "Le théorème de Bernoulli exprime la conservation de :",
+    "options": [
+      "La masse",
+      "La viscosité",
+      "L'énergie pour un fluide parfait",
+      "La charge électrique"
+    ],
+    "reponses_correctes": "WzJd",
+    "explication": "UCArIDEvMs+BdsKyICsgz4FneiA9IGNvbnN0YW50ZS4=",
+    "difficulte": "facile",
+    "references": [],
+    "version": 1,
+    "date_creation": "2026-10-07",
+    "date_derniere_modification": "2026-10-07",
+    "statut": "publie",
+    "origine": {
+      "v1_id": "NEW_PHY_0078",
+      "famille": "NOUV",
+      "lot": "PHY",
+      "migration_note": "Rattachement par la matière V1 ; thème déduit de la catégorie V1. Difficulté estimée par heuristique, à confirmer en relecture. Ordre des propositions rééquilibré pour l'équilibre des bonnes réponses."
+    }
+  },
+  {
+    "id": "NOUV-PHYS-0017",
+    "domaine": "physique",
+    "theme": "Mécanique",
+    "type": "single",
+    "question": "L'unité de moment d'une force est :",
+    "options": [
+      "Watt (W)",
+      "Newton (N)",
+      "Joule (J)",
+      "Newton-mètre (N.m)"
+    ],
+    "reponses_correctes": "WzNd",
+    "explication": "TSA9IEYgeCBicmFzIGRlIGxldmllciAoZGlzdGFuY2UpLg==",
+    "difficulte": "facile",
+    "references": [],
+    "version": 1,
+    "date_creation": "2026-10-07",
+    "date_derniere_modification": "2026-10-07",
+    "statut": "publie",
+    "origine": {
+      "v1_id": "NEW_PHY_0079",
+      "famille": "NOUV",
+      "lot": "PHY",
+      "migration_note": "Rattachement par la matière V1 ; thème déduit de la catégorie V1. Difficulté estimée par heuristique, à confirmer en relecture. Ordre des propositions rééquilibré pour l'équilibre des bonnes réponses."
+    }
+  },
+  {
+    "id": "NOUV-PHYS-0018",
+    "domaine": "physique",
+    "theme": "Ondes",
+    "type": "single",
+    "question": "L'effet Doppler concerne le changement de fréquence dû à :",
+    "options": [
+      "Le mouvement relatif source/observateur",
+      "L'intensité du son",
+      "Le milieu de propagation",
+      "L'humidité de l'air"
+    ],
+    "reponses_correctes": "WzBd",
+    "explication": "RXhlbXBsZSBkdSBjYW1pb24gZGUgcG9tcGllcnMgcXVpIHBhc3NlLg==",
+    "difficulte": "facile",
+    "references": [],
+    "version": 1,
+    "date_creation": "2026-10-07",
+    "date_derniere_modification": "2026-10-07",
+    "statut": "publie",
+    "origine": {
+      "v1_id": "NEW_PHY_0080",
+      "famille": "NOUV",
+      "lot": "PHY",
+      "migration_note": "Rattachement par la matière V1 ; thème déduit de la catégorie V1. Difficulté estimée par heuristique, à confirmer en relecture. Ordre des propositions rééquilibré pour l'équilibre des bonnes réponses."
+    }
+  },
+  {
+    "id": "NOUV-PHYS-0019",
+    "domaine": "physique",
+    "theme": "Électromagnétisme",
+    "type": "single",
+    "question": "L'équation de Maxwell-Faraday relie le rotationnel de E à :",
+    "options": [
+      "Le courant électrique",
+      "La variation temporelle du champ magnétique (-dB/dt)",
+      "La vitesse de la lumière",
+      "La densité de charge"
+    ],
+    "reponses_correctes": "WzFd",
+    "explication": "RWxsZSB0cmFkdWl0IGxlIHBow6lub23DqG5lIGQnaW5kdWN0aW9uIMOpbGVjdHJvbWFnbsOpdGlxdWUu",
+    "difficulte": "facile",
+    "references": [],
+    "version": 1,
+    "date_creation": "2026-10-07",
+    "date_derniere_modification": "2026-10-07",
+    "statut": "publie",
+    "origine": {
+      "v1_id": "NEW_PHY_0131",
+      "famille": "NOUV",
+      "lot": "PHY",
+      "migration_note": "Rattachement par la matière V1 ; thème déduit de la catégorie V1. Difficulté estimée par heuristique, à confirmer en relecture. Ordre des propositions rééquilibré pour l'équilibre des bonnes réponses."
+    }
+  },
+  {
+    "id": "NOUV-PHYS-0020",
+    "domaine": "physique",
+    "theme": "Optique",
+    "type": "single",
+    "question": "La diffraction est d'autant plus marquée que l'ouverture est :",
+    "options": [
+      "Grande devant la longueur d'onde",
+      "Miroitante",
+      "Petite devant la longueur d'onde",
+      "Transparente"
+    ],
+    "reponses_correctes": "WzJd",
+    "explication": "TGUgcGjDqW5vbcOobmUgZGUgZGlmZnJhY3Rpb24gYXBwYXJhw650IHF1YW5kIGxhIGRpbWVuc2lvbiBkZSBsJ29ic3RhY2xlIGVzdCBwcm9jaGUgZGUgbGFtYmRhLg==",
+    "difficulte": "facile",
+    "references": [],
+    "version": 1,
+    "date_creation": "2026-10-07",
+    "date_derniere_modification": "2026-10-07",
+    "statut": "publie",
+    "origine": {
+      "v1_id": "NEW_PHY_0132",
+      "famille": "NOUV",
+      "lot": "PHY",
+      "migration_note": "Rattachement par la matière V1 ; thème déduit de la catégorie V1. Difficulté estimée par heuristique, à confirmer en relecture. Ordre des propositions rééquilibré pour l'équilibre des bonnes réponses."
+    }
+  },
+  {
+    "id": "NOUV-PHYS-0021",
+    "domaine": "physique",
+    "theme": "Thermodynamique",
+    "type": "single",
+    "question": "Une transformation adiabatique est une transformation :",
+    "options": [
+      "À pression constante",
+      "Très lente",
+      "À température constante",
+      "Sans échange de chaleur avec l'extérieur"
+    ],
+    "reponses_correctes": "WzNd",
+    "explication": "USA9IDAuIEVsbGUgZXN0IHNvdXZlbnQgcmFwaWRlIChleDogY29tcHJlc3Npb24gZGFucyB1biBtb3RldXIpLg==",
+    "difficulte": "facile",
+    "references": [],
+    "version": 1,
+    "date_creation": "2026-10-07",
+    "date_derniere_modification": "2026-10-07",
+    "statut": "publie",
+    "origine": {
+      "v1_id": "NEW_PHY_0133",
+      "famille": "NOUV",
+      "lot": "PHY",
+      "migration_note": "Rattachement par la matière V1 ; thème déduit de la catégorie V1. Difficulté estimée par heuristique, à confirmer en relecture. Ordre des propositions rééquilibré pour l'équilibre des bonnes réponses."
+    }
+  },
+  {
+    "id": "NOUV-PHYS-0022",
+    "domaine": "physique",
+    "theme": "Mécanique du point",
+    "type": "single",
+    "question": "La force de Coriolis dépend de :",
+    "options": [
+      "La vitesse du corps et la rotation du référentiel",
+      "L'altitude uniquement",
+      "La température",
+      "La masse uniquement"
+    ],
+    "reponses_correctes": "WzBd",
+    "explication": "RmMgPSAtMm0gKM6pIOKIpyB2KS4gQydlc3QgdW5lIGZvcmNlIGQnaW5lcnRpZSBsacOpZSBhdXggcsOpZsOpcmVudGllbHMgbm9uLWdhbGlsw6llbnMgZW4gcm90YXRpb24u",
+    "difficulte": "facile",
+    "references": [],
+    "version": 1,
+    "date_creation": "2026-10-07",
+    "date_derniere_modification": "2026-10-07",
+    "statut": "publie",
+    "origine": {
+      "v1_id": "NEW_PHY_0134",
+      "famille": "NOUV",
+      "lot": "PHY",
+      "migration_note": "Rattachement par la matière V1 ; thème déduit de la catégorie V1. Difficulté estimée par heuristique, à confirmer en relecture. Ordre des propositions rééquilibré pour l'équilibre des bonnes réponses."
+    }
+  },
+  {
+    "id": "NOUV-PHYS-0023",
+    "domaine": "physique",
+    "theme": "Mécanique quantique",
+    "type": "single",
+    "question": "L'équation de Schrödinger régit l'évolution de :",
+    "options": [
+      "La température du système",
+      "La fonction d'onde Ψ",
+      "La gravité",
+      "La trajectoire de la particule"
+    ],
+    "reponses_correctes": "WzFd",
+    "explication": "RW4gbcOpY2FuaXF1ZSBxdWFudGlxdWUsIG9uIG5lIHBhcmxlIHBsdXMgZGUgdHJhamVjdG9pcmUgbWFpcyBkZSBwcm9iYWJpbGl0w6kgZGUgcHLDqXNlbmNlIHZpYSDOqC4=",
+    "difficulte": "facile",
+    "references": [],
+    "version": 1,
+    "date_creation": "2026-10-07",
+    "date_derniere_modification": "2026-10-07",
+    "statut": "publie",
+    "origine": {
+      "v1_id": "NEW_PHY_0135",
+      "famille": "NOUV",
+      "lot": "PHY",
+      "migration_note": "Rattachement par la matière V1 ; thème déduit de la catégorie V1. Difficulté estimée par heuristique, à confirmer en relecture. Ordre des propositions rééquilibré pour l'équilibre des bonnes réponses."
+    }
+  },
+  {
+    "id": "NOUV-PHYS-0024",
+    "domaine": "physique",
+    "theme": "Électricité",
+    "type": "single",
+    "question": "Le facteur de puissance d'un circuit alternatif est égal à :",
+    "options": [
+      "sin(φ)",
+      "tan(φ)",
+      "cos(φ)",
+      "R/L"
+    ],
+    "reponses_correctes": "WzJd",
+    "explication": "SWwgcmVwcsOpc2VudGUgbGUgZMOpcGhhc2FnZSBlbnRyZSBjb3VyYW50IGV0IHRlbnNpb24uIFVuIGJvbiBmYWN0ZXVyIGVzdCBwcm9jaGUgZGUgMS4=",
+    "difficulte": "facile",
+    "references": [],
+    "version": 1,
+    "date_creation": "2026-10-07",
+    "date_derniere_modification": "2026-10-07",
+    "statut": "publie",
+    "origine": {
+      "v1_id": "NEW_PHY_0136",
+      "famille": "NOUV",
+      "lot": "PHY",
+      "migration_note": "Rattachement par la matière V1 ; thème déduit de la catégorie V1. Difficulté estimée par heuristique, à confirmer en relecture. Ordre des propositions rééquilibré pour l'équilibre des bonnes réponses."
+    }
+  },
+  {
+    "id": "NOUV-PHYS-0025",
+    "domaine": "physique",
+    "theme": "Relativité",
+    "type": "single",
+    "question": "Dans le vide, la vitesse de la lumière (c) est :",
+    "options": [
+      "Relative à l'observateur",
+      "Plus lente en été",
+      "Dépendante de sa fréquence",
+      "Invariante quel que soit le référentiel"
+    ],
+    "reponses_correctes": "WzNd",
+    "explication": "RGV1eGnDqG1lIHBvc3R1bGF0IGQnRWluc3RlaW4gKFJlbGF0aXZpdMOpIHJlc3RyZWludGUpLg==",
+    "difficulte": "facile",
+    "references": [],
+    "version": 1,
+    "date_creation": "2026-10-07",
+    "date_derniere_modification": "2026-10-07",
+    "statut": "publie",
+    "origine": {
+      "v1_id": "NEW_PHY_0137",
+      "famille": "NOUV",
+      "lot": "PHY",
+      "migration_note": "Rattachement par la matière V1 ; thème déduit de la catégorie V1. Difficulté estimée par heuristique, à confirmer en relecture. Ordre des propositions rééquilibré pour l'équilibre des bonnes réponses."
+    }
+  },
+  {
+    "id": "NOUV-PHYS-0026",
+    "domaine": "physique",
+    "theme": "Statique des fluides",
+    "type": "single",
+    "question": "La pression hydrostatique à une profondeur h est :",
+    "options": [
+      "P = ρgh",
+      "P = 1/2 ρv²",
+      "P = F/v",
+      "P = mgh"
+    ],
+    "reponses_correctes": "WzBd",
+    "explication": "TG9pIGZvbmRhbWVudGFsZSBkZSBsJ2h5ZHJvc3RhdGlxdWUgKGVuIG7DqWdsaWdlYW50IGxhIHByZXNzaW9uIGF0bW9zcGjDqXJpcXVlKS4=",
+    "difficulte": "facile",
+    "references": [],
+    "version": 1,
+    "date_creation": "2026-10-07",
+    "date_derniere_modification": "2026-10-07",
+    "statut": "publie",
+    "origine": {
+      "v1_id": "NEW_PHY_0138",
+      "famille": "NOUV",
+      "lot": "PHY",
+      "migration_note": "Rattachement par la matière V1 ; thème déduit de la catégorie V1. Difficulté estimée par heuristique, à confirmer en relecture. Ordre des propositions rééquilibré pour l'équilibre des bonnes réponses."
+    }
+  },
+  {
+    "id": "NOUV-PHYS-0027",
+    "domaine": "physique",
+    "theme": "Cristallographie",
+    "type": "single",
+    "question": "Dans une structure cubique à faces centrées (CFC), le nombre de motifs par maille est :",
+    "options": [
+      "2",
+      "4",
+      "1",
+      "8"
+    ],
+    "reponses_correctes": "WzFd",
+    "explication": "KDggc29tbWV0cyAqIDEvOCkgKyAoNiBmYWNlcyAqIDEvMikgPSAxICsgMyA9IDQu",
+    "difficulte": "facile",
+    "references": [],
+    "version": 1,
+    "date_creation": "2026-10-07",
+    "date_derniere_modification": "2026-10-07",
+    "statut": "publie",
+    "origine": {
+      "v1_id": "NEW_PHY_0139",
+      "famille": "NOUV",
+      "lot": "PHY",
+      "migration_note": "Rattachement par la matière V1 ; thème déduit de la catégorie V1. Difficulté estimée par heuristique, à confirmer en relecture. Ordre des propositions rééquilibré pour l'équilibre des bonnes réponses."
+    }
+  },
+  {
+    "id": "NOUV-PHYS-0028",
+    "domaine": "physique",
+    "theme": "Acoustique",
+    "type": "single",
+    "question": "Le niveau sonore en décibels (dB) est une échelle :",
+    "options": [
+      "Quadratique",
+      "Linéaire",
+      "Logarithmique",
+      "Exponentielle"
+    ],
+    "reponses_correctes": "WzJd",
+    "explication": "TCA9IDEwIGxvZyhJL0kwKS4gQ2VsYSBjb3JyZXNwb25kIMOgIGxhIHNlbnNpYmlsaXTDqSBkZSBsJ29yZWlsbGUgaHVtYWluZS4=",
+    "difficulte": "facile",
+    "references": [],
+    "version": 1,
+    "date_creation": "2026-10-07",
+    "date_derniere_modification": "2026-10-07",
+    "statut": "publie",
+    "origine": {
+      "v1_id": "NEW_PHY_0140",
+      "famille": "NOUV",
+      "lot": "PHY",
+      "migration_note": "Rattachement par la matière V1 ; thème déduit de la catégorie V1. Difficulté estimée par heuristique, à confirmer en relecture. Ordre des propositions rééquilibré pour l'équilibre des bonnes réponses."
+    }
+  },
+  {
+    "id": "NOUV-PHYS-0029",
+    "domaine": "physique",
+    "theme": "Électricité",
+    "type": "single",
+    "question": "Quelle est l'unité de l'intensité du champ magnétique B ?",
+    "options": [
+      "Ampère",
+      "Volt",
+      "Weber",
+      "Tesla"
+    ],
+    "reponses_correctes": "WzNd",
+    "explication": "TCd1bml0w6kgU0kgZXN0IGxlIFRlc2xhIChUKS4=",
+    "difficulte": "facile",
+    "references": [],
+    "version": 1,
+    "date_creation": "2026-10-07",
+    "date_derniere_modification": "2026-10-07",
+    "statut": "publie",
+    "origine": {
+      "v1_id": "NEW_PHY_0191",
+      "famille": "NOUV",
+      "lot": "PHY",
+      "migration_note": "Rattachement par la matière V1 ; thème déduit de la catégorie V1. Difficulté estimée par heuristique, à confirmer en relecture. Ordre des propositions rééquilibré pour l'équilibre des bonnes réponses."
+    }
+  },
+  {
+    "id": "NOUV-PHYS-0030",
+    "domaine": "physique",
+    "theme": "Mécanique",
+    "type": "single",
+    "question": "La puissance est définie par le produit :",
+    "options": [
+      "Force x Vitesse",
+      "Masse x Vitesse",
+      "Force x Distance",
+      "Masse x Accélération"
+    ],
+    "reponses_correctes": "WzBd",
+    "explication": "UCA9IEYgLiB2IChwcm9kdWl0IHNjYWxhaXJlKS4=",
+    "difficulte": "facile",
+    "references": [],
+    "version": 1,
+    "date_creation": "2026-10-07",
+    "date_derniere_modification": "2026-10-07",
+    "statut": "publie",
+    "origine": {
+      "v1_id": "NEW_PHY_0192",
+      "famille": "NOUV",
+      "lot": "PHY",
+      "migration_note": "Rattachement par la matière V1 ; thème déduit de la catégorie V1. Difficulté estimée par heuristique, à confirmer en relecture. Ordre des propositions rééquilibré pour l'équilibre des bonnes réponses."
+    }
+  },
+  {
+    "id": "NOUV-PHYS-0031",
+    "domaine": "physique",
+    "theme": "Optique",
+    "type": "single",
+    "question": "L'indice de réfraction de l'eau est environ :",
+    "options": [
+      "1,50",
+      "1,33",
+      "2,42",
+      "1,00"
+    ],
+    "reponses_correctes": "WzFd",
+    "explication": "TCdlYXUgYSB1biBpbmRpY2UgZGUgMSwzMyAoNC8zKSwgbGUgdmVycmUgMSw1IGV0IGxlIGRpYW1hbnQgMiw0Mi4=",
+    "difficulte": "facile",
+    "references": [],
+    "version": 1,
+    "date_creation": "2026-10-07",
+    "date_derniere_modification": "2026-10-07",
+    "statut": "publie",
+    "origine": {
+      "v1_id": "NEW_PHY_0193",
+      "famille": "NOUV",
+      "lot": "PHY",
+      "migration_note": "Rattachement par la matière V1 ; thème déduit de la catégorie V1. Difficulté estimée par heuristique, à confirmer en relecture. Ordre des propositions rééquilibré pour l'équilibre des bonnes réponses."
+    }
+  },
+  {
+    "id": "NOUV-PHYS-0032",
+    "domaine": "physique",
+    "theme": "Thermodynamique",
+    "type": "single",
+    "question": "Dans une transformation isotherme d'un gaz parfait, l'énergie interne U :",
+    "options": [
+      "Devient nulle",
+      "Diminue",
+      "Reste constante",
+      "Augmente"
+    ],
+    "reponses_correctes": "WzJd",
+    "explication": "McOocmUgbG9pIGRlIEpvdWxlIDogcG91ciB1biBnYXogcGFyZmFpdCwgVSBuZSBkw6lwZW5kIHF1ZSBkZSBsYSB0ZW1ww6lyYXR1cmUu",
+    "difficulte": "facile",
+    "references": [],
+    "version": 1,
+    "date_creation": "2026-10-07",
+    "date_derniere_modification": "2026-10-07",
+    "statut": "publie",
+    "origine": {
+      "v1_id": "NEW_PHY_0194",
+      "famille": "NOUV",
+      "lot": "PHY",
+      "migration_note": "Rattachement par la matière V1 ; thème déduit de la catégorie V1. Difficulté estimée par heuristique, à confirmer en relecture. Ordre des propositions rééquilibré pour l'équilibre des bonnes réponses."
+    }
+  },
+  {
+    "id": "NOUV-PHYS-0033",
+    "domaine": "physique",
+    "theme": "Électricité",
+    "type": "single",
+    "question": "La loi de Pouillet exprime :",
+    "options": [
+      "La diffraction",
+      "La pression",
+      "La force magnétique",
+      "L'intensité dans un circuit série"
+    ],
+    "reponses_correctes": "WzNd",
+    "explication": "SSA9IM6jRSAvIM6jUiAoU29tbWUgZGVzIGYuZS5tIC8gU29tbWUgZGVzIHLDqXNpc3RhbmNlcyku",
+    "difficulte": "facile",
+    "references": [],
+    "version": 1,
+    "date_creation": "2026-10-07",
+    "date_derniere_modification": "2026-10-07",
+    "statut": "publie",
+    "origine": {
+      "v1_id": "NEW_PHY_0195",
+      "famille": "NOUV",
+      "lot": "PHY",
+      "migration_note": "Rattachement par la matière V1 ; thème déduit de la catégorie V1. Difficulté estimée par heuristique, à confirmer en relecture. Ordre des propositions rééquilibré pour l'équilibre des bonnes réponses."
+    }
+  },
+  {
+    "id": "NOUV-PHYS-0034",
+    "domaine": "physique",
+    "theme": "Physique atomique",
+    "type": "single",
+    "question": "Le modèle de Bohr concerne l'atome de :",
+    "options": [
+      "Hydrogène",
+      "Fer",
+      "Uranium",
+      "Carbone"
+    ],
+    "reponses_correctes": "WzBd",
+    "explication": "SWwgZMOpY3JpdCBsZXMgbml2ZWF1eCBkJ8OpbmVyZ2llIHF1YW50aWZpw6lzIGRlIGwnaHlkcm9nw6lub8OvZGUu",
+    "difficulte": "facile",
+    "references": [],
+    "version": 1,
+    "date_creation": "2026-10-07",
+    "date_derniere_modification": "2026-10-07",
+    "statut": "publie",
+    "origine": {
+      "v1_id": "NEW_PHY_0196",
+      "famille": "NOUV",
+      "lot": "PHY",
+      "migration_note": "Rattachement par la matière V1 ; thème déduit de la catégorie V1. Difficulté estimée par heuristique, à confirmer en relecture. Ordre des propositions rééquilibré pour l'équilibre des bonnes réponses."
+    }
+  },
+  {
+    "id": "NOUV-PHYS-0035",
+    "domaine": "physique",
+    "theme": "Ondes",
+    "type": "single",
+    "question": "Une onde sonore ne peut pas se propager dans :",
+    "options": [
+      "L'eau",
+      "Le vide",
+      "L'acier",
+      "L'air chaud"
+    ],
+    "reponses_correctes": "WzFd",
+    "explication": "Qydlc3QgdW5lIG9uZGUgbcOpY2FuaXF1ZSBxdWkgbsOpY2Vzc2l0ZSB1biBzdXBwb3J0IG1hdMOpcmllbC4=",
+    "difficulte": "facile",
+    "references": [],
+    "version": 1,
+    "date_creation": "2026-10-07",
+    "date_derniere_modification": "2026-10-07",
+    "statut": "publie",
+    "origine": {
+      "v1_id": "NEW_PHY_0197",
+      "famille": "NOUV",
+      "lot": "PHY",
+      "migration_note": "Rattachement par la matière V1 ; thème déduit de la catégorie V1. Difficulté estimée par heuristique, à confirmer en relecture. Ordre des propositions rééquilibré pour l'équilibre des bonnes réponses."
+    }
+  },
+  {
+    "id": "NOUV-PHYS-0036",
+    "domaine": "physique",
+    "theme": "Radioactivité",
+    "type": "single",
+    "question": "Le rayonnement gamma est composé de :",
+    "options": [
+      "Protons",
+      "Électrons",
+      "Photons de haute énergie",
+      "Noyaux d'Hélium"
+    ],
+    "reponses_correctes": "WzJd",
+    "explication": "Qydlc3QgdW5lIG9uZGUgw6lsZWN0cm9tYWduw6l0aXF1ZSwgY29udHJhaXJlbWVudCBhdXggcGFydGljdWxlcyBhbHBoYSBldCBiw6p0YS4=",
+    "difficulte": "facile",
+    "references": [],
+    "version": 1,
+    "date_creation": "2026-10-07",
+    "date_derniere_modification": "2026-10-07",
+    "statut": "publie",
+    "origine": {
+      "v1_id": "NEW_PHY_0198",
+      "famille": "NOUV",
+      "lot": "PHY",
+      "migration_note": "Rattachement par la matière V1 ; thème déduit de la catégorie V1. Difficulté estimée par heuristique, à confirmer en relecture. Ordre des propositions rééquilibré pour l'équilibre des bonnes réponses."
+    }
+  },
+  {
+    "id": "NOUV-PHYS-0037",
+    "domaine": "physique",
+    "theme": "Mécanique",
+    "type": "single",
+    "question": "La période d'un pendule simple dépend de :",
+    "options": [
+      "La masse",
+      "La couleur",
+      "L'amplitude (si > 90°)",
+      "La longueur du fil"
+    ],
+    "reponses_correctes": "WzNd",
+    "explication": "VCA9IDLPgCDiiJooTC9nKS4gTGEgbWFzc2UgbidpbmZsdWUgcGFzLg==",
+    "difficulte": "facile",
+    "references": [],
+    "version": 1,
+    "date_creation": "2026-10-07",
+    "date_derniere_modification": "2026-10-07",
+    "statut": "publie",
+    "origine": {
+      "v1_id": "NEW_PHY_0199",
+      "famille": "NOUV",
+      "lot": "PHY",
+      "migration_note": "Rattachement par la matière V1 ; thème déduit de la catégorie V1. Difficulté estimée par heuristique, à confirmer en relecture. Ordre des propositions rééquilibré pour l'équilibre des bonnes réponses."
+    }
+  },
+  {
+    "id": "NOUV-PHYS-0038",
+    "domaine": "physique",
+    "theme": "Électricité",
+    "type": "single",
+    "question": "Un transformateur fonctionne uniquement en courant :",
+    "options": [
+      "Alternatif",
+      "Triphasé uniquement",
+      "Faible",
+      "Continu"
+    ],
+    "reponses_correctes": "WzBd",
+    "explication": "SWwgbsOpY2Vzc2l0ZSB1bmUgdmFyaWF0aW9uIGRlIGZsdXggbWFnbsOpdGlxdWUsIGRvbmMgdW4gY291cmFudCB2YXJpYWJsZS4=",
+    "difficulte": "facile",
+    "references": [],
+    "version": 1,
+    "date_creation": "2026-10-07",
+    "date_derniere_modification": "2026-10-07",
+    "statut": "publie",
+    "origine": {
+      "v1_id": "NEW_PHY_0200",
+      "famille": "NOUV",
+      "lot": "PHY",
+      "migration_note": "Rattachement par la matière V1 ; thème déduit de la catégorie V1. Difficulté estimée par heuristique, à confirmer en relecture. Ordre des propositions rééquilibré pour l'équilibre des bonnes réponses."
+    }
+  },
+  {
+    "id": "NOUV-PHYS-0039",
+    "domaine": "physique",
+    "theme": "Relativité",
+    "type": "single",
+    "question": "Selon la relativité restreinte, si un objet se déplace à une vitesse proche de c, son temps :",
+    "options": [
+      "S'accélère",
+      "Se dilate (s'écoule plus lentement)",
+      "S'arrête",
+      "S'inverse"
+    ],
+    "reponses_correctes": "WzFd",
+    "explication": "Qydlc3QgbGUgcGjDqW5vbcOobmUgZGUgZGlsYXRhdGlvbiBkdSB0ZW1wcyBwb3VyIGwnb2JzZXJ2YXRldXIgZml4ZS4=",
+    "difficulte": "facile",
+    "references": [],
+    "version": 1,
+    "date_creation": "2026-10-07",
+    "date_derniere_modification": "2026-10-07",
+    "statut": "publie",
+    "origine": {
+      "v1_id": "NEW_PHY_0251",
+      "famille": "NOUV",
+      "lot": "PHY",
+      "migration_note": "Rattachement par la matière V1 ; thème déduit de la catégorie V1. Difficulté estimée par heuristique, à confirmer en relecture. Ordre des propositions rééquilibré pour l'équilibre des bonnes réponses."
+    }
+  },
+  {
+    "id": "NOUV-PHYS-0040",
+    "domaine": "physique",
+    "theme": "Électromagnétisme",
+    "type": "single",
+    "question": "Le flux du champ magnétique à travers une surface fermée est toujours :",
+    "options": [
+      "Égal à μ0",
+      "Infini",
+      "Nul",
+      "Proportionnel à la charge"
+    ],
+    "reponses_correctes": "WzJd",
+    "explication": "TCfDqXF1YXRpb24gZGUgTWF4d2VsbC1UaG9tc29uIChkaXYgQiA9IDApIGltcGxpcXVlIHF1J2lsIG4nZXhpc3RlIHBhcyBkZSBtb25vcMO0bGUgbWFnbsOpdGlxdWUu",
+    "difficulte": "facile",
+    "references": [],
+    "version": 1,
+    "date_creation": "2026-10-07",
+    "date_derniere_modification": "2026-10-07",
+    "statut": "publie",
+    "origine": {
+      "v1_id": "NEW_PHY_0252",
+      "famille": "NOUV",
+      "lot": "PHY",
+      "migration_note": "Rattachement par la matière V1 ; thème déduit de la catégorie V1. Difficulté estimée par heuristique, à confirmer en relecture. Ordre des propositions rééquilibré pour l'équilibre des bonnes réponses."
+    }
+  },
+  {
+    "id": "NOUV-PHYS-0041",
+    "domaine": "physique",
+    "theme": "Thermodynamique",
+    "type": "single",
+    "question": "L'entropie d'un système isolé lors d'une transformation réelle (irréversible) :",
+    "options": [
+      "Reste constante",
+      "Devient nulle",
+      "Diminue",
+      "Augmente"
+    ],
+    "reponses_correctes": "WzNd",
+    "explication": "Qydlc3QgbGUgc2Vjb25kIHByaW5jaXBlIDogzpRTX2Nyw6nDqWUgPiAwLg==",
+    "difficulte": "facile",
+    "references": [],
+    "version": 1,
+    "date_creation": "2026-10-07",
+    "date_derniere_modification": "2026-10-07",
+    "statut": "publie",
+    "origine": {
+      "v1_id": "NEW_PHY_0253",
+      "famille": "NOUV",
+      "lot": "PHY",
+      "migration_note": "Rattachement par la matière V1 ; thème déduit de la catégorie V1. Difficulté estimée par heuristique, à confirmer en relecture. Ordre des propositions rééquilibré pour l'équilibre des bonnes réponses."
+    }
+  },
+  {
+    "id": "NOUV-PHYS-0042",
+    "domaine": "physique",
+    "theme": "Électricité",
+    "type": "single",
+    "question": "La puissance dissipée par effet Joule dans une résistance est proportionnelle au :",
+    "options": [
+      "Carré de l'intensité (I²)",
+      "Carré de la tension (U)",
+      "Temps uniquement",
+      "Noyau"
+    ],
+    "reponses_correctes": "WzBd",
+    "explication": "UsOpcG9uc2UgYXR0ZW5kdWUgOiBQID0gUiAqIEnCsi4=",
+    "difficulte": "facile",
+    "references": [],
+    "version": 1,
+    "date_creation": "2026-10-07",
+    "date_derniere_modification": "2026-10-07",
+    "statut": "publie",
+    "origine": {
+      "v1_id": "NEW_PHY_0254",
+      "famille": "NOUV",
+      "lot": "PHY",
+      "migration_note": "Rattachement par la matière V1 ; thème déduit de la catégorie V1. Difficulté estimée par heuristique, à confirmer en relecture. Ordre des propositions rééquilibré pour l'équilibre des bonnes réponses."
+    }
+  },
+  {
+    "id": "NOUV-PHYS-0043",
+    "domaine": "physique",
+    "theme": "Optique",
+    "type": "single",
+    "question": "Le pouvoir de résolution d'un télescope augmente avec :",
+    "options": [
+      "L'humidité",
+      "Le diamètre de l'objectif",
+      "L'épaisseur de l'oculaire",
+      "La longueur du tube"
+    ],
+    "reponses_correctes": "WzFd",
+    "explication": "UGx1cyBsZSBkaWFtw6h0cmUgZXN0IGdyYW5kLCBwbHVzIGxhIHRhY2hlIGRlIGRpZmZyYWN0aW9uIGVzdCBwZXRpdGUgKENyaXTDqHJlIGRlIFJheWxlaWdoKS4=",
+    "difficulte": "facile",
+    "references": [],
+    "version": 1,
+    "date_creation": "2026-10-07",
+    "date_derniere_modification": "2026-10-07",
+    "statut": "publie",
+    "origine": {
+      "v1_id": "NEW_PHY_0255",
+      "famille": "NOUV",
+      "lot": "PHY",
+      "migration_note": "Rattachement par la matière V1 ; thème déduit de la catégorie V1. Difficulté estimée par heuristique, à confirmer en relecture. Ordre des propositions rééquilibré pour l'équilibre des bonnes réponses."
+    }
+  },
+  {
+    "id": "NOUV-PHYS-0044",
+    "domaine": "physique",
+    "theme": "Mécanique quantique",
+    "type": "single",
+    "question": "Le principe d'incertitude d'Heisenberg porte sur le couple :",
+    "options": [
+      "Énergie / Température",
+      "Temps / Gravité",
+      "Position / Quantité de mouvement",
+      "Masse / Vitesse"
+    ],
+    "reponses_correctes": "WzJd",
+    "explication": "zpR4ICogzpRwIOKJpSBoLzTPgC4gT24gbmUgcGV1dCBjb25uYcOudHJlIGxlcyBkZXV4IHByw6ljaXPDqW1lbnQgc2ltdWx0YW7DqW1lbnQu",
+    "difficulte": "facile",
+    "references": [],
+    "version": 1,
+    "date_creation": "2026-10-07",
+    "date_derniere_modification": "2026-10-07",
+    "statut": "publie",
+    "origine": {
+      "v1_id": "NEW_PHY_0256",
+      "famille": "NOUV",
+      "lot": "PHY",
+      "migration_note": "Rattachement par la matière V1 ; thème déduit de la catégorie V1. Difficulté estimée par heuristique, à confirmer en relecture. Ordre des propositions rééquilibré pour l'équilibre des bonnes réponses."
+    }
+  },
+  {
+    "id": "NOUV-PHYS-0045",
+    "domaine": "physique",
+    "theme": "Mécanique",
+    "type": "single",
+    "question": "Dans un champ de force centrale, laquelle de ces grandeurs est conservée ?",
+    "options": [
+      "La masse",
+      "La vitesse",
+      "L'énergie cinétique uniquement",
+      "Le moment cinétique"
+    ],
+    "reponses_correctes": "WzNd",
+    "explication": "TGUgbW9tZW50IGRlIGxhIGZvcmNlIGVzdCBudWwgcGFyIHJhcHBvcnQgYXUgY2VudHJlLCBkb25jIGxlIG1vbWVudCBjaW7DqXRpcXVlIGVzdCBjb25zdGFudC4=",
+    "difficulte": "facile",
+    "references": [],
+    "version": 1,
+    "date_creation": "2026-10-07",
+    "date_derniere_modification": "2026-10-07",
+    "statut": "publie",
+    "origine": {
+      "v1_id": "NEW_PHY_0257",
+      "famille": "NOUV",
+      "lot": "PHY",
+      "migration_note": "Rattachement par la matière V1 ; thème déduit de la catégorie V1. Difficulté estimée par heuristique, à confirmer en relecture. Ordre des propositions rééquilibré pour l'équilibre des bonnes réponses."
+    }
+  },
+  {
+    "id": "NOUV-PHYS-0046",
+    "domaine": "physique",
+    "theme": "Ondes",
+    "type": "single",
+    "question": "La résonance se produit lorsque la fréquence de l'excitateur est :",
+    "options": [
+      "Proche de la fréquence propre du système",
+      "Très inférieure",
+      "Nulle",
+      "Très supérieure à la fréquence propre"
+    ],
+    "reponses_correctes": "WzBd",
+    "explication": "TCdhbXBsaXR1ZGUgZHUgc3lzdMOobWUgZGV2aWVudCBhbG9ycyBtYXhpbWFsZS4=",
+    "difficulte": "facile",
+    "references": [],
+    "version": 1,
+    "date_creation": "2026-10-07",
+    "date_derniere_modification": "2026-10-07",
+    "statut": "publie",
+    "origine": {
+      "v1_id": "NEW_PHY_0258",
+      "famille": "NOUV",
+      "lot": "PHY",
+      "migration_note": "Rattachement par la matière V1 ; thème déduit de la catégorie V1. Difficulté estimée par heuristique, à confirmer en relecture. Ordre des propositions rééquilibré pour l'équilibre des bonnes réponses."
+    }
+  },
+  {
+    "id": "NOUV-PHYS-0047",
+    "domaine": "physique",
+    "theme": "Fluides",
+    "type": "single",
+    "question": "La viscosité d'un liquide diminue généralement quand :",
+    "options": [
+      "La température diminue",
+      "La température augmente",
+      "La pression diminue",
+      "La vitesse augmente"
+    ],
+    "reponses_correctes": "WzFd",
+    "explication": "TCdhZ2l0YXRpb24gdGhlcm1pcXVlIGFmZmFpYmxpdCBsZXMgbGlhaXNvbnMgaW50ZXJtb2zDqWN1bGFpcmVzIGRhbnMgbGVzIGxpcXVpZGVzLg==",
+    "difficulte": "facile",
+    "references": [],
+    "version": 1,
+    "date_creation": "2026-10-07",
+    "date_derniere_modification": "2026-10-07",
+    "statut": "publie",
+    "origine": {
+      "v1_id": "NEW_PHY_0259",
+      "famille": "NOUV",
+      "lot": "PHY",
+      "migration_note": "Rattachement par la matière V1 ; thème déduit de la catégorie V1. Difficulté estimée par heuristique, à confirmer en relecture. Ordre des propositions rééquilibré pour l'équilibre des bonnes réponses."
+    }
+  },
+  {
+    "id": "NOUV-PHYS-0048",
+    "domaine": "physique",
+    "theme": "Physique nucléaire",
+    "type": "single",
+    "question": "La fusion nucléaire consiste à :",
+    "options": [
+      "Casser un noyau lourd",
+      "Arracher un électron",
+      "Assembler deux noyaux légers",
+      "Brûler de l'hydrogène"
+    ],
+    "reponses_correctes": "WzJd",
+    "explication": "Qydlc3QgbGUgcHJvY2Vzc3VzIMOgIGwnxZN1dnJlIGRhbnMgbGVzIMOpdG9pbGVzIChleDogMkggKyAzSCAtPiBIZSArIG4pLg==",
+    "difficulte": "facile",
+    "references": [],
+    "version": 1,
+    "date_creation": "2026-10-07",
+    "date_derniere_modification": "2026-10-07",
+    "statut": "publie",
+    "origine": {
+      "v1_id": "NEW_PHY_0260",
+      "famille": "NOUV",
+      "lot": "PHY",
+      "migration_note": "Rattachement par la matière V1 ; thème déduit de la catégorie V1. Difficulté estimée par heuristique, à confirmer en relecture. Ordre des propositions rééquilibré pour l'équilibre des bonnes réponses."
+    }
+  },
+  {
+    "id": "NOUV-PHYS-0049",
+    "domaine": "physique",
+    "theme": "Électricité",
+    "type": "single",
+    "question": "L'inductance mutuelle M entre deux bobines est liée à leurs inductances propres L1 et L2 par :",
+    "options": [
+      "M = 0",
+      "M = L1 / L2",
+      "M = L1 + L2",
+      "M ≤ √(L1*L2)"
+    ],
+    "reponses_correctes": "WzNd",
+    "explication": "TGUgY29lZmZpY2llbnQgZGUgY291cGxhZ2UgayA9IE0v4oiaKEwxTDIpIGVzdCB0b3Vqb3VycyDiiaQgMS4=",
+    "difficulte": "facile",
+    "references": [],
+    "version": 1,
+    "date_creation": "2026-10-07",
+    "date_derniere_modification": "2026-10-07",
+    "statut": "publie",
+    "origine": {
+      "v1_id": "NEW_PHY_0311",
+      "famille": "NOUV",
+      "lot": "PHY",
+      "migration_note": "Rattachement par la matière V1 ; thème déduit de la catégorie V1. Difficulté estimée par heuristique, à confirmer en relecture. Ordre des propositions rééquilibré pour l'équilibre des bonnes réponses."
+    }
+  },
+  {
+    "id": "NOUV-PHYS-0050",
+    "domaine": "physique",
+    "theme": "Thermodynamique",
+    "type": "single",
+    "question": "Le rendement d'un cycle de Carnot dépend uniquement de :",
+    "options": [
+      "Les températures des sources chaude et froide",
+      "La vitesse du piston",
+      "La nature du fluide",
+      "La pression"
+    ],
+    "reponses_correctes": "WzBd",
+    "explication": "UsOpcG9uc2UgYXR0ZW5kdWUgOiDOtyA9IDEgLSAoVGYgLyBUYyku",
+    "difficulte": "facile",
+    "references": [],
+    "version": 1,
+    "date_creation": "2026-10-07",
+    "date_derniere_modification": "2026-10-07",
+    "statut": "publie",
+    "origine": {
+      "v1_id": "NEW_PHY_0312",
+      "famille": "NOUV",
+      "lot": "PHY",
+      "migration_note": "Rattachement par la matière V1 ; thème déduit de la catégorie V1. Difficulté estimée par heuristique, à confirmer en relecture. Ordre des propositions rééquilibré pour l'équilibre des bonnes réponses."
+    }
+  },
+  {
+    "id": "NOUV-PHYS-0051",
+    "domaine": "physique",
+    "theme": "Optique",
+    "type": "single",
+    "question": "Dans l'expérience des fentes d'Young, l'interfrange i est proportionnelle à :",
+    "options": [
+      "La racine de λ",
+      "La longueur d'onde λ",
+      "La distance entre les fentes",
+      "La fréquence"
+    ],
+    "reponses_correctes": "WzFd",
+    "explication": "UsOpcG9uc2UgYXR0ZW5kdWUgOiBpID0gKM67ICogRCkgLyBhLg==",
+    "difficulte": "facile",
+    "references": [],
+    "version": 1,
+    "date_creation": "2026-10-07",
+    "date_derniere_modification": "2026-10-07",
+    "statut": "publie",
+    "origine": {
+      "v1_id": "NEW_PHY_0313",
+      "famille": "NOUV",
+      "lot": "PHY",
+      "migration_note": "Rattachement par la matière V1 ; thème déduit de la catégorie V1. Difficulté estimée par heuristique, à confirmer en relecture. Ordre des propositions rééquilibré pour l'équilibre des bonnes réponses."
+    }
+  },
+  {
+    "id": "NOUV-PHYS-0052",
+    "domaine": "physique",
+    "theme": "Mécanique",
+    "type": "single",
+    "question": "Un référentiel galiléen est un référentiel où s'applique :",
+    "options": [
+      "La relativité générale",
+      "Le principe d'Archimède",
+      "Le principe d'inertie (1ère loi de Newton)",
+      "La loi de Murphy"
+    ],
+    "reponses_correctes": "WzJd",
+    "explication": "RGFucyB1biB0ZWwgcsOpZsOpcmVudGllbCwgdG91dCBjb3JwcyBpc29sw6kgZXN0IGF1IHJlcG9zIG91IGVuIE1SVS4=",
+    "difficulte": "facile",
+    "references": [],
+    "version": 1,
+    "date_creation": "2026-10-07",
+    "date_derniere_modification": "2026-10-07",
+    "statut": "publie",
+    "origine": {
+      "v1_id": "NEW_PHY_0314",
+      "famille": "NOUV",
+      "lot": "PHY",
+      "migration_note": "Rattachement par la matière V1 ; thème déduit de la catégorie V1. Difficulté estimée par heuristique, à confirmer en relecture. Ordre des propositions rééquilibré pour l'équilibre des bonnes réponses."
+    }
+  },
+  {
+    "id": "NOUV-PHYS-0053",
+    "domaine": "physique",
+    "theme": "Physique nucléaire",
+    "type": "single",
+    "question": "L'énergie de liaison d'un noyau est due au défaut de :",
+    "options": [
+      "Volume",
+      "Charge",
+      "Spin",
+      "Masse"
+    ],
+    "reponses_correctes": "WzNd",
+    "explication": "TGEgbWFzc2UgZHUgbm95YXUgZXN0IGluZsOpcmlldXJlIMOgIGxhIHNvbW1lIGRlcyBtYXNzZXMgZGUgc2VzIG51Y2zDqW9ucyBzw6lwYXLDqXMgKEU9zpRtY8KyKS4=",
+    "difficulte": "facile",
+    "references": [],
+    "version": 1,
+    "date_creation": "2026-10-07",
+    "date_derniere_modification": "2026-10-07",
+    "statut": "publie",
+    "origine": {
+      "v1_id": "NEW_PHY_0315",
+      "famille": "NOUV",
+      "lot": "PHY",
+      "migration_note": "Rattachement par la matière V1 ; thème déduit de la catégorie V1. Difficulté estimée par heuristique, à confirmer en relecture. Ordre des propositions rééquilibré pour l'équilibre des bonnes réponses."
+    }
+  },
+  {
+    "id": "NOUV-PHYS-0054",
+    "domaine": "physique",
+    "theme": "Électricité",
+    "type": "single",
+    "question": "L'unité du flux magnétique Φ est :",
+    "options": [
+      "Weber (Wb)",
+      "Lux",
+      "Henry",
+      "Tesla"
+    ],
+    "reponses_correctes": "WzBd",
+    "explication": "UsOpcG9uc2UgYXR0ZW5kdWUgOiAxIFdiID0gMSBULm3Csi4=",
+    "difficulte": "facile",
+    "references": [],
+    "version": 1,
+    "date_creation": "2026-10-07",
+    "date_derniere_modification": "2026-10-07",
+    "statut": "publie",
+    "origine": {
+      "v1_id": "NEW_PHY_0316",
+      "famille": "NOUV",
+      "lot": "PHY",
+      "migration_note": "Rattachement par la matière V1 ; thème déduit de la catégorie V1. Difficulté estimée par heuristique, à confirmer en relecture. Ordre des propositions rééquilibré pour l'équilibre des bonnes réponses."
+    }
+  },
+  {
+    "id": "NOUV-PHYS-0055",
+    "domaine": "physique",
+    "theme": "Ondes",
+    "type": "single",
+    "question": "Le décalage vers le rouge (redshift) en astronomie indique que l'objet :",
+    "options": [
+      "S'approche",
+      "S'éloigne",
+      "Explose",
+      "Refroidit"
+    ],
+    "reponses_correctes": "WzFd",
+    "explication": "RWZmZXQgRG9wcGxlciBhcHBsaXF1w6kgYXV4IG9uZGVzIGx1bWluZXVzZXMgZGVzIGdhbGF4aWVzIGxvaW50YWluZXMu",
+    "difficulte": "facile",
+    "references": [],
+    "version": 1,
+    "date_creation": "2026-10-07",
+    "date_derniere_modification": "2026-10-07",
+    "statut": "publie",
+    "origine": {
+      "v1_id": "NEW_PHY_0317",
+      "famille": "NOUV",
+      "lot": "PHY",
+      "migration_note": "Rattachement par la matière V1 ; thème déduit de la catégorie V1. Difficulté estimée par heuristique, à confirmer en relecture. Ordre des propositions rééquilibré pour l'équilibre des bonnes réponses."
+    }
+  },
+  {
+    "id": "NOUV-PHYS-0056",
+    "domaine": "physique",
+    "theme": "Électricité",
+    "type": "single",
+    "question": "La puissance réactive s'exprime en :",
+    "options": [
+      "Joule",
+      "Watt (W)",
+      "Volt-Ampère Réactif (VAR)",
+      "Volt-Ampère (VA)"
+    ],
+    "reponses_correctes": "WzJd",
+    "explication": "UsOpcG9uc2UgYXR0ZW5kdWUgOiBRID0gVUkgc2luIM+GLg==",
+    "difficulte": "facile",
+    "references": [],
+    "version": 1,
+    "date_creation": "2026-10-07",
+    "date_derniere_modification": "2026-10-07",
+    "statut": "publie",
+    "origine": {
+      "v1_id": "NEW_PHY_0318",
+      "famille": "NOUV",
+      "lot": "PHY",
+      "migration_note": "Rattachement par la matière V1 ; thème déduit de la catégorie V1. Difficulté estimée par heuristique, à confirmer en relecture. Ordre des propositions rééquilibré pour l'équilibre des bonnes réponses."
+    }
+  },
+  {
+    "id": "NOUV-PHYS-0057",
+    "domaine": "physique",
+    "theme": "Mécanique",
+    "type": "single",
+    "question": "La vitesse angulaire ω est liée à la fréquence f par :",
+    "options": [
+      "ω = f",
+      "ω = f / 2π",
+      "ω = πf²",
+      "ω = 2πf"
+    ],
+    "reponses_correctes": "WzNd",
+    "explication": "UsOpcG9uc2UgYXR0ZW5kdWUgOiDPiSBlbiByYWQvcyBldCBmIGVuIEh6Lg==",
+    "difficulte": "facile",
+    "references": [],
+    "version": 1,
+    "date_creation": "2026-10-07",
+    "date_derniere_modification": "2026-10-07",
+    "statut": "publie",
+    "origine": {
+      "v1_id": "NEW_PHY_0319",
+      "famille": "NOUV",
+      "lot": "PHY",
+      "migration_note": "Rattachement par la matière V1 ; thème déduit de la catégorie V1. Difficulté estimée par heuristique, à confirmer en relecture. Ordre des propositions rééquilibré pour l'équilibre des bonnes réponses."
+    }
+  },
+  {
+    "id": "NOUV-PHYS-0058",
+    "domaine": "physique",
+    "theme": "Thermodynamique",
+    "type": "single",
+    "question": "La capacité thermique à pression constante (Cp) est toujours ... à Cv :",
+    "options": [
+      "Supérieure",
+      "Égale",
+      "Inférieure",
+      "Nulle"
+    ],
+    "reponses_correctes": "WzBd",
+    "explication": "UmVsYXRpb24gZGUgTWF5ZXIgOiBDcCAtIEN2ID0gUiAocG91ciB1biBnYXogcGFyZmFpdCku",
+    "difficulte": "facile",
+    "references": [],
+    "version": 1,
+    "date_creation": "2026-10-07",
+    "date_derniere_modification": "2026-10-07",
+    "statut": "publie",
+    "origine": {
+      "v1_id": "NEW_PHY_0320",
+      "famille": "NOUV",
+      "lot": "PHY",
+      "migration_note": "Rattachement par la matière V1 ; thème déduit de la catégorie V1. Difficulté estimée par heuristique, à confirmer en relecture. Ordre des propositions rééquilibré pour l'équilibre des bonnes réponses."
+    }
+  },
+  {
+    "id": "NOUV-PHYS-0059",
+    "domaine": "physique",
+    "theme": "Thermodynamique",
+    "type": "single",
+    "question": "La loi de Stefan-Boltzmann stipule que la puissance rayonnée par un corps noir est proportionnelle à :",
+    "options": [
+      "T³",
+      "T⁴",
+      "La température T",
+      "T²"
+    ],
+    "reponses_correctes": "WzFd",
+    "explication": "UCA9IM+DICogUyAqIFTigbQuIEMnZXN0IGNydWNpYWwgcG91ciBsJ2FzdHJvcGh5c2lxdWUgZXQgbCfDqW5lcmdpZSBzb2xhaXJlLg==",
+    "difficulte": "facile",
+    "references": [],
+    "version": 1,
+    "date_creation": "2026-10-07",
+    "date_derniere_modification": "2026-10-07",
+    "statut": "publie",
+    "origine": {
+      "v1_id": "NEW_PHY_0371",
+      "famille": "NOUV",
+      "lot": "PHY",
+      "migration_note": "Rattachement par la matière V1 ; thème déduit de la catégorie V1. Difficulté estimée par heuristique, à confirmer en relecture. Ordre des propositions rééquilibré pour l'équilibre des bonnes réponses."
+    }
+  },
+  {
+    "id": "NOUV-PHYS-0060",
+    "domaine": "physique",
+    "theme": "Électromagnétisme",
+    "type": "single",
+    "question": "Le vecteur de Poynting R représente :",
+    "options": [
+      "Le potentiel électrique",
+      "La force de Lorentz",
+      "Le flux surfacique d'énergie d'une onde EM",
+      "La densité de charge"
+    ],
+    "reponses_correctes": "WzJd",
+    "explication": "UiA9IChFIOKIpyBCKSAvIM68MC4gSWwgaW5kaXF1ZSBsYSBkaXJlY3Rpb24gZGUgcHJvcGFnYXRpb24gZGUgbCfDqW5lcmdpZS4=",
+    "difficulte": "facile",
+    "references": [],
+    "version": 1,
+    "date_creation": "2026-10-07",
+    "date_derniere_modification": "2026-10-07",
+    "statut": "publie",
+    "origine": {
+      "v1_id": "NEW_PHY_0372",
+      "famille": "NOUV",
+      "lot": "PHY",
+      "migration_note": "Rattachement par la matière V1 ; thème déduit de la catégorie V1. Difficulté estimée par heuristique, à confirmer en relecture. Ordre des propositions rééquilibré pour l'équilibre des bonnes réponses."
+    }
+  },
+  {
+    "id": "NOUV-PHYS-0061",
+    "domaine": "physique",
+    "theme": "Mécanique",
+    "type": "single",
+    "question": "Le moment d'inertie d'un cylindre plein de masse M et rayon R par rapport à son axe est :",
+    "options": [
+      "MR²",
+      "2/5 MR²",
+      "1/4 MR²",
+      "1/2 MR²"
+    ],
+    "reponses_correctes": "WzNd",
+    "explication": "VmFsZXVyIHN0YW5kYXJkIHBvdXIgdW4gY3lsaW5kcmUgaG9tb2fDqG5lLg==",
+    "difficulte": "facile",
+    "references": [],
+    "version": 1,
+    "date_creation": "2026-10-07",
+    "date_derniere_modification": "2026-10-07",
+    "statut": "publie",
+    "origine": {
+      "v1_id": "NEW_PHY_0373",
+      "famille": "NOUV",
+      "lot": "PHY",
+      "migration_note": "Rattachement par la matière V1 ; thème déduit de la catégorie V1. Difficulté estimée par heuristique, à confirmer en relecture. Ordre des propositions rééquilibré pour l'équilibre des bonnes réponses."
+    }
+  },
+  {
+    "id": "NOUV-PHYS-0062",
+    "domaine": "physique",
+    "theme": "Optique",
+    "type": "single",
+    "question": "Le phénomène de Brewster permet d'obtenir une lumière :",
+    "options": [
+      "Totalement polarisée par réflexion",
+      "Diffractée",
+      "Infrarouge",
+      "Monochromatique"
+    ],
+    "reponses_correctes": "WzBd",
+    "explication": "w4AgbCdhbmdsZSBkZSBCcmV3c3RlciwgbGUgcmF5b24gcsOpZmzDqWNoaSBlc3QgdG90YWxlbWVudCBwb2xhcmlzw6kgcGVycGVuZGljdWxhaXJlbWVudCBhdSBwbGFuIGQnaW5jaWRlbmNlLg==",
+    "difficulte": "facile",
+    "references": [],
+    "version": 1,
+    "date_creation": "2026-10-07",
+    "date_derniere_modification": "2026-10-07",
+    "statut": "publie",
+    "origine": {
+      "v1_id": "NEW_PHY_0374",
+      "famille": "NOUV",
+      "lot": "PHY",
+      "migration_note": "Rattachement par la matière V1 ; thème déduit de la catégorie V1. Difficulté estimée par heuristique, à confirmer en relecture. Ordre des propositions rééquilibré pour l'équilibre des bonnes réponses."
+    }
+  },
+  {
+    "id": "NOUV-PHYS-0063",
+    "domaine": "physique",
+    "theme": "Relativité",
+    "type": "single",
+    "question": "L'intervalle d'espace-temps s² entre deux événements est :",
+    "options": [
+      "Dépendant de l'observateur",
+      "Invariant par changement de référentiel galiléen",
+      "Nul",
+      "Toujours positif"
+    ],
+    "reponses_correctes": "WzFd",
+    "explication": "Qydlc3QgbGEgYmFzZSBkZSBsYSBnw6lvbcOpdHJpZSBkZSBNaW5rb3dza2kgKHPCsiA9IGPCsnTCsiAtIHjCsiku",
+    "difficulte": "facile",
+    "references": [],
+    "version": 1,
+    "date_creation": "2026-10-07",
+    "date_derniere_modification": "2026-10-07",
+    "statut": "publie",
+    "origine": {
+      "v1_id": "NEW_PHY_0375",
+      "famille": "NOUV",
+      "lot": "PHY",
+      "migration_note": "Rattachement par la matière V1 ; thème déduit de la catégorie V1. Difficulté estimée par heuristique, à confirmer en relecture. Ordre des propositions rééquilibré pour l'équilibre des bonnes réponses."
+    }
+  },
+  {
+    "id": "NOUV-PHYS-0064",
+    "domaine": "physique",
+    "theme": "Électricité",
+    "type": "single",
+    "question": "La réactance d'un condensateur de capacité C à la fréquence f est :",
+    "options": [
+      "2πfC",
+      "R",
+      "1 / (2πfC)",
+      "L / C"
+    ],
+    "reponses_correctes": "WzJd",
+    "explication": "WmMgPSAxIC8gKGpDz4kpLiBMZSBtb2R1bGUgZXN0IDEvQ8+JLg==",
+    "difficulte": "facile",
+    "references": [],
+    "version": 1,
+    "date_creation": "2026-10-07",
+    "date_derniere_modification": "2026-10-07",
+    "statut": "publie",
+    "origine": {
+      "v1_id": "NEW_PHY_0376",
+      "famille": "NOUV",
+      "lot": "PHY",
+      "migration_note": "Rattachement par la matière V1 ; thème déduit de la catégorie V1. Difficulté estimée par heuristique, à confirmer en relecture. Ordre des propositions rééquilibré pour l'équilibre des bonnes réponses."
+    }
+  },
+  {
+    "id": "NOUV-PHYS-0065",
+    "domaine": "physique",
+    "theme": "Fluides",
+    "type": "single",
+    "question": "La loi de Poiseuille régit l'écoulement :",
+    "options": [
+      "Dans le vide",
+      "D'un gaz parfait uniquement",
+      "Turbulent",
+      "Laminaire d'un fluide visqueux dans un tube"
+    ],
+    "reponses_correctes": "WzNd",
+    "explication": "RWxsZSByZWxpZSBsZSBkw6liaXQgw6AgbGEgZGlmZsOpcmVuY2UgZGUgcHJlc3Npb24gZXQgYXUgcmF5b24gZHUgdHViZSAocHVpc3NhbmNlIDQpLg==",
+    "difficulte": "facile",
+    "references": [],
+    "version": 1,
+    "date_creation": "2026-10-07",
+    "date_derniere_modification": "2026-10-07",
+    "statut": "publie",
+    "origine": {
+      "v1_id": "NEW_PHY_0377",
+      "famille": "NOUV",
+      "lot": "PHY",
+      "migration_note": "Rattachement par la matière V1 ; thème déduit de la catégorie V1. Difficulté estimée par heuristique, à confirmer en relecture. Ordre des propositions rééquilibré pour l'équilibre des bonnes réponses."
+    }
+  },
+  {
+    "id": "NOUV-PHYS-0066",
+    "domaine": "physique",
+    "theme": "Ondes",
+    "type": "single",
+    "question": "Une onde stationnaire résulte de la superposition de deux ondes :",
+    "options": [
+      "Identiques se propageant en sens inverses",
+      "Circulaires",
+      "De fréquences différentes",
+      "Sonores et lumineuses"
+    ],
+    "reponses_correctes": "WzBd",
+    "explication": "TGV1cnMgaW50ZXJmw6lyZW5jZXMgY3LDqWVudCBkZXMgbsWTdWRzIGV0IGRlcyB2ZW50cmVzIGZpeGVzLg==",
+    "difficulte": "facile",
+    "references": [],
+    "version": 1,
+    "date_creation": "2026-10-07",
+    "date_derniere_modification": "2026-10-07",
+    "statut": "publie",
+    "origine": {
+      "v1_id": "NEW_PHY_0378",
+      "famille": "NOUV",
+      "lot": "PHY",
+      "migration_note": "Rattachement par la matière V1 ; thème déduit de la catégorie V1. Difficulté estimée par heuristique, à confirmer en relecture. Ordre des propositions rééquilibré pour l'équilibre des bonnes réponses."
+    }
+  },
+  {
+    "id": "NOUV-PHYS-0067",
+    "domaine": "physique",
+    "theme": "Thermodynamique",
+    "type": "single",
+    "question": "Le point triple de l'eau est la température où :",
+    "options": [
+      "L'eau devient plasma",
+      "Les trois phases (solide, liquide, gaz) coexistent en équilibre",
+      "L'eau bout",
+      "La glace fond uniquement"
+    ],
+    "reponses_correctes": "WzFd",
+    "explication": "SWwgc2UgcHJvZHVpdCDDoCAyNzMsMTYgSyAoMCwwMSDCsEMpIGV0IDYxMSBQYS4=",
+    "difficulte": "facile",
+    "references": [],
+    "version": 1,
+    "date_creation": "2026-10-07",
+    "date_derniere_modification": "2026-10-07",
+    "statut": "publie",
+    "origine": {
+      "v1_id": "NEW_PHY_0379",
+      "famille": "NOUV",
+      "lot": "PHY",
+      "migration_note": "Rattachement par la matière V1 ; thème déduit de la catégorie V1. Difficulté estimée par heuristique, à confirmer en relecture. Ordre des propositions rééquilibré pour l'équilibre des bonnes réponses."
+    }
+  },
+  {
+    "id": "NOUV-PHYS-0068",
+    "domaine": "physique",
+    "theme": "Électricité",
+    "type": "single",
+    "question": "La valeur efficace d'une tension sinusoïdale Umax est :",
+    "options": [
+      "2 * Umax",
+      "Umax * √2",
+      "Umax / √2",
+      "Umax / 2"
+    ],
+    "reponses_correctes": "WzJd",
+    "explication": "VWVmZiA9IFVtYXggLyAxLDQxNC4uLiAoZW52aXJvbiAwLDcwNyBVbWF4KS4=",
+    "difficulte": "facile",
+    "references": [],
+    "version": 1,
+    "date_creation": "2026-10-07",
+    "date_derniere_modification": "2026-10-07",
+    "statut": "publie",
+    "origine": {
+      "v1_id": "NEW_PHY_0380",
+      "famille": "NOUV",
+      "lot": "PHY",
+      "migration_note": "Rattachement par la matière V1 ; thème déduit de la catégorie V1. Difficulté estimée par heuristique, à confirmer en relecture. Ordre des propositions rééquilibré pour l'équilibre des bonnes réponses."
+    }
+  },
+  {
+    "id": "NOUV-PHYS-0079",
+    "domaine": "physique",
+    "theme": "Électricité",
+    "type": "single",
+    "question": "La loi d'Ohm locale s'écrit (j: densité de courant, σ: conductivité, E: champ) :",
+    "options": [
+      "E = σj",
+      "P = UI",
+      "j = E / σ²",
+      "j = σE"
+    ],
+    "reponses_correctes": "WzNd",
+    "explication": "Qydlc3QgbGEgZm9ybWUgbWljcm9zY29waXF1ZSBkZSBsYSBsb2kgZCdPaG0u",
+    "difficulte": "facile",
+    "references": [],
+    "version": 1,
+    "date_creation": "2026-10-07",
+    "date_derniere_modification": "2026-10-07",
+    "statut": "publie",
+    "origine": {
+      "v1_id": "NEW_PHY_0491",
+      "famille": "NOUV",
+      "lot": "PHY",
+      "migration_note": "Rattachement par la matière V1 ; thème déduit de la catégorie V1. Difficulté estimée par heuristique, à confirmer en relecture. Ordre des propositions rééquilibré pour l'équilibre des bonnes réponses."
+    }
+  },
+  {
+    "id": "NOUV-PHYS-0080",
+    "domaine": "physique",
+    "theme": "Magnétisme",
+    "type": "single",
+    "question": "La force de Lorentz s'exerçant sur une charge q en mouvement est :",
+    "options": [
+      "F = q(E + v ∧ B)",
+      "F = q(v ∧ B)",
+      "F = qE",
+      "F = ma"
+    ],
+    "reponses_correctes": "WzBd",
+    "explication": "RWxsZSBjb21iaW5lIGxlcyBhY3Rpb25zIMOpbGVjdHJpcXVlIGV0IG1hZ27DqXRpcXVlLg==",
+    "difficulte": "facile",
+    "references": [],
+    "version": 1,
+    "date_creation": "2026-10-07",
+    "date_derniere_modification": "2026-10-07",
+    "statut": "publie",
+    "origine": {
+      "v1_id": "NEW_PHY_0492",
+      "famille": "NOUV",
+      "lot": "PHY",
+      "migration_note": "Rattachement par la matière V1 ; thème déduit de la catégorie V1. Difficulté estimée par heuristique, à confirmer en relecture. Ordre des propositions rééquilibré pour l'équilibre des bonnes réponses."
+    }
+  },
+  {
+    "id": "NOUV-PHYS-0081",
+    "domaine": "physique",
+    "theme": "Thermodynamique",
+    "type": "single",
+    "question": "Lors d'une détente adiabatique réversible d'un gaz parfait, la grandeur constante est :",
+    "options": [
+      "U",
+      "T * V^(γ-1)",
+      "P * V",
+      "T / P"
+    ],
+    "reponses_correctes": "WzFd",
+    "explication": "UsOpcG9uc2UgYXR0ZW5kdWUgOiBDJ2VzdCBsYSBsb2kgZGUgTGFwbGFjZS4=",
+    "difficulte": "facile",
+    "references": [],
+    "version": 1,
+    "date_creation": "2026-10-07",
+    "date_derniere_modification": "2026-10-07",
+    "statut": "publie",
+    "origine": {
+      "v1_id": "NEW_PHY_0493",
+      "famille": "NOUV",
+      "lot": "PHY",
+      "migration_note": "Rattachement par la matière V1 ; thème déduit de la catégorie V1. Difficulté estimée par heuristique, à confirmer en relecture. Ordre des propositions rééquilibré pour l'équilibre des bonnes réponses."
+    }
+  },
+  {
+    "id": "NOUV-PHYS-0082",
+    "domaine": "physique",
+    "theme": "Optique",
+    "type": "single",
+    "question": "La loi de Snell-Descartes pour la réfraction est :",
+    "options": [
+      "v = c/n",
+      "n1 cos(i1) = n2 cos(i2)",
+      "n1 sin(i1) = n2 sin(i2)",
+      "i1 = i2"
+    ],
+    "reponses_correctes": "WzJd",
+    "explication": "UmVsaWUgbGVzIGluZGljZXMgZGUgcsOpZnJhY3Rpb24gZXQgbGVzIGFuZ2xlcyBkJ2luY2lkZW5jZS9yw6lmcmFjdGlvbi4=",
+    "difficulte": "facile",
+    "references": [],
+    "version": 1,
+    "date_creation": "2026-10-07",
+    "date_derniere_modification": "2026-10-07",
+    "statut": "publie",
+    "origine": {
+      "v1_id": "NEW_PHY_0494",
+      "famille": "NOUV",
+      "lot": "PHY",
+      "migration_note": "Rattachement par la matière V1 ; thème déduit de la catégorie V1. Difficulté estimée par heuristique, à confirmer en relecture. Ordre des propositions rééquilibré pour l'équilibre des bonnes réponses."
+    }
+  },
+  {
+    "id": "NOUV-PHYS-0083",
+    "domaine": "physique",
+    "theme": "Mécanique",
+    "type": "single",
+    "question": "L'accélération normale (centripète) dans un mouvement circulaire est :",
+    "options": [
+      "0",
+      "R * ω",
+      "dv/dt",
+      "v² / R"
+    ],
+    "reponses_correctes": "WzNd",
+    "explication": "RWxsZSBlc3QgZGlyaWfDqWUgdmVycyBsZSBjZW50cmUgZHUgY2VyY2xlLg==",
+    "difficulte": "facile",
+    "references": [],
+    "version": 1,
+    "date_creation": "2026-10-07",
+    "date_derniere_modification": "2026-10-07",
+    "statut": "publie",
+    "origine": {
+      "v1_id": "NEW_PHY_0495",
+      "famille": "NOUV",
+      "lot": "PHY",
+      "migration_note": "Rattachement par la matière V1 ; thème déduit de la catégorie V1. Difficulté estimée par heuristique, à confirmer en relecture. Ordre des propositions rééquilibré pour l'équilibre des bonnes réponses."
+    }
+  },
+  {
+    "id": "NOUV-PHYS-0084",
+    "domaine": "physique",
+    "theme": "Physique nucléaire",
+    "type": "single",
+    "question": "L'activité d'une source radioactive s'exprime en :",
+    "options": [
+      "Becquerel (Bq)",
+      "Joule",
+      "Sievert",
+      "Gray"
+    ],
+    "reponses_correctes": "WzBd",
+    "explication": "MSBCcSA9IDEgZMOpc2ludMOpZ3JhdGlvbiBwYXIgc2Vjb25kZS4=",
+    "difficulte": "facile",
+    "references": [],
+    "version": 1,
+    "date_creation": "2026-10-07",
+    "date_derniere_modification": "2026-10-07",
+    "statut": "publie",
+    "origine": {
+      "v1_id": "NEW_PHY_0496",
+      "famille": "NOUV",
+      "lot": "PHY",
+      "migration_note": "Rattachement par la matière V1 ; thème déduit de la catégorie V1. Difficulté estimée par heuristique, à confirmer en relecture. Ordre des propositions rééquilibré pour l'équilibre des bonnes réponses."
+    }
+  },
+  {
+    "id": "NOUV-PHYS-0085",
+    "domaine": "physique",
+    "theme": "Électricité",
+    "type": "single",
+    "question": "L'impédance d'une bobine idéale de self L à la pulsation ω est :",
+    "options": [
+      "R",
+      "jLω",
+      "Cω",
+      "1 / (Lω)"
+    ],
+    "reponses_correctes": "WzFd",
+    "explication": "WiA9IGpMz4ksIGVsbGUgcydvcHBvc2UgYXV4IHZhcmlhdGlvbnMgZGUgY291cmFudC4=",
+    "difficulte": "facile",
+    "references": [],
+    "version": 1,
+    "date_creation": "2026-10-07",
+    "date_derniere_modification": "2026-10-07",
+    "statut": "publie",
+    "origine": {
+      "v1_id": "NEW_PHY_0497",
+      "famille": "NOUV",
+      "lot": "PHY",
+      "migration_note": "Rattachement par la matière V1 ; thème déduit de la catégorie V1. Difficulté estimée par heuristique, à confirmer en relecture. Ordre des propositions rééquilibré pour l'équilibre des bonnes réponses."
+    }
+  },
+  {
+    "id": "NOUV-PHYS-0086",
+    "domaine": "physique",
+    "theme": "Ondes",
+    "type": "single",
+    "question": "La célérité du son dans l'air à 20°C est d'environ :",
+    "options": [
+      "50 m/s",
+      "1500 m/s",
+      "340 m/s",
+      "300 000 km/s"
+    ],
+    "reponses_correctes": "WzJd",
+    "explication": "Vml0ZXNzZSBkZSBwcm9wYWdhdGlvbiBkJ3VuZSBvbmRlIG3DqWNhbmlxdWUgbG9uZ2l0dWRpbmFsZSBkYW5zIGwnYWlyLg==",
+    "difficulte": "facile",
+    "references": [],
+    "version": 1,
+    "date_creation": "2026-10-07",
+    "date_derniere_modification": "2026-10-07",
+    "statut": "publie",
+    "origine": {
+      "v1_id": "NEW_PHY_0498",
+      "famille": "NOUV",
+      "lot": "PHY",
+      "migration_note": "Rattachement par la matière V1 ; thème déduit de la catégorie V1. Difficulté estimée par heuristique, à confirmer en relecture. Ordre des propositions rééquilibré pour l'équilibre des bonnes réponses."
+    }
+  },
+  {
+    "id": "NOUV-PHYS-0087",
+    "domaine": "physique",
+    "theme": "Thermodynamique",
+    "type": "single",
+    "question": "L'énergie interne d'un gaz parfait ne dépend que de :",
+    "options": [
+      "La pression",
+      "Le volume",
+      "La masse",
+      "La température"
+    ],
+    "reponses_correctes": "WzNd",
+    "explication": "Qydlc3QgbGEgcHJlbWnDqHJlIGxvaSBkZSBKb3VsZS4=",
+    "difficulte": "facile",
+    "references": [],
+    "version": 1,
+    "date_creation": "2026-10-07",
+    "date_derniere_modification": "2026-10-07",
+    "statut": "publie",
+    "origine": {
+      "v1_id": "NEW_PHY_0499",
+      "famille": "NOUV",
+      "lot": "PHY",
+      "migration_note": "Rattachement par la matière V1 ; thème déduit de la catégorie V1. Difficulté estimée par heuristique, à confirmer en relecture. Ordre des propositions rééquilibré pour l'équilibre des bonnes réponses."
+    }
+  },
+  {
+    "id": "NOUV-PHYS-0088",
+    "domaine": "physique",
+    "theme": "Électricité",
+    "type": "single",
+    "question": "Un condensateur de 1μF chargé sous 10V stocke une énergie de :",
+    "options": [
+      "50 μJ",
+      "100 μJ",
+      "1 mJ",
+      "10 μJ"
+    ],
+    "reponses_correctes": "WzBd",
+    "explication": "RSA9IDEvMiAqIEMgKiBVwrIgPSAwLjUgKiAxMOKBu+KBtiAqIDEwMCA9IDUwICogMTDigbvigbYgSi4=",
+    "difficulte": "facile",
+    "references": [],
+    "version": 1,
+    "date_creation": "2026-10-07",
+    "date_derniere_modification": "2026-10-07",
+    "statut": "publie",
+    "origine": {
+      "v1_id": "NEW_PHY_0500",
+      "famille": "NOUV",
+      "lot": "PHY",
+      "migration_note": "Rattachement par la matière V1 ; thème déduit de la catégorie V1. Difficulté estimée par heuristique, à confirmer en relecture. Ordre des propositions rééquilibré pour l'équilibre des bonnes réponses."
+    }
+  },
+  {
+    "id": "NOUV-PHYS-0089",
+    "domaine": "physique",
+    "theme": "Électromagnétisme",
+    "type": "single",
+    "question": "La divergence du champ magnétique B est toujours nulle. Cela signifie :",
+    "options": [
+      "Le flux est infini",
+      "Il n'existe pas de monopôles magnétiques",
+      "B est constant",
+      "B est uniforme"
+    ],
+    "reponses_correctes": "WzFd",
+    "explication": "TGVzIGxpZ25lcyBkZSBjaGFtcCBtYWduw6l0aXF1ZSBzb250IHRvdWpvdXJzIGZlcm3DqWVzLg==",
+    "difficulte": "facile",
+    "references": [],
+    "version": 1,
+    "date_creation": "2026-10-07",
+    "date_derniere_modification": "2026-10-07",
+    "statut": "publie",
+    "origine": {
+      "v1_id": "NEW_PHY_0551",
+      "famille": "NOUV",
+      "lot": "PHY",
+      "migration_note": "Rattachement par la matière V1 ; thème déduit de la catégorie V1. Difficulté estimée par heuristique, à confirmer en relecture. Ordre des propositions rééquilibré pour l'équilibre des bonnes réponses."
+    }
+  },
+  {
+    "id": "NOUV-PHYS-0090",
+    "domaine": "physique",
+    "theme": "Thermodynamique",
+    "type": "single",
+    "question": "Quelle grandeur est conservée lors d'un étranglement de Joule-Thomson ?",
+    "options": [
+      "L'entropie",
+      "L'énergie interne",
+      "L'enthalpie (H)",
+      "La température"
+    ],
+    "reponses_correctes": "WzJd",
+    "explication": "VW5lIGTDqXRlbnRlIGRlIEpvdWxlLVRob21zb24gZXN0IGlzZW50aGFscGlxdWUu",
+    "difficulte": "facile",
+    "references": [],
+    "version": 1,
+    "date_creation": "2026-10-07",
+    "date_derniere_modification": "2026-10-07",
+    "statut": "publie",
+    "origine": {
+      "v1_id": "NEW_PHY_0552",
+      "famille": "NOUV",
+      "lot": "PHY",
+      "migration_note": "Rattachement par la matière V1 ; thème déduit de la catégorie V1. Difficulté estimée par heuristique, à confirmer en relecture. Ordre des propositions rééquilibré pour l'équilibre des bonnes réponses."
+    }
+  },
+  {
+    "id": "NOUV-PHYS-0091",
+    "domaine": "physique",
+    "theme": "Mécanique",
+    "type": "single",
+    "question": "La vitesse de libération d'une planète de masse M et rayon R est :",
+    "options": [
+      "√(GM/R)",
+      "2GM/R",
+      "√(GM/R²)",
+      "√(2GM/R)"
+    ],
+    "reponses_correctes": "WzNd",
+    "explication": "Qydlc3QgbGEgdml0ZXNzZSBtaW5pbWFsZSBwb3VyIMOpY2hhcHBlciDDoCBsJ2F0dHJhY3Rpb24gZ3Jhdml0YXRpb25uZWxsZS4=",
+    "difficulte": "facile",
+    "references": [],
+    "version": 1,
+    "date_creation": "2026-10-07",
+    "date_derniere_modification": "2026-10-07",
+    "statut": "publie",
+    "origine": {
+      "v1_id": "NEW_PHY_0553",
+      "famille": "NOUV",
+      "lot": "PHY",
+      "migration_note": "Rattachement par la matière V1 ; thème déduit de la catégorie V1. Difficulté estimée par heuristique, à confirmer en relecture. Ordre des propositions rééquilibré pour l'équilibre des bonnes réponses."
+    }
+  },
+  {
+    "id": "NOUV-PHYS-0092",
+    "domaine": "physique",
+    "theme": "Optique",
+    "type": "single",
+    "question": "Une lame demi-onde déphase une onde lumineuse de :",
+    "options": [
+      "π",
+      "π/2",
+      "2π",
+      "0"
+    ],
+    "reponses_correctes": "WzBd",
+    "explication": "Q29tbWUgc29uIG5vbSBsJ2luZGlxdWUsIGVsbGUgaW50cm9kdWl0IHVuIHJldGFyZCBkJ3VuZSBkZW1pLWxvbmd1ZXVyIGQnb25kZSwgc29pdCDPgCByYWRpYW5zLg==",
+    "difficulte": "facile",
+    "references": [],
+    "version": 1,
+    "date_creation": "2026-10-07",
+    "date_derniere_modification": "2026-10-07",
+    "statut": "publie",
+    "origine": {
+      "v1_id": "NEW_PHY_0554",
+      "famille": "NOUV",
+      "lot": "PHY",
+      "migration_note": "Rattachement par la matière V1 ; thème déduit de la catégorie V1. Difficulté estimée par heuristique, à confirmer en relecture. Ordre des propositions rééquilibré pour l'équilibre des bonnes réponses."
+    }
+  },
+  {
+    "id": "NOUV-PHYS-0093",
+    "domaine": "physique",
+    "theme": "Électricité",
+    "type": "single",
+    "question": "Le théorème de Millman permet de calculer :",
+    "options": [
+      "Le courant",
+      "Le potentiel d'un nœud",
+      "Le champ magnétique",
+      "La résistance équivalente"
+    ],
+    "reponses_correctes": "WzFd",
+    "explication": "Qydlc3QgdW5lIHZhcmlhbnRlIGRlIGxhIGxvaSBkZXMgbsWTdWRzIGV4cHJpbcOpZSBlbiB0ZXJtZXMgZGUgcG90ZW50aWVscy4=",
+    "difficulte": "intermediaire",
+    "references": [],
+    "version": 1,
+    "date_creation": "2026-10-07",
+    "date_derniere_modification": "2026-10-07",
+    "statut": "publie",
+    "origine": {
+      "v1_id": "NEW_PHY_0555",
+      "famille": "NOUV",
+      "lot": "PHY",
+      "migration_note": "Rattachement par la matière V1 ; thème déduit de la catégorie V1. Difficulté estimée par heuristique, à confirmer en relecture. Ordre des propositions rééquilibré pour l'équilibre des bonnes réponses."
+    }
+  },
+  {
+    "id": "NOUV-PHYS-0094",
+    "domaine": "physique",
+    "theme": "Mécanique des solides",
+    "type": "single",
+    "question": "Le théorème de Huygens concerne :",
+    "options": [
+      "La réfraction",
+      "La pression des fluides",
+      "Le calcul des moments d'inertie par rapport à des axes parallèles",
+      "La chute libre"
+    ],
+    "reponses_correctes": "WzJd",
+    "explication": "UsOpcG9uc2UgYXR0ZW5kdWUgOiBKX2RlbHRhID0gSl9HICsgTWTCsi4=",
+    "difficulte": "facile",
+    "references": [],
+    "version": 1,
+    "date_creation": "2026-10-07",
+    "date_derniere_modification": "2026-10-07",
+    "statut": "publie",
+    "origine": {
+      "v1_id": "NEW_PHY_0556",
+      "famille": "NOUV",
+      "lot": "PHY",
+      "migration_note": "Rattachement par la matière V1 ; thème déduit de la catégorie V1. Difficulté estimée par heuristique, à confirmer en relecture. Ordre des propositions rééquilibré pour l'équilibre des bonnes réponses."
+    }
+  },
+  {
+    "id": "NOUV-PHYS-0095",
+    "domaine": "physique",
+    "theme": "Électricité",
+    "type": "single",
+    "question": "Un circuit bouchon est un circuit :",
+    "options": [
+      "RL série",
+      "Une simple résistance",
+      "RC série",
+      "LC parallèle à la résonance"
+    ],
+    "reponses_correctes": "WzNd",
+    "explication": "w4AgbGEgcsOpc29uYW5jZSwgc29uIGltcMOpZGFuY2UgZXN0IHRow6lvcmlxdWVtZW50IGluZmluaWUsIGlsICdib3VjaGUnIGxlIHBhc3NhZ2UgZHUgY291cmFudC4=",
+    "difficulte": "facile",
+    "references": [],
+    "version": 1,
+    "date_creation": "2026-10-07",
+    "date_derniere_modification": "2026-10-07",
+    "statut": "publie",
+    "origine": {
+      "v1_id": "NEW_PHY_0557",
+      "famille": "NOUV",
+      "lot": "PHY",
+      "migration_note": "Rattachement par la matière V1 ; thème déduit de la catégorie V1. Difficulté estimée par heuristique, à confirmer en relecture. Ordre des propositions rééquilibré pour l'équilibre des bonnes réponses."
+    }
+  },
+  {
+    "id": "NOUV-PHYS-0096",
+    "domaine": "physique",
+    "theme": "Mécanique quantique",
+    "type": "single",
+    "question": "L'effet photoélectrique a été expliqué par Einstein en introduisant :",
+    "options": [
+      "Le photon (quantification de la lumière)",
+      "Le neutron",
+      "L'onde pilote",
+      "La relativité"
+    ],
+    "reponses_correctes": "WzBd",
+    "explication": "SWwgYSBtb250csOpIHF1ZSBsYSBsdW1pw6hyZSBzZSBjb21wb3J0ZSBjb21tZSB1biBmbHV4IGRlIHBhcnRpY3VsZXMgZCfDqW5lcmdpZSBFPWhmLg==",
+    "difficulte": "facile",
+    "references": [],
+    "version": 1,
+    "date_creation": "2026-10-07",
+    "date_derniere_modification": "2026-10-07",
+    "statut": "publie",
+    "origine": {
+      "v1_id": "NEW_PHY_0558",
+      "famille": "NOUV",
+      "lot": "PHY",
+      "migration_note": "Rattachement par la matière V1 ; thème déduit de la catégorie V1. Difficulté estimée par heuristique, à confirmer en relecture. Ordre des propositions rééquilibré pour l'équilibre des bonnes réponses."
+    }
+  },
+  {
+    "id": "NOUV-PHYS-0097",
+    "domaine": "physique",
+    "theme": "Ondes",
+    "type": "single",
+    "question": "La vitesse d'une onde sur une corde tendue dépend de la tension T et de :",
+    "options": [
+      "La couleur",
+      "La masse linéique μ",
+      "La fréquence",
+      "La longueur d'onde"
+    ],
+    "reponses_correctes": "WzFd",
+    "explication": "UsOpcG9uc2UgYXR0ZW5kdWUgOiB2ID0g4oiaKFQvzrwpLg==",
+    "difficulte": "facile",
+    "references": [],
+    "version": 1,
+    "date_creation": "2026-10-07",
+    "date_derniere_modification": "2026-10-07",
+    "statut": "publie",
+    "origine": {
+      "v1_id": "NEW_PHY_0559",
+      "famille": "NOUV",
+      "lot": "PHY",
+      "migration_note": "Rattachement par la matière V1 ; thème déduit de la catégorie V1. Difficulté estimée par heuristique, à confirmer en relecture. Ordre des propositions rééquilibré pour l'équilibre des bonnes réponses."
+    }
+  },
+  {
+    "id": "NOUV-PHYS-0098",
+    "domaine": "physique",
+    "theme": "Thermodynamique",
+    "type": "single",
+    "question": "Le coefficient de performance (COP) d'une pompe à chaleur est :",
+    "options": [
+      "Négatif",
+      "Égal à 1",
+      "Toujours supérieur à 1",
+      "Toujours inférieur à 1"
+    ],
+    "reponses_correctes": "WzJd",
+    "explication": "VW5lIHBvbXBlIMOgIGNoYWxldXIgcmVzdGl0dWUgcGx1cyBkJ8OpbmVyZ2llIHRoZXJtaXF1ZSBxdSdlbGxlIG4nZW4gY29uc29tbWUgc291cyBmb3JtZSDDqWxlY3RyaXF1ZS4=",
+    "difficulte": "facile",
+    "references": [],
+    "version": 1,
+    "date_creation": "2026-10-07",
+    "date_derniere_modification": "2026-10-07",
+    "statut": "publie",
+    "origine": {
+      "v1_id": "NEW_PHY_0560",
+      "famille": "NOUV",
+      "lot": "PHY",
+      "migration_note": "Rattachement par la matière V1 ; thème déduit de la catégorie V1. Difficulté estimée par heuristique, à confirmer en relecture. Ordre des propositions rééquilibré pour l'équilibre des bonnes réponses."
+    }
+  }
+]

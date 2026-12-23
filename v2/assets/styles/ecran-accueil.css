@@ -1,0 +1,147 @@
+/**
+ * ecran-accueil.css — Héros, statistiques rapides, progression, cartes de
+ * mode, parcours de spécialité, aide et historique.
+ */
+
+.banniere-bienvenue {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) 260px;
+  gap: var(--espace-8);
+  align-items: center;
+  background: var(--forest);
+  color: #fffdf5;
+  border-radius: var(--radius);
+  padding: var(--espace-10);
+}
+
+.hero-copy h1 {
+  color: #fffdf5;
+}
+
+.hero-copy p {
+  color: rgba(255, 251, 236, 0.78);
+  max-width: 52ch;
+}
+
+.hero-actions {
+  display: flex;
+  gap: var(--espace-4);
+  flex-wrap: wrap;
+  margin-top: var(--espace-5);
+}
+
+.hero-embleme {
+  background: var(--forest-deep);
+  border: 1px solid var(--forest-mid);
+  border-radius: var(--radius);
+  padding: var(--espace-5);
+  color: var(--brass);
+}
+
+.hero-mini-progress {
+  display: grid;
+  gap: var(--espace-1);
+  font-size: var(--taille-legende);
+}
+
+.hero-mini-progress strong {
+  font-family: var(--police-chiffres);
+  font-size: var(--taille-chiffre);
+  color: var(--paper);
+  font-variant-numeric: tabular-nums;
+}
+
+.grille-stats {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(190px, 1fr));
+  gap: var(--espace-4);
+}
+
+.grille-trois-modes {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+  gap: var(--espace-5);
+}
+
+.grille-aide-candidat {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+  gap: var(--espace-4);
+}
+
+.mode-badge-duree {
+  display: inline-block;
+  font-size: var(--taille-index);
+  font-style: italic;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: var(--brass);
+  margin-bottom: var(--espace-2);
+}
+
+.mode-description-courte {
+  color: var(--ink-soft);
+}
+
+.progression-barre-fond {
+  height: 8px;
+  border-radius: 999px;
+  background: var(--paper-deep);
+  overflow: hidden;
+}
+
+.progression-barre-fond .barre-remplissage {
+  height: 100%;
+  background: var(--forest-mid);
+  transition: width var(--duree-barre) ease-out;
+}
+
+.progress-summary {
+  margin: var(--espace-3) 0 var(--espace-5);
+  color: var(--ink-soft);
+}
+
+.progression-matieres-liste,
+.evolution-matieres ul,
+.liste-conseils {
+  margin: 0;
+  padding-left: var(--espace-5);
+  display: grid;
+  gap: var(--espace-1);
+  color: var(--ink-soft);
+}
+
+.specialite-parcours-note {
+  color: var(--ink-soft);
+  font-size: var(--taille-secondaire);
+}
+
+.specialite-domaines-list {
+  list-style: none;
+  margin: var(--espace-4) 0;
+  padding: 0;
+  display: grid;
+  gap: var(--espace-2);
+}
+
+.specialite-domaines-list li {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: var(--espace-3);
+  padding: var(--espace-2) var(--espace-4);
+  background: var(--surface);
+  border: 1px solid var(--line);
+  border-radius: 8px;
+}
+
+.historique-sessions {
+  display: grid;
+  gap: var(--espace-3);
+}
+
+@media (max-width: 768px) {
+  .banniere-bienvenue {
+    grid-template-columns: 1fr;
+  }
+}

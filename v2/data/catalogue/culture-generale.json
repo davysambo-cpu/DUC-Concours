@@ -1,0 +1,3026 @@
+[
+  {
+    "id": "NOUV-CULT-0001",
+    "domaine": "culture_generale",
+    "theme": "Analyse économique et sociale",
+    "type": "single",
+    "question": "Le Burkina Faso, le Mali et le Niger ont annoncé leur retrait de la CEDEAO le :",
+    "options": [
+      "15 Août 2023",
+      "22 Septembre 2023",
+      "28 Janvier 2024",
+      "1 Janvier 2025"
+    ],
+    "reponses_correctes": "WzJd",
+    "explication": "RMOpY2lzaW9uIGhpc3RvcmlxdWUgcHJpc2UgcGFyIGNvbW11bmlxdcOpIGNvbmpvaW50IGRlcyB0cm9pcyDDiXRhdHMu",
+    "difficulte": "facile",
+    "references": [],
+    "version": 1,
+    "date_creation": "2026-10-07",
+    "date_derniere_modification": "2026-10-07",
+    "statut": "publie",
+    "origine": {
+      "v1_id": "NEW_CUL_0042",
+      "famille": "NOUV",
+      "lot": "CUL",
+      "migration_note": "Rattachement par la matière V1 ; thème déduit de la catégorie V1. Difficulté estimée par heuristique, à confirmer en relecture. Ordre des propositions rééquilibré pour l'équilibre des bonnes réponses."
+    }
+  },
+  {
+    "id": "NOUV-CULT-0002",
+    "domaine": "culture_generale",
+    "theme": "Actualité",
+    "type": "single",
+    "question": "Quelle grande infrastructure hydraulique a été lancée à Samandéni ?",
+    "options": [
+      "Un forage solaire",
+      "Une usine de dessalement",
+      "Un pont",
+      "Un barrage multi-usages"
+    ],
+    "reponses_correctes": "WzNd",
+    "explication": "TGUgUHJvZ3JhbW1lIGRlIETDqXZlbG9wcGVtZW50IEludMOpZ3LDqSBkdSBWYWwgZGUgU2FtYW5kw6luaS4=",
+    "difficulte": "facile",
+    "references": [],
+    "version": 1,
+    "date_creation": "2026-10-07",
+    "date_derniere_modification": "2026-10-07",
+    "statut": "publie",
+    "origine": {
+      "v1_id": "NEW_CUL_0043",
+      "famille": "NOUV",
+      "lot": "CUL",
+      "migration_note": "Rattachement par la matière V1 ; thème déduit de la catégorie V1. Difficulté estimée par heuristique, à confirmer en relecture. Ordre des propositions rééquilibré pour l'équilibre des bonnes réponses."
+    }
+  },
+  {
+    "id": "NOUV-CULT-0003",
+    "domaine": "culture_generale",
+    "theme": "Analyse économique et sociale",
+    "type": "single",
+    "question": "Quel est l'un des piliers de la stratégie de l'AES pour la souveraineté alimentaire ?",
+    "options": [
+      "L'Offensive Agropastorale et Halieutique",
+      "L'aide alimentaire internationale",
+      "La culture du tabac",
+      "L'importation massive"
+    ],
+    "reponses_correctes": "WzBd",
+    "explication": "UHJvZ3JhbW1lIHBoYXJlIGxhbmPDqSBhdSBCdXJraW5hIHBvdXIgYXR0ZWluZHJlIGwnYXV0b3N1ZmZpc2FuY2Uu",
+    "difficulte": "facile",
+    "references": [],
+    "version": 1,
+    "date_creation": "2026-10-07",
+    "date_derniere_modification": "2026-10-07",
+    "statut": "publie",
+    "origine": {
+      "v1_id": "NEW_CUL_0046",
+      "famille": "NOUV",
+      "lot": "CUL",
+      "migration_note": "Rattachement par la matière V1 ; thème déduit de la catégorie V1. Difficulté estimée par heuristique, à confirmer en relecture. Ordre des propositions rééquilibré pour l'équilibre des bonnes réponses."
+    }
+  },
+  {
+    "id": "NOUV-CULT-0004",
+    "domaine": "culture_generale",
+    "theme": "Histoire",
+    "type": "single",
+    "question": "Quelle figure historique burkinabè a dirigé le Royaume de Yatenga ?",
+    "options": [
+      "Guimbi Ouattara",
+      "Naaba Kango",
+      "Ouezzin Coulibaly",
+      "Yennenga"
+    ],
+    "reponses_correctes": "WzFd",
+    "explication": "TmFhYmEgS2FuZ28gZXN0IGxlIGZvbmRhdGV1ciBkZSBPdWFoaWdvdXlhIGV0IGdyYW5kIHNvdXZlcmFpbiBkdSBZYXRlbmdhLg==",
+    "difficulte": "facile",
+    "references": [],
+    "version": 1,
+    "date_creation": "2026-10-07",
+    "date_derniere_modification": "2026-10-07",
+    "statut": "publie",
+    "origine": {
+      "v1_id": "NEW_CUL_0047",
+      "famille": "NOUV",
+      "lot": "CUL",
+      "migration_note": "Rattachement par la matière V1 ; thème déduit de la catégorie V1. Difficulté estimée par heuristique, à confirmer en relecture. Ordre des propositions rééquilibré pour l'équilibre des bonnes réponses."
+    }
+  },
+  {
+    "id": "NOUV-CULT-0005",
+    "domaine": "culture_generale",
+    "theme": "Logique et raisonnement",
+    "type": "single",
+    "question": "Si tous les chirurgiens sont des médecins et que certains médecins sont des musiciens, peut-on affirmer que certains chirurgiens sont musiciens ?",
+    "options": [
+      "Oui, absolument",
+      "Non, c'est impossible",
+      "On ne peut pas conclure",
+      "Seulement le dimanche"
+    ],
+    "reponses_correctes": "WzJd",
+    "explication": "TCdlbnNlbWJsZSAnY2hpcnVyZ2llbnMnIGV0ICdtdXNpY2llbnMnIHBldXZlbnQgbmUgcGFzIGF2b2lyIGQnaW50ZXJzZWN0aW9uIGF1IHNlaW4gZGUgbCdlbnNlbWJsZSAnbcOpZGVjaW5zJy4=",
+    "difficulte": "facile",
+    "references": [],
+    "version": 1,
+    "date_creation": "2026-10-07",
+    "date_derniere_modification": "2026-10-07",
+    "statut": "publie",
+    "origine": {
+      "v1_id": "NEW_CUL_0048",
+      "famille": "NOUV",
+      "lot": "CUL",
+      "migration_note": "Rattachement par la matière V1 ; thème déduit de la catégorie V1. Difficulté estimée par heuristique, à confirmer en relecture. Ordre des propositions rééquilibré pour l'équilibre des bonnes réponses."
+    }
+  },
+  {
+    "id": "NOUV-CULT-0006",
+    "domaine": "culture_generale",
+    "theme": "Psychotechnique",
+    "type": "single",
+    "question": "Quel nombre complète la suite : 1, 8, 27, 64, ...",
+    "options": [
+      "81",
+      "150",
+      "100",
+      "125"
+    ],
+    "reponses_correctes": "WzNd",
+    "explication": "Q2Ugc29udCBsZXMgY3ViZXMgOiAxwrMsIDLCsywgM8KzLCA0wrMsIDXCsyA9IDEyNS4=",
+    "difficulte": "facile",
+    "references": [],
+    "version": 1,
+    "date_creation": "2026-10-07",
+    "date_derniere_modification": "2026-10-07",
+    "statut": "publie",
+    "origine": {
+      "v1_id": "NEW_CUL_0049",
+      "famille": "NOUV",
+      "lot": "CUL",
+      "migration_note": "Rattachement par la matière V1 ; thème déduit de la catégorie V1. Difficulté estimée par heuristique, à confirmer en relecture. Ordre des propositions rééquilibré pour l'équilibre des bonnes réponses."
+    }
+  },
+  {
+    "id": "NOUV-CULT-0007",
+    "domaine": "culture_generale",
+    "theme": "Analyse économique et sociale",
+    "type": "single",
+    "question": "En 2024, quel projet de monnaie commune a été évoqué par les leaders de l'AES ?",
+    "options": [
+      "Le Sahel (nom potentiel)",
+      "L'Éco",
+      "Le Franc CFA 2.0",
+      "Le Dollar sahélien"
+    ],
+    "reponses_correctes": "WzBd",
+    "explication": "TGVzIGNoZWZzIGQnw4l0YXQgb250IGV4cHJpbcOpIGxhIHZvbG9udMOpIGRlIHNvcnRpciBkdSBGQ0ZBIHBvdXIgdW5lIG1vbm5haWUgc291dmVyYWluZS4=",
+    "difficulte": "facile",
+    "references": [],
+    "version": 1,
+    "date_creation": "2026-10-07",
+    "date_derniere_modification": "2026-10-07",
+    "statut": "publie",
+    "origine": {
+      "v1_id": "NEW_CUL_0051",
+      "famille": "NOUV",
+      "lot": "CUL",
+      "migration_note": "Rattachement par la matière V1 ; thème déduit de la catégorie V1. Difficulté estimée par heuristique, à confirmer en relecture. Ordre des propositions rééquilibré pour l'équilibre des bonnes réponses."
+    }
+  },
+  {
+    "id": "NOUV-CULT-0008",
+    "domaine": "culture_generale",
+    "theme": "Histoire",
+    "type": "single",
+    "question": "Qui a été le premier président de l'Assemblée Nationale de la Haute-Volta ?",
+    "options": [
+      "Gérard Kango Ouédraogo",
+      "Begnon Koné",
+      "Philippe Zinda Kaboré",
+      "Yalgado Ouédraogo"
+    ],
+    "reponses_correctes": "WzFd",
+    "explication": "QmVnbm9uIEtvbsOpIGZ1dCBsZSBwcmVtaWVyIHByw6lzaWRlbnQgZGUgbCdpbnN0aXR1dGlvbiBsw6lnaXNsYXRpdmUu",
+    "difficulte": "facile",
+    "references": [],
+    "version": 1,
+    "date_creation": "2026-10-07",
+    "date_derniere_modification": "2026-10-07",
+    "statut": "publie",
+    "origine": {
+      "v1_id": "NEW_CUL_0052",
+      "famille": "NOUV",
+      "lot": "CUL",
+      "migration_note": "Rattachement par la matière V1 ; thème déduit de la catégorie V1. Difficulté estimée par heuristique, à confirmer en relecture. Ordre des propositions rééquilibré pour l'équilibre des bonnes réponses."
+    }
+  },
+  {
+    "id": "NOUV-CULT-0009",
+    "domaine": "culture_generale",
+    "theme": "Psychotechnique",
+    "type": "single",
+    "question": "Si 12 ouvriers construisent un mur en 8 jours, combien de jours faudra-t-il à 6 ouvriers ?",
+    "options": [
+      "24 jours",
+      "12 jours",
+      "16 jours",
+      "4 jours"
+    ],
+    "reponses_correctes": "WzJd",
+    "explication": "UmVsYXRpb24gaW52ZXJzZW1lbnQgcHJvcG9ydGlvbm5lbGxlIDogMiBmb2lzIG1vaW5zIGQnb3V2cmllcnMgPSAyIGZvaXMgcGx1cyBkZSB0ZW1wcy4=",
+    "difficulte": "intermediaire",
+    "references": [],
+    "version": 1,
+    "date_creation": "2026-10-07",
+    "date_derniere_modification": "2026-10-07",
+    "statut": "publie",
+    "origine": {
+      "v1_id": "NEW_CUL_0053",
+      "famille": "NOUV",
+      "lot": "CUL",
+      "migration_note": "Rattachement par la matière V1 ; thème déduit de la catégorie V1. Difficulté estimée par heuristique, à confirmer en relecture. Ordre des propositions rééquilibré pour l'équilibre des bonnes réponses."
+    }
+  },
+  {
+    "id": "NOUV-CULT-0010",
+    "domaine": "culture_generale",
+    "theme": "Actualité",
+    "type": "single",
+    "question": "Le FESPACO est un festival dédié à :",
+    "options": [
+      "Le Théâtre",
+      "L'Artisanat",
+      "La musique",
+      "Le Cinéma"
+    ],
+    "reponses_correctes": "WzNd",
+    "explication": "RmVzdGl2YWwgUGFuYWZyaWNhaW4gZHUgQ2luw6ltYSBldCBkZSBsYSBUw6lsw6l2aXNpb24gZGUgT3VhZ2Fkb3Vnb3Uu",
+    "difficulte": "facile",
+    "references": [],
+    "version": 1,
+    "date_creation": "2026-10-07",
+    "date_derniere_modification": "2026-10-07",
+    "statut": "publie",
+    "origine": {
+      "v1_id": "NEW_CUL_0054",
+      "famille": "NOUV",
+      "lot": "CUL",
+      "migration_note": "Rattachement par la matière V1 ; thème déduit de la catégorie V1. Difficulté estimée par heuristique, à confirmer en relecture. Ordre des propositions rééquilibré pour l'équilibre des bonnes réponses."
+    }
+  },
+  {
+    "id": "NOUV-CULT-0011",
+    "domaine": "culture_generale",
+    "theme": "Analyse économique et sociale",
+    "type": "single",
+    "question": "Quelle est la capitale du Niger, pays membre de l'AES ?",
+    "options": [
+      "Niamey",
+      "Zinder",
+      "Tahoua",
+      "Agadez"
+    ],
+    "reponses_correctes": "WzBd",
+    "explication": "TmlhbWV5IGFicml0ZSBsZXMgc29tbWV0cyBkZSBsJ0FFUy4=",
+    "difficulte": "facile",
+    "references": [],
+    "version": 1,
+    "date_creation": "2026-10-07",
+    "date_derniere_modification": "2026-10-07",
+    "statut": "publie",
+    "origine": {
+      "v1_id": "NEW_CUL_0056",
+      "famille": "NOUV",
+      "lot": "CUL",
+      "migration_note": "Rattachement par la matière V1 ; thème déduit de la catégorie V1. Difficulté estimée par heuristique, à confirmer en relecture. Ordre des propositions rééquilibré pour l'équilibre des bonnes réponses."
+    }
+  },
+  {
+    "id": "NOUV-CULT-0012",
+    "domaine": "culture_generale",
+    "theme": "Logique et raisonnement",
+    "type": "single",
+    "question": "Quel est l'intrus : Radio, Télévision, Journal, Téléphone ?",
+    "options": [
+      "Radio",
+      "Téléphone",
+      "Journal",
+      "Télévision"
+    ],
+    "reponses_correctes": "WzFd",
+    "explication": "TGVzIHRyb2lzIHByZW1pZXJzIHNvbnQgZGVzIG3DqWRpYXMgZGUgbWFzc2UgKG9uZS10by1tYW55KSwgbGUgdMOpbMOpcGhvbmUgZXN0IHVuIG91dGlsIGRlIGNvbW11bmljYXRpb24gcG9pbnQgw6AgcG9pbnQu",
+    "difficulte": "facile",
+    "references": [],
+    "version": 1,
+    "date_creation": "2026-10-07",
+    "date_derniere_modification": "2026-10-07",
+    "statut": "publie",
+    "origine": {
+      "v1_id": "NEW_CUL_0057",
+      "famille": "NOUV",
+      "lot": "CUL",
+      "migration_note": "Rattachement par la matière V1 ; thème déduit de la catégorie V1. Difficulté estimée par heuristique, à confirmer en relecture. Ordre des propositions rééquilibré pour l'équilibre des bonnes réponses."
+    }
+  },
+  {
+    "id": "NOUV-CULT-0013",
+    "domaine": "culture_generale",
+    "theme": "Actualité",
+    "type": "single",
+    "question": "Le Capitaine Ibrahim Traoré a lancé en 2023 :",
+    "options": [
+      "Le plan Marshall",
+      "Le chemin de fer Ouaga-Abidjan",
+      "L'Entrepreneuriat Communautaire (APEC)",
+      "La Grande Muraille Verte uniquement"
+    ],
+    "reponses_correctes": "WzJd",
+    "explication": "TCdBUEVDIHZpc2Ugw6AgZmluYW5jZXIgZGVzIGVudHJlcHJpc2VzIHBhciBsJ2FjdGlvbm5hcmlhdCBwb3B1bGFpcmUu",
+    "difficulte": "facile",
+    "references": [],
+    "version": 1,
+    "date_creation": "2026-10-07",
+    "date_derniere_modification": "2026-10-07",
+    "statut": "publie",
+    "origine": {
+      "v1_id": "NEW_CUL_0059",
+      "famille": "NOUV",
+      "lot": "CUL",
+      "migration_note": "Rattachement par la matière V1 ; thème déduit de la catégorie V1. Difficulté estimée par heuristique, à confirmer en relecture. Ordre des propositions rééquilibré pour l'équilibre des bonnes réponses."
+    }
+  },
+  {
+    "id": "NOUV-CULT-0014",
+    "domaine": "culture_generale",
+    "theme": "Logique et raisonnement",
+    "type": "single",
+    "question": "Complétez : Chien est à Japper ce que Corbeau est à...",
+    "options": [
+      "Siffler",
+      "Bêler",
+      "Chanter",
+      "Croasser"
+    ],
+    "reponses_correctes": "WzNd",
+    "explication": "Qydlc3QgbGUgY3JpIHNww6ljaWZpcXVlIGR1IGNvcmJlYXUu",
+    "difficulte": "facile",
+    "references": [],
+    "version": 1,
+    "date_creation": "2026-10-07",
+    "date_derniere_modification": "2026-10-07",
+    "statut": "publie",
+    "origine": {
+      "v1_id": "NEW_CUL_0060",
+      "famille": "NOUV",
+      "lot": "CUL",
+      "migration_note": "Rattachement par la matière V1 ; thème déduit de la catégorie V1. Difficulté estimée par heuristique, à confirmer en relecture. Ordre des propositions rééquilibré pour l'équilibre des bonnes réponses."
+    }
+  },
+  {
+    "id": "NOUV-CULT-0015",
+    "domaine": "culture_generale",
+    "theme": "Analyse économique et sociale",
+    "type": "single",
+    "question": "Quelle est la date précise de création de l'AES (Charte du Liptako-Gourma) ?",
+    "options": [
+      "16 septembre 2023",
+      "16 septembre 2022",
+      "28 janvier 2024",
+      "15 octobre 1987"
+    ],
+    "reponses_correctes": "WzBd",
+    "explication": "U2lnbsOpZSBwYXIgbGUgTWFsaSwgbGUgQnVya2luYSBldCBsZSBOaWdlci4=",
+    "difficulte": "facile",
+    "references": [],
+    "version": 1,
+    "date_creation": "2026-10-07",
+    "date_derniere_modification": "2026-10-07",
+    "statut": "publie",
+    "origine": {
+      "v1_id": "NEW_CUL_0102",
+      "famille": "NOUV",
+      "lot": "CUL",
+      "migration_note": "Rattachement par la matière V1 ; thème déduit de la catégorie V1. Difficulté estimée par heuristique, à confirmer en relecture. Ordre des propositions rééquilibré pour l'équilibre des bonnes réponses."
+    }
+  },
+  {
+    "id": "NOUV-CULT-0016",
+    "domaine": "culture_generale",
+    "theme": "Actualité",
+    "type": "single",
+    "question": "Qui est le président de l'Assemblée Législative de Transition (ALT) du Burkina ?",
+    "options": [
+      "Lassina Zerbo",
+      "Ousmane Bougouma",
+      "Alassane Bala Sakandé",
+      "Bala Sankara"
+    ],
+    "reponses_correctes": "WzFd",
+    "explication": "TGUgRHIgT3VzbWFuZSBCb3Vnb3VtYSBkaXJpZ2UgbCdvcmdhbmUgbMOpZ2lzbGF0aWYu",
+    "difficulte": "facile",
+    "references": [],
+    "version": 1,
+    "date_creation": "2026-10-07",
+    "date_derniere_modification": "2026-10-07",
+    "statut": "publie",
+    "origine": {
+      "v1_id": "NEW_CUL_0103",
+      "famille": "NOUV",
+      "lot": "CUL",
+      "migration_note": "Rattachement par la matière V1 ; thème déduit de la catégorie V1. Difficulté estimée par heuristique, à confirmer en relecture. Ordre des propositions rééquilibré pour l'équilibre des bonnes réponses."
+    }
+  },
+  {
+    "id": "NOUV-CULT-0017",
+    "domaine": "culture_generale",
+    "theme": "Analyse économique et sociale",
+    "type": "single",
+    "question": "Où s'est tenu le 1er sommet des Chefs d'État de la Confédération AES en juillet 2024 ?",
+    "options": [
+      "Bamako",
+      "Agadez",
+      "Niamey",
+      "Ouagadougou"
+    ],
+    "reponses_correctes": "WzJd",
+    "explication": "Qydlc3Qgw6AgTmlhbWV5IHF1ZSBsYSBDb25mw6lkw6lyYXRpb24gYSDDqXTDqSBvZmZpY2llbGxlbWVudCBsYW5jw6llLg==",
+    "difficulte": "facile",
+    "references": [],
+    "version": 1,
+    "date_creation": "2026-10-07",
+    "date_derniere_modification": "2026-10-07",
+    "statut": "publie",
+    "origine": {
+      "v1_id": "NEW_CUL_0105",
+      "famille": "NOUV",
+      "lot": "CUL",
+      "migration_note": "Rattachement par la matière V1 ; thème déduit de la catégorie V1. Difficulté estimée par heuristique, à confirmer en relecture. Ordre des propositions rééquilibré pour l'équilibre des bonnes réponses."
+    }
+  },
+  {
+    "id": "NOUV-CULT-0018",
+    "domaine": "culture_generale",
+    "theme": "Logique et raisonnement",
+    "type": "single",
+    "question": "Complétez : 1 - 4 - 9 - 16 - ?",
+    "options": [
+      "30",
+      "36",
+      "20",
+      "25"
+    ],
+    "reponses_correctes": "WzNd",
+    "explication": "U8OpcmllIGRlcyBjYXJyw6lzIHBhcmZhaXRzICgxwrIsIDLCsiwgM8KyLCA0wrIsIDXCsiku",
+    "difficulte": "facile",
+    "references": [],
+    "version": 1,
+    "date_creation": "2026-10-07",
+    "date_derniere_modification": "2026-10-07",
+    "statut": "publie",
+    "origine": {
+      "v1_id": "NEW_CUL_0107",
+      "famille": "NOUV",
+      "lot": "CUL",
+      "migration_note": "Rattachement par la matière V1 ; thème déduit de la catégorie V1. Difficulté estimée par heuristique, à confirmer en relecture. Ordre des propositions rééquilibré pour l'équilibre des bonnes réponses."
+    }
+  },
+  {
+    "id": "NOUV-CULT-0019",
+    "domaine": "culture_generale",
+    "theme": "Actualité",
+    "type": "single",
+    "question": "Quel est le nom du programme de développement communautaire lancé par l'APEC ?",
+    "options": [
+      "Entrepreneuriat Communautaire",
+      "Burkina 2050",
+      "Offensive agropastorale",
+      "Plan Marshall"
+    ],
+    "reponses_correctes": "WzBd",
+    "explication": "QWN0aW9ubmFyaWF0IHBvcHVsYWlyZSBwb3VyIGNyw6llciBkZXMgdXNpbmVzIGV0IGV4cGxvaXRhdGlvbnMu",
+    "difficulte": "facile",
+    "references": [],
+    "version": 1,
+    "date_creation": "2026-10-07",
+    "date_derniere_modification": "2026-10-07",
+    "statut": "publie",
+    "origine": {
+      "v1_id": "NEW_CUL_0108",
+      "famille": "NOUV",
+      "lot": "CUL",
+      "migration_note": "Rattachement par la matière V1 ; thème déduit de la catégorie V1. Difficulté estimée par heuristique, à confirmer en relecture. Ordre des propositions rééquilibré pour l'équilibre des bonnes réponses."
+    }
+  },
+  {
+    "id": "NOUV-CULT-0020",
+    "domaine": "culture_generale",
+    "theme": "Analyse économique et sociale",
+    "type": "single",
+    "question": "Le Mali a pour capitale Bamako. Quelle est sa monnaie actuelle (début 2024) ?",
+    "options": [
+      "Le Dinar",
+      "Le Franc CFA (UEMOA)",
+      "Le Sahel",
+      "L'Éco"
+    ],
+    "reponses_correctes": "WzFd",
+    "explication": "TGUgTWFsaSB1dGlsaXNlIGVuY29yZSBsZSBGQ0ZBLCBiaWVuIHF1ZSBsYSBzb3J0aWUgc29pdCBlbiBwcm9qZXQgYXUgc2VpbiBkZSBsJ0FFUy4=",
+    "difficulte": "facile",
+    "references": [],
+    "version": 1,
+    "date_creation": "2026-10-07",
+    "date_derniere_modification": "2026-10-07",
+    "statut": "publie",
+    "origine": {
+      "v1_id": "NEW_CUL_0110",
+      "famille": "NOUV",
+      "lot": "CUL",
+      "migration_note": "Rattachement par la matière V1 ; thème déduit de la catégorie V1. Difficulté estimée par heuristique, à confirmer en relecture. Ordre des propositions rééquilibré pour l'équilibre des bonnes réponses."
+    }
+  },
+  {
+    "id": "NOUV-CULT-0021",
+    "domaine": "culture_generale",
+    "theme": "Psychotechnique",
+    "type": "single",
+    "question": "Trouvez l'intrus : Mercure, Vénus, Lune, Mars",
+    "options": [
+      "Mercure",
+      "Mars",
+      "Lune",
+      "Vénus"
+    ],
+    "reponses_correctes": "WzJd",
+    "explication": "TGEgTHVuZSBlc3QgdW4gc2F0ZWxsaXRlLCBsZXMgYXV0cmVzIHNvbnQgZGVzIHBsYW7DqHRlcy4=",
+    "difficulte": "facile",
+    "references": [],
+    "version": 1,
+    "date_creation": "2026-10-07",
+    "date_derniere_modification": "2026-10-07",
+    "statut": "publie",
+    "origine": {
+      "v1_id": "NEW_CUL_0111",
+      "famille": "NOUV",
+      "lot": "CUL",
+      "migration_note": "Rattachement par la matière V1 ; thème déduit de la catégorie V1. Difficulté estimée par heuristique, à confirmer en relecture. Ordre des propositions rééquilibré pour l'équilibre des bonnes réponses."
+    }
+  },
+  {
+    "id": "NOUV-CULT-0022",
+    "domaine": "culture_generale",
+    "theme": "Analyse économique et sociale",
+    "type": "single",
+    "question": "Quel pays de l'AES est le premier producteur d'uranium de l'espace ?",
+    "options": [
+      "Burkina Faso",
+      "Mali",
+      "Bénin",
+      "Niger"
+    ],
+    "reponses_correctes": "WzNd",
+    "explication": "TGUgTmlnZXIgZXN0IGwndW4gZGVzIHBsdXMgZ3JhbmRzIHByb2R1Y3RldXJzIG1vbmRpYXV4Lg==",
+    "difficulte": "facile",
+    "references": [],
+    "version": 1,
+    "date_creation": "2026-10-07",
+    "date_derniere_modification": "2026-10-07",
+    "statut": "publie",
+    "origine": {
+      "v1_id": "NEW_CUL_0113",
+      "famille": "NOUV",
+      "lot": "CUL",
+      "migration_note": "Rattachement par la matière V1 ; thème déduit de la catégorie V1. Difficulté estimée par heuristique, à confirmer en relecture. Ordre des propositions rééquilibré pour l'équilibre des bonnes réponses."
+    }
+  },
+  {
+    "id": "NOUV-CULT-0023",
+    "domaine": "culture_generale",
+    "theme": "Actualité",
+    "type": "single",
+    "question": "La 'SNC' à Bobo-Dioulasso signifie :",
+    "options": [
+      "Semaine Nationale de la Culture",
+      "Salon National de la Création",
+      "Syndicat des Normaliens du Centre",
+      "Société Nationale de Culture"
+    ],
+    "reponses_correctes": "WzBd",
+    "explication": "w4l2w6luZW1lbnQgY3VsdHVyZWwgbWFqZXVyIG9yZ2FuaXPDqSB0b3VzIGxlcyBkZXV4IGFucy4=",
+    "difficulte": "facile",
+    "references": [],
+    "version": 1,
+    "date_creation": "2026-10-07",
+    "date_derniere_modification": "2026-10-07",
+    "statut": "publie",
+    "origine": {
+      "v1_id": "NEW_CUL_0114",
+      "famille": "NOUV",
+      "lot": "CUL",
+      "migration_note": "Rattachement par la matière V1 ; thème déduit de la catégorie V1. Difficulté estimée par heuristique, à confirmer en relecture. Ordre des propositions rééquilibré pour l'équilibre des bonnes réponses."
+    }
+  },
+  {
+    "id": "NOUV-CULT-0024",
+    "domaine": "culture_generale",
+    "theme": "Logique et raisonnement",
+    "type": "single",
+    "question": "Si 3 ouvriers font 3 trous en 3 jours, combien de temps pour 6 ouvriers pour 6 trous ?",
+    "options": [
+      "6 jours",
+      "3 jours",
+      "12 jours",
+      "1 jour"
+    ],
+    "reponses_correctes": "WzFd",
+    "explication": "TGUgcmVuZGVtZW50IGluZGl2aWR1ZWwgcmVzdGUgbGUgbcOqbWUu",
+    "difficulte": "intermediaire",
+    "references": [],
+    "version": 1,
+    "date_creation": "2026-10-07",
+    "date_derniere_modification": "2026-10-07",
+    "statut": "publie",
+    "origine": {
+      "v1_id": "NEW_CUL_0115",
+      "famille": "NOUV",
+      "lot": "CUL",
+      "migration_note": "Rattachement par la matière V1 ; thème déduit de la catégorie V1. Difficulté estimée par heuristique, à confirmer en relecture. Ordre des propositions rééquilibré pour l'équilibre des bonnes réponses."
+    }
+  },
+  {
+    "id": "NOUV-CULT-0025",
+    "domaine": "culture_generale",
+    "theme": "Psychotechnique",
+    "type": "single",
+    "question": "Si A=1, B=2, C=3... quelle est la valeur du mot 'BAC' ?",
+    "options": [
+      "9",
+      "321",
+      "6",
+      "5"
+    ],
+    "reponses_correctes": "WzJd",
+    "explication": "UsOpcG9uc2UgYXR0ZW5kdWUgOiAyICsgMSArIDMgPSA2Lg==",
+    "difficulte": "intermediaire",
+    "references": [],
+    "version": 1,
+    "date_creation": "2026-10-07",
+    "date_derniere_modification": "2026-10-07",
+    "statut": "publie",
+    "origine": {
+      "v1_id": "NEW_CUL_0118",
+      "famille": "NOUV",
+      "lot": "CUL",
+      "migration_note": "Rattachement par la matière V1 ; thème déduit de la catégorie V1. Difficulté estimée par heuristique, à confirmer en relecture. Ordre des propositions rééquilibré pour l'équilibre des bonnes réponses."
+    }
+  },
+  {
+    "id": "NOUV-CULT-0026",
+    "domaine": "culture_generale",
+    "theme": "Analyse économique et sociale",
+    "type": "single",
+    "question": "Quel ministre burkinabè assure actuellement la coordination AES au Burkina ?",
+    "options": [
+      "Bassolma Bazié",
+      "Simon-Pierre Boussim",
+      "Olivia Rouamba",
+      "Karamoko Jean Marie Traoré"
+    ],
+    "reponses_correctes": "WzNd",
+    "explication": "TGUgTWluaXN0cmUgZGVzIEFmZmFpcmVzIMOJdHJhbmfDqHJlcy4=",
+    "difficulte": "facile",
+    "references": [],
+    "version": 1,
+    "date_creation": "2026-10-07",
+    "date_derniere_modification": "2026-10-07",
+    "statut": "publie",
+    "origine": {
+      "v1_id": "NEW_CUL_0119",
+      "famille": "NOUV",
+      "lot": "CUL",
+      "migration_note": "Rattachement par la matière V1 ; thème déduit de la catégorie V1. Difficulté estimée par heuristique, à confirmer en relecture. Ordre des propositions rééquilibré pour l'équilibre des bonnes réponses."
+    }
+  },
+  {
+    "id": "NOUV-CULT-0027",
+    "domaine": "culture_generale",
+    "theme": "Logique et raisonnement",
+    "type": "single",
+    "question": "Le fils de mon père est mon frère, mais il n'est pas mon frère. Qui est-ce ?",
+    "options": [
+      "Moi-même",
+      "Mon oncle",
+      "Mon beau-frère",
+      "Mon cousin"
+    ],
+    "reponses_correctes": "WzBd",
+    "explication": "Qydlc3QgdW5lIMOpbmlnbWUgY2xhc3NpcXVlIHN1ciBsJ2lkZW50aXTDqS4=",
+    "difficulte": "facile",
+    "references": [],
+    "version": 1,
+    "date_creation": "2026-10-07",
+    "date_derniere_modification": "2026-10-07",
+    "statut": "publie",
+    "origine": {
+      "v1_id": "NEW_CUL_0120",
+      "famille": "NOUV",
+      "lot": "CUL",
+      "migration_note": "Rattachement par la matière V1 ; thème déduit de la catégorie V1. Difficulté estimée par heuristique, à confirmer en relecture. Ordre des propositions rééquilibré pour l'équilibre des bonnes réponses."
+    }
+  },
+  {
+    "id": "NOUV-CULT-0028",
+    "domaine": "culture_generale",
+    "theme": "Analyse économique et sociale",
+    "type": "single",
+    "question": "Quel est le nom de la force militaire conjointe que l'AES prévoit de mettre en place ?",
+    "options": [
+      "La Brigade de la Steppe",
+      "Force de Défense et de Sécurité de l'AES",
+      "G5 Sahel",
+      "Force Barkhane"
+    ],
+    "reponses_correctes": "WzFd",
+    "explication": "TCdBRVMgdmlzZSB1bmUgYXV0b25vbWllIHPDqWN1cml0YWlyZSB0b3RhbGUgc2FucyBpbnRlcnZlbnRpb24gw6l0cmFuZ8OocmUu",
+    "difficulte": "facile",
+    "references": [],
+    "version": 1,
+    "date_creation": "2026-10-07",
+    "date_derniere_modification": "2026-10-07",
+    "statut": "publie",
+    "origine": {
+      "v1_id": "NEW_CUL_0163",
+      "famille": "NOUV",
+      "lot": "CUL",
+      "migration_note": "Rattachement par la matière V1 ; thème déduit de la catégorie V1. Difficulté estimée par heuristique, à confirmer en relecture. Ordre des propositions rééquilibré pour l'équilibre des bonnes réponses."
+    }
+  },
+  {
+    "id": "NOUV-CULT-0029",
+    "domaine": "culture_generale",
+    "theme": "Analyse économique et sociale",
+    "type": "single",
+    "question": "L'AES représente environ quelle superficie totale (Mali + Burkina + Niger) ?",
+    "options": [
+      "5 000 000 km²",
+      "500 000 km²",
+      "2 780 000 km²",
+      "1 500 000 km²"
+    ],
+    "reponses_correctes": "WzJd",
+    "explication": "Qydlc3QgdW4gYmxvYyBnw6lhbnQsIHBsdXMgdmFzdGUgcXVlIGwnRXVyb3BlIGRlIGwnT3Vlc3Qu",
+    "difficulte": "facile",
+    "references": [],
+    "version": 1,
+    "date_creation": "2026-10-07",
+    "date_derniere_modification": "2026-10-07",
+    "statut": "publie",
+    "origine": {
+      "v1_id": "NEW_CUL_0165",
+      "famille": "NOUV",
+      "lot": "CUL",
+      "migration_note": "Rattachement par la matière V1 ; thème déduit de la catégorie V1. Difficulté estimée par heuristique, à confirmer en relecture. Ordre des propositions rééquilibré pour l'équilibre des bonnes réponses."
+    }
+  },
+  {
+    "id": "NOUV-CULT-0030",
+    "domaine": "culture_generale",
+    "theme": "Actualité",
+    "type": "single",
+    "question": "En 2025-2026, quel secteur est prioritaire dans le 'Plan de Relance Économique' du Burkina ?",
+    "options": [
+      "Le tourisme de luxe",
+      "L'importation de voitures",
+      "La spéculation foncière",
+      "La transformation locale des matières premières (Souveraineté)"
+    ],
+    "reponses_correctes": "WzNd",
+    "explication": "TCdhY2NlbnQgZXN0IG1pcyBzdXIgbGVzIHVzaW5lcyAodG9tYXRlLCBjb3Rvbiwgb3IpIHBvdXIgY3LDqWVyIGRlIGxhIHZhbGV1ciBham91dMOpZS4=",
+    "difficulte": "facile",
+    "references": [],
+    "version": 1,
+    "date_creation": "2026-10-07",
+    "date_derniere_modification": "2026-10-07",
+    "statut": "publie",
+    "origine": {
+      "v1_id": "NEW_CUL_0166",
+      "famille": "NOUV",
+      "lot": "CUL",
+      "migration_note": "Rattachement par la matière V1 ; thème déduit de la catégorie V1. Difficulté estimée par heuristique, à confirmer en relecture. Ordre des propositions rééquilibré pour l'équilibre des bonnes réponses."
+    }
+  },
+  {
+    "id": "NOUV-CULT-0031",
+    "domaine": "culture_generale",
+    "theme": "Logique et raisonnement",
+    "type": "single",
+    "question": "Si 4 stylos coûtent 1000 FCFA, combien coûtent 7 stylos ?",
+    "options": [
+      "1750",
+      "1500",
+      "2000",
+      "1650"
+    ],
+    "reponses_correctes": "WzBd",
+    "explication": "MjUwIEZDRkEgbCd1bml0w6kgKiA3ID0gMTc1MC4=",
+    "difficulte": "intermediaire",
+    "references": [],
+    "version": 1,
+    "date_creation": "2026-10-07",
+    "date_derniere_modification": "2026-10-07",
+    "statut": "publie",
+    "origine": {
+      "v1_id": "NEW_CUL_0167",
+      "famille": "NOUV",
+      "lot": "CUL",
+      "migration_note": "Rattachement par la matière V1 ; thème déduit de la catégorie V1. Difficulté estimée par heuristique, à confirmer en relecture. Ordre des propositions rééquilibré pour l'équilibre des bonnes réponses."
+    }
+  },
+  {
+    "id": "NOUV-CULT-0032",
+    "domaine": "culture_generale",
+    "theme": "Analyse économique et sociale",
+    "type": "single",
+    "question": "Quel pays de l'AES possède les plus grandes réserves d'or ?",
+    "options": [
+      "Le Burkina Faso",
+      "Le Mali et le Burkina (rivalisent)",
+      "Le Mali",
+      "Le Niger"
+    ],
+    "reponses_correctes": "WzFd",
+    "explication": "TGUgTWFsaSBldCBsZSBCdXJraW5hIHNvbnQgcGFybWkgbGVzIDUgcGx1cyBncmFuZHMgcHJvZHVjdGV1cnMgZCdvciBlbiBBZnJpcXVlLg==",
+    "difficulte": "facile",
+    "references": [],
+    "version": 1,
+    "date_creation": "2026-10-07",
+    "date_derniere_modification": "2026-10-07",
+    "statut": "publie",
+    "origine": {
+      "v1_id": "NEW_CUL_0170",
+      "famille": "NOUV",
+      "lot": "CUL",
+      "migration_note": "Rattachement par la matière V1 ; thème déduit de la catégorie V1. Difficulté estimée par heuristique, à confirmer en relecture. Ordre des propositions rééquilibré pour l'équilibre des bonnes réponses."
+    }
+  },
+  {
+    "id": "NOUV-CULT-0033",
+    "domaine": "culture_generale",
+    "theme": "Actualité",
+    "type": "single",
+    "question": "Le barrage de Samandéni a été construit sur quel cours d'eau ?",
+    "options": [
+      "Le Nazinon",
+      "La Comoé",
+      "Le Mouhoun",
+      "Le Nakambé"
+    ],
+    "reponses_correctes": "WzJd",
+    "explication": "U2l0dcOpIHByw6hzIGRlIEJvYm8tRGlvdWxhc3NvLCBpbCBib29zdGUgbCdhZ3JpY3VsdHVyZSBkZSBsYSByw6lnaW9uLg==",
+    "difficulte": "facile",
+    "references": [],
+    "version": 1,
+    "date_creation": "2026-10-07",
+    "date_derniere_modification": "2026-10-07",
+    "statut": "publie",
+    "origine": {
+      "v1_id": "NEW_CUL_0171",
+      "famille": "NOUV",
+      "lot": "CUL",
+      "migration_note": "Rattachement par la matière V1 ; thème déduit de la catégorie V1. Difficulté estimée par heuristique, à confirmer en relecture. Ordre des propositions rééquilibré pour l'équilibre des bonnes réponses."
+    }
+  },
+  {
+    "id": "NOUV-CULT-0034",
+    "domaine": "culture_generale",
+    "theme": "Psychotechnique",
+    "type": "single",
+    "question": "Complétez la suite : 3, 6, 12, 24, ...",
+    "options": [
+      "30",
+      "60",
+      "36",
+      "48"
+    ],
+    "reponses_correctes": "WzNd",
+    "explication": "T24gbXVsdGlwbGllIHBhciAyIMOgIGNoYXF1ZSDDqXRhcGUu",
+    "difficulte": "facile",
+    "references": [],
+    "version": 1,
+    "date_creation": "2026-10-07",
+    "date_derniere_modification": "2026-10-07",
+    "statut": "publie",
+    "origine": {
+      "v1_id": "NEW_CUL_0173",
+      "famille": "NOUV",
+      "lot": "CUL",
+      "migration_note": "Rattachement par la matière V1 ; thème déduit de la catégorie V1. Difficulté estimée par heuristique, à confirmer en relecture. Ordre des propositions rééquilibré pour l'équilibre des bonnes réponses."
+    }
+  },
+  {
+    "id": "NOUV-CULT-0035",
+    "domaine": "culture_generale",
+    "theme": "Analyse économique et sociale",
+    "type": "single",
+    "question": "Quel est le principal défi commun aux pays de l'AES ?",
+    "options": [
+      "La lutte contre le terrorisme et la reconquête du territoire",
+      "L'excès de neige",
+      "Le manque de population",
+      "Le manque de soleil"
+    ],
+    "reponses_correctes": "WzBd",
+    "explication": "Qydlc3QgbGEgcmFpc29uIGQnw6p0cmUgZHUgcGFjdGUgZGUgZMOpZmVuc2UgbXV0dWVsbGUu",
+    "difficulte": "facile",
+    "references": [],
+    "version": 1,
+    "date_creation": "2026-10-07",
+    "date_derniere_modification": "2026-10-07",
+    "statut": "publie",
+    "origine": {
+      "v1_id": "NEW_CUL_0174",
+      "famille": "NOUV",
+      "lot": "CUL",
+      "migration_note": "Rattachement par la matière V1 ; thème déduit de la catégorie V1. Difficulté estimée par heuristique, à confirmer en relecture. Ordre des propositions rééquilibré pour l'équilibre des bonnes réponses."
+    }
+  },
+  {
+    "id": "NOUV-CULT-0036",
+    "domaine": "culture_generale",
+    "theme": "Logique et raisonnement",
+    "type": "single",
+    "question": "Un père a 40 ans, son fils 10. Dans combien d'années le père aura-t-il le double de l'âge de son fils ?",
+    "options": [
+      "30 ans",
+      "20 ans",
+      "Jamais",
+      "10 ans"
+    ],
+    "reponses_correctes": "WzFd",
+    "explication": "RGFucyAyMCBhbnMgOiBsZSBww6hyZSBhdXJhIDYwIGV0IGxlIGZpbHMgMzAuIDYwIGVzdCBsZSBkb3VibGUgZGUgMzAu",
+    "difficulte": "intermediaire",
+    "references": [],
+    "version": 1,
+    "date_creation": "2026-10-07",
+    "date_derniere_modification": "2026-10-07",
+    "statut": "publie",
+    "origine": {
+      "v1_id": "NEW_CUL_0176",
+      "famille": "NOUV",
+      "lot": "CUL",
+      "migration_note": "Rattachement par la matière V1 ; thème déduit de la catégorie V1. Difficulté estimée par heuristique, à confirmer en relecture. Ordre des propositions rééquilibré pour l'équilibre des bonnes réponses."
+    }
+  },
+  {
+    "id": "NOUV-CULT-0037",
+    "domaine": "culture_generale",
+    "theme": "Actualité",
+    "type": "single",
+    "question": "Qui est le ministre de l'Économie et des Finances actuel du Burkina ?",
+    "options": [
+      "Lassane Savadogo",
+      "Bassolma Bazié",
+      "Aboubacar Nacanabo",
+      "Simon-Pierre Boussim"
+    ],
+    "reponses_correctes": "WzJd",
+    "explication": "TGUgRHIgQWJvdWJhY2FyIE5hY2FuYWJvIHBpbG90ZSBsZXMgZmluYW5jZXMgZGUgbGEgdHJhbnNpdGlvbi4=",
+    "difficulte": "facile",
+    "references": [],
+    "version": 1,
+    "date_creation": "2026-10-07",
+    "date_derniere_modification": "2026-10-07",
+    "statut": "publie",
+    "origine": {
+      "v1_id": "NEW_CUL_0177",
+      "famille": "NOUV",
+      "lot": "CUL",
+      "migration_note": "Rattachement par la matière V1 ; thème déduit de la catégorie V1. Difficulté estimée par heuristique, à confirmer en relecture. Ordre des propositions rééquilibré pour l'équilibre des bonnes réponses."
+    }
+  },
+  {
+    "id": "NOUV-CULT-0038",
+    "domaine": "culture_generale",
+    "theme": "Histoire",
+    "type": "single",
+    "question": "Laquelle de ces constitutions burkinabè a duré le plus longtemps ?",
+    "options": [
+      "La 2ème République",
+      "La Charte de la Transition",
+      "La 1ère République",
+      "La 4ème République"
+    ],
+    "reponses_correctes": "WzNd",
+    "explication": "TGEgY29uc3RpdHV0aW9uIGRlIDE5OTEgKDTDqG1lIFLDqXB1YmxpcXVlKSBhIGR1csOpIGp1c3F1J2VuIDIwMTQsIHB1aXMgcsOpdGFibGllIGJyacOodmVtZW50Lg==",
+    "difficulte": "facile",
+    "references": [],
+    "version": 1,
+    "date_creation": "2026-10-07",
+    "date_derniere_modification": "2026-10-07",
+    "statut": "publie",
+    "origine": {
+      "v1_id": "NEW_CUL_0179",
+      "famille": "NOUV",
+      "lot": "CUL",
+      "migration_note": "Rattachement par la matière V1 ; thème déduit de la catégorie V1. Difficulté estimée par heuristique, à confirmer en relecture. Ordre des propositions rééquilibré pour l'équilibre des bonnes réponses."
+    }
+  },
+  {
+    "id": "NOUV-CULT-0039",
+    "domaine": "culture_generale",
+    "theme": "Psychotechnique",
+    "type": "single",
+    "question": "Quel mot n'appartient pas au groupe : Azote, Oxygène, Argon, Fer ?",
+    "options": [
+      "Fer",
+      "Argon",
+      "Azote",
+      "Oxygène"
+    ],
+    "reponses_correctes": "WzBd",
+    "explication": "TGVzIHRyb2lzIHByZW1pZXJzIHNvbnQgZGVzIGdheiDDoCB0ZW1ww6lyYXR1cmUgYW1iaWFudGUsIGxlIEZlciBlc3QgdW4gbcOpdGFsIHNvbGlkZS4=",
+    "difficulte": "facile",
+    "references": [],
+    "version": 1,
+    "date_creation": "2026-10-07",
+    "date_derniere_modification": "2026-10-07",
+    "statut": "publie",
+    "origine": {
+      "v1_id": "NEW_CUL_0180",
+      "famille": "NOUV",
+      "lot": "CUL",
+      "migration_note": "Rattachement par la matière V1 ; thème déduit de la catégorie V1. Difficulté estimée par heuristique, à confirmer en relecture. Ordre des propositions rééquilibré pour l'équilibre des bonnes réponses."
+    }
+  },
+  {
+    "id": "NOUV-CULT-0040",
+    "domaine": "culture_generale",
+    "theme": "Analyse économique et sociale",
+    "type": "single",
+    "question": "Quelle est la monnaie de compte commune que l'AES envisage pour ses échanges internes ?",
+    "options": [
+      "Le CFA",
+      "L'unité monétaire de l'AES (projet)",
+      "Le Dollar US",
+      "La 'Souveraine'"
+    ],
+    "reponses_correctes": "WzFd",
+    "explication": "TGVzIGRpc2N1c3Npb25zIGRlIDIwMjQtMjAyNSBwb3J0ZW50IHN1ciB1bmUgbW9ubmFpZSBwcm9wcmUgcG91ciBzJ2FmZnJhbmNoaXIgZHUgRkNGQS4=",
+    "difficulte": "facile",
+    "references": [],
+    "version": 1,
+    "date_creation": "2026-10-07",
+    "date_derniere_modification": "2026-10-07",
+    "statut": "publie",
+    "origine": {
+      "v1_id": "NEW_CUL_0221",
+      "famille": "NOUV",
+      "lot": "CUL",
+      "migration_note": "Rattachement par la matière V1 ; thème déduit de la catégorie V1. Difficulté estimée par heuristique, à confirmer en relecture. Ordre des propositions rééquilibré pour l'équilibre des bonnes réponses."
+    }
+  },
+  {
+    "id": "NOUV-CULT-0041",
+    "domaine": "culture_generale",
+    "theme": "Actualité",
+    "type": "single",
+    "question": "Quel pays de l'AES possède la plus grande réserve de pétrole (en cours d'exportation massive) ?",
+    "options": [
+      "Mali",
+      "Togo",
+      "Niger",
+      "Burkina Faso"
+    ],
+    "reponses_correctes": "WzJd",
+    "explication": "TGUgTmlnZXIgYSBpbmF1Z3Vyw6kgZW4gMjAyMy0yMDI0IHVuIHBpcGVsaW5lIGfDqWFudCB2ZXJzIGxlIELDqW5pbiBwb3VyIHNvbiBicnV0Lg==",
+    "difficulte": "facile",
+    "references": [],
+    "version": 1,
+    "date_creation": "2026-10-07",
+    "date_derniere_modification": "2026-10-07",
+    "statut": "publie",
+    "origine": {
+      "v1_id": "NEW_CUL_0223",
+      "famille": "NOUV",
+      "lot": "CUL",
+      "migration_note": "Rattachement par la matière V1 ; thème déduit de la catégorie V1. Difficulté estimée par heuristique, à confirmer en relecture. Ordre des propositions rééquilibré pour l'équilibre des bonnes réponses."
+    }
+  },
+  {
+    "id": "NOUV-CULT-0042",
+    "domaine": "culture_generale",
+    "theme": "Analyse économique et sociale",
+    "type": "single",
+    "question": "Le Burkina Faso a officiellement nationalisé deux mines d'or en 2024. Lesquelles ?",
+    "options": [
+      "Mana et Yaramoko",
+      "Essakane et Taparko",
+      "Karma et Bissa",
+      "Boungou et Wahgnion"
+    ],
+    "reponses_correctes": "WzNd",
+    "explication": "RMOpY2lzaW9uIHN0cmF0w6lnaXF1ZSBkdSBnb3V2ZXJuZW1lbnQgZGUgdHJhbnNpdGlvbiBwb3VyIGFjY3Jvw650cmUgbGVzIHJldmVudXMgZGUgbCfDiXRhdC4=",
+    "difficulte": "facile",
+    "references": [],
+    "version": 1,
+    "date_creation": "2026-10-07",
+    "date_derniere_modification": "2026-10-07",
+    "statut": "publie",
+    "origine": {
+      "v1_id": "NEW_CUL_0225",
+      "famille": "NOUV",
+      "lot": "CUL",
+      "migration_note": "Rattachement par la matière V1 ; thème déduit de la catégorie V1. Difficulté estimée par heuristique, à confirmer en relecture. Ordre des propositions rééquilibré pour l'équilibre des bonnes réponses."
+    }
+  },
+  {
+    "id": "NOUV-CULT-0043",
+    "domaine": "culture_generale",
+    "theme": "Logique et raisonnement",
+    "type": "single",
+    "question": "Complétez la suite : O, T, T, Q, C, S, S, ...",
+    "options": [
+      "H",
+      "O",
+      "D",
+      "N"
+    ],
+    "reponses_correctes": "WzBd",
+    "explication": "SW5pdGlhbGVzIGRlcyBub21icmVzIDogVW4sIERldXgsIFRyb2lzLCBRdWF0cmUsIENpbnEsIFNpeCwgU2VwdC4uLiBIdWl0Lg==",
+    "difficulte": "facile",
+    "references": [],
+    "version": 1,
+    "date_creation": "2026-10-07",
+    "date_derniere_modification": "2026-10-07",
+    "statut": "publie",
+    "origine": {
+      "v1_id": "NEW_CUL_0227",
+      "famille": "NOUV",
+      "lot": "CUL",
+      "migration_note": "Rattachement par la matière V1 ; thème déduit de la catégorie V1. Difficulté estimée par heuristique, à confirmer en relecture. Ordre des propositions rééquilibré pour l'équilibre des bonnes réponses."
+    }
+  },
+  {
+    "id": "NOUV-CULT-0044",
+    "domaine": "culture_generale",
+    "theme": "Psychotechnique",
+    "type": "single",
+    "question": "Trouvez l'intrus : Radio, Journal, Télévision, Internet, Lettre",
+    "options": [
+      "Radio",
+      "Lettre",
+      "Internet",
+      "Journal"
+    ],
+    "reponses_correctes": "WzFd",
+    "explication": "TGEgbGV0dHJlIGVzdCB1bmUgY29tbXVuaWNhdGlvbiBwcml2w6llLCBsZXMgYXV0cmVzIHNvbnQgZGVzIG3DqWRpYXMgZGUgbWFzc2Uu",
+    "difficulte": "facile",
+    "references": [],
+    "version": 1,
+    "date_creation": "2026-10-07",
+    "date_derniere_modification": "2026-10-07",
+    "statut": "publie",
+    "origine": {
+      "v1_id": "NEW_CUL_0228",
+      "famille": "NOUV",
+      "lot": "CUL",
+      "migration_note": "Rattachement par la matière V1 ; thème déduit de la catégorie V1. Difficulté estimée par heuristique, à confirmer en relecture. Ordre des propositions rééquilibré pour l'équilibre des bonnes réponses."
+    }
+  },
+  {
+    "id": "NOUV-CULT-0045",
+    "domaine": "culture_generale",
+    "theme": "Actualité",
+    "type": "single",
+    "question": "L'usine de transformation de tomate de Bobo-Dioulasso (lancée par l'APEC) s'appelle :",
+    "options": [
+      "SOFITO",
+      "GEFAD",
+      "TOMOB-BF",
+      "ABF-Tomate"
+    ],
+    "reponses_correctes": "WzJd",
+    "explication": "RWxsZSBzeW1ib2xpc2UgbCdvZmZlbnNpdmUgcG91ciBsYSBzb3V2ZXJhaW5ldMOpIGFsaW1lbnRhaXJlLg==",
+    "difficulte": "facile",
+    "references": [],
+    "version": 1,
+    "date_creation": "2026-10-07",
+    "date_derniere_modification": "2026-10-07",
+    "statut": "publie",
+    "origine": {
+      "v1_id": "NEW_CUL_0229",
+      "famille": "NOUV",
+      "lot": "CUL",
+      "migration_note": "Rattachement par la matière V1 ; thème déduit de la catégorie V1. Difficulté estimée par heuristique, à confirmer en relecture. Ordre des propositions rééquilibré pour l'équilibre des bonnes réponses."
+    }
+  },
+  {
+    "id": "NOUV-CULT-0046",
+    "domaine": "culture_generale",
+    "theme": "Logique et raisonnement",
+    "type": "single",
+    "question": "Si 3 ouvriers mettent 3 heures pour creuser 3 trous, combien de temps met 1 ouvrier pour 1 trou ?",
+    "options": [
+      "9 heures",
+      "30 minutes",
+      "1 heure",
+      "3 heures"
+    ],
+    "reponses_correctes": "WzNd",
+    "explication": "TGUgdGVtcHMgZGUgdHJhdmFpbCBwb3VyIHVuIHRyb3UgcmVzdGUgZGUgMyBoZXVyZXMgcGFyIHBlcnNvbm5lLg==",
+    "difficulte": "intermediaire",
+    "references": [],
+    "version": 1,
+    "date_creation": "2026-10-07",
+    "date_derniere_modification": "2026-10-07",
+    "statut": "publie",
+    "origine": {
+      "v1_id": "NEW_CUL_0232",
+      "famille": "NOUV",
+      "lot": "CUL",
+      "migration_note": "Rattachement par la matière V1 ; thème déduit de la catégorie V1. Difficulté estimée par heuristique, à confirmer en relecture. Ordre des propositions rééquilibré pour l'équilibre des bonnes réponses."
+    }
+  },
+  {
+    "id": "NOUV-CULT-0047",
+    "domaine": "culture_generale",
+    "theme": "Actualité",
+    "type": "single",
+    "question": "La 'Banque des Dépôts du Burkina' (BDB) a été créée en 2024 pour :",
+    "options": [
+      "Financer les projets souverains et sécuriser les fonds de l'État",
+      "Remplacer toutes les banques privées",
+      "Prêter aux fonctionnaires uniquement",
+      "Gérer l'or des particuliers"
+    ],
+    "reponses_correctes": "WzBd",
+    "explication": "Tm91dmVsbGUgaW5zdGl0dXRpb24gZmluYW5jacOocmUgcG91ciBsJ2luZMOpcGVuZGFuY2Ugw6ljb25vbWlxdWUu",
+    "difficulte": "facile",
+    "references": [],
+    "version": 1,
+    "date_creation": "2026-10-07",
+    "date_derniere_modification": "2026-10-07",
+    "statut": "publie",
+    "origine": {
+      "v1_id": "NEW_CUL_0233",
+      "famille": "NOUV",
+      "lot": "CUL",
+      "migration_note": "Rattachement par la matière V1 ; thème déduit de la catégorie V1. Difficulté estimée par heuristique, à confirmer en relecture. Ordre des propositions rééquilibré pour l'équilibre des bonnes réponses."
+    }
+  },
+  {
+    "id": "NOUV-CULT-0048",
+    "domaine": "culture_generale",
+    "theme": "Analyse économique et sociale",
+    "type": "single",
+    "question": "Quel est le port privilégié utilisé par le Mali et le Burkina depuis les tensions avec la CEDEAO ?",
+    "options": [
+      "Lagos",
+      "Conakry (Guinée)",
+      "Dakar",
+      "Abidjan"
+    ],
+    "reponses_correctes": "WzFd",
+    "explication": "TGEgR3VpbsOpZSBhIG1haW50ZW51IHNlcyBwb3J0cyBvdXZlcnRzIGF1eCBwYXlzIGRlIGwnQUVTIGVuIHNpZ25lIGRlIHNvbGlkYXJpdMOpLg==",
+    "difficulte": "facile",
+    "references": [],
+    "version": 1,
+    "date_creation": "2026-10-07",
+    "date_derniere_modification": "2026-10-07",
+    "statut": "publie",
+    "origine": {
+      "v1_id": "NEW_CUL_0234",
+      "famille": "NOUV",
+      "lot": "CUL",
+      "migration_note": "Rattachement par la matière V1 ; thème déduit de la catégorie V1. Difficulté estimée par heuristique, à confirmer en relecture. Ordre des propositions rééquilibré pour l'équilibre des bonnes réponses."
+    }
+  },
+  {
+    "id": "NOUV-CULT-0049",
+    "domaine": "culture_generale",
+    "theme": "Logique et raisonnement",
+    "type": "single",
+    "question": "Un train part de Ouaga à 8h à 100km/h. Un autre part à 9h à 120km/h. À quelle heure se croisent-ils ?",
+    "options": [
+      "14h",
+      "12h",
+      "Cela dépend de la distance",
+      "13h"
+    ],
+    "reponses_correctes": "WzJd",
+    "explication": "U2FucyBsYSBkaXN0YW5jZSB0b3RhbGUgb3UgbGEgZGlyZWN0aW9uIChtw6ptZSBzZW5zIG91IGZhY2Ugw6AgZmFjZSksIG9uIG5lIHBldXQgY2FsY3VsZXIgbGUgcG9pbnQgZGUgcmVuY29udHJlLg==",
+    "difficulte": "facile",
+    "references": [],
+    "version": 1,
+    "date_creation": "2026-10-07",
+    "date_derniere_modification": "2026-10-07",
+    "statut": "publie",
+    "origine": {
+      "v1_id": "NEW_CUL_0236",
+      "famille": "NOUV",
+      "lot": "CUL",
+      "migration_note": "Rattachement par la matière V1 ; thème déduit de la catégorie V1. Difficulté estimée par heuristique, à confirmer en relecture. Ordre des propositions rééquilibré pour l'équilibre des bonnes réponses."
+    }
+  },
+  {
+    "id": "NOUV-CULT-0050",
+    "domaine": "culture_generale",
+    "theme": "Psychotechnique",
+    "type": "single",
+    "question": "Si TOUT = 60, alors RIEN = ?",
+    "options": [
+      "100",
+      "42",
+      "0",
+      "54"
+    ],
+    "reponses_correctes": "WzNd",
+    "explication": "U29tbWUgZHUgcmFuZyBkZXMgbGV0dHJlcyA6IFIoMTgpK0koOSkrRSg1KStOKDE0KSA9IDQ2LiAoSWNpIGwnZXhwbGljYXRpb24gbG9naXF1ZSBlc3QgbGEgc29tbWUgYWxwaGFiw6l0aXF1ZSwgbGUgcsOpc3VsdGF0IHBldXQgdmFyaWVyIHNlbG9uIGxlIGNvZGFnZSwgbWFpcyBpY2kgUitJK0UrTj00Ni4uLiBjb3JyZWN0aW9uIDogMTgrOSs1KzE0PTQ2KS4=",
+    "difficulte": "facile",
+    "references": [],
+    "version": 1,
+    "date_creation": "2026-10-07",
+    "date_derniere_modification": "2026-10-07",
+    "statut": "publie",
+    "origine": {
+      "v1_id": "NEW_CUL_0237",
+      "famille": "NOUV",
+      "lot": "CUL",
+      "migration_note": "Rattachement par la matière V1 ; thème déduit de la catégorie V1. Difficulté estimée par heuristique, à confirmer en relecture. Ordre des propositions rééquilibré pour l'équilibre des bonnes réponses."
+    }
+  },
+  {
+    "id": "NOUV-CULT-0051",
+    "domaine": "culture_generale",
+    "theme": "Analyse économique et sociale",
+    "type": "single",
+    "question": "Le Burkina Faso a suspendu plusieurs médias occidentaux en 2024. Pourquoi ?",
+    "options": [
+      "Traitement jugé partial et manque d'éthique sur la situation sécuritaire",
+      "Manque de paiement de taxes",
+      "Fin de contrat",
+      "Pour promouvoir YouTube"
+    ],
+    "reponses_correctes": "WzBd",
+    "explication": "TWVzdXJlIGRlIHNvdXZlcmFpbmV0w6kgaW5mb3JtYXRpb25uZWxsZSBzZWxvbiBsZXMgYXV0b3JpdMOpcy4=",
+    "difficulte": "facile",
+    "references": [],
+    "version": 1,
+    "date_creation": "2026-10-07",
+    "date_derniere_modification": "2026-10-07",
+    "statut": "publie",
+    "origine": {
+      "v1_id": "NEW_CUL_0239",
+      "famille": "NOUV",
+      "lot": "CUL",
+      "migration_note": "Rattachement par la matière V1 ; thème déduit de la catégorie V1. Difficulté estimée par heuristique, à confirmer en relecture. Ordre des propositions rééquilibré pour l'équilibre des bonnes réponses."
+    }
+  },
+  {
+    "id": "NOUV-CULT-0052",
+    "domaine": "culture_generale",
+    "theme": "Analyse économique et sociale",
+    "type": "single",
+    "question": "Quel est l'organe suprême de la Confédération AES ?",
+    "options": [
+      "La Commission de l'AES",
+      "Le Collège des Chefs d'État",
+      "Le Conseil de Sécurité",
+      "Le Parlement"
+    ],
+    "reponses_correctes": "WzFd",
+    "explication": "SWwgcsOpdW5pdCBsZXMgUHLDqXNpZGVudHMgZHUgTWFsaSwgZHUgQnVya2luYSBldCBkdSBOaWdlciBwb3VyIGxlcyBkw6ljaXNpb25zIHN0cmF0w6lnaXF1ZXMu",
+    "difficulte": "facile",
+    "references": [],
+    "version": 1,
+    "date_creation": "2026-10-07",
+    "date_derniere_modification": "2026-10-07",
+    "statut": "publie",
+    "origine": {
+      "v1_id": "NEW_CUL_0281",
+      "famille": "NOUV",
+      "lot": "CUL",
+      "migration_note": "Rattachement par la matière V1 ; thème déduit de la catégorie V1. Difficulté estimée par heuristique, à confirmer en relecture. Ordre des propositions rééquilibré pour l'équilibre des bonnes réponses."
+    }
+  },
+  {
+    "id": "NOUV-CULT-0053",
+    "domaine": "culture_generale",
+    "theme": "Actualité",
+    "type": "single",
+    "question": "Le Burkina Faso a lancé en 2024 la construction d'une raffinerie de :",
+    "options": [
+      "Sucre",
+      "Pétrole",
+      "Or",
+      "Zinc"
+    ],
+    "reponses_correctes": "WzJd",
+    "explication": "U2l0dcOpZSDDoCBPdWFnYWRvdWdvdSwgcG91ciB0cmFuc2Zvcm1lciBsJ29yIGxvY2FsZW1lbnQgYXZhbnQgZXhwb3J0YXRpb24u",
+    "difficulte": "facile",
+    "references": [],
+    "version": 1,
+    "date_creation": "2026-10-07",
+    "date_derniere_modification": "2026-10-07",
+    "statut": "publie",
+    "origine": {
+      "v1_id": "NEW_CUL_0283",
+      "famille": "NOUV",
+      "lot": "CUL",
+      "migration_note": "Rattachement par la matière V1 ; thème déduit de la catégorie V1. Difficulté estimée par heuristique, à confirmer en relecture. Ordre des propositions rééquilibré pour l'équilibre des bonnes réponses."
+    }
+  },
+  {
+    "id": "NOUV-CULT-0054",
+    "domaine": "culture_generale",
+    "theme": "Analyse économique et sociale",
+    "type": "single",
+    "question": "Quelle ville a été désignée pour abriter la future Banque d'Investissement de l'AES ?",
+    "options": [
+      "Bamako",
+      "Mopti",
+      "Ouagadougou",
+      "Niamey"
+    ],
+    "reponses_correctes": "WzNd",
+    "explication": "UsOpcGFydGl0aW9uIGluc3RpdHV0aW9ubmVsbGUgYXUgc2VpbiBkZSBsYSBjb25mw6lkw6lyYXRpb24u",
+    "difficulte": "facile",
+    "references": [],
+    "version": 1,
+    "date_creation": "2026-10-07",
+    "date_derniere_modification": "2026-10-07",
+    "statut": "publie",
+    "origine": {
+      "v1_id": "NEW_CUL_0284",
+      "famille": "NOUV",
+      "lot": "CUL",
+      "migration_note": "Rattachement par la matière V1 ; thème déduit de la catégorie V1. Difficulté estimée par heuristique, à confirmer en relecture. Ordre des propositions rééquilibré pour l'équilibre des bonnes réponses."
+    }
+  },
+  {
+    "id": "NOUV-CULT-0055",
+    "domaine": "culture_generale",
+    "theme": "Logique et raisonnement",
+    "type": "single",
+    "question": "Si tous les AES sont souverains et que le Burkina est un AES, alors :",
+    "options": [
+      "Le Burkina est souverain",
+      "Le Burkina n'est pas souverain",
+      "Le Mali est souverain",
+      "Aucune conclusion"
+    ],
+    "reponses_correctes": "WzBd",
+    "explication": "U3lsbG9naXNtZSBjbGFzc2lxdWUgKEE9QiwgQz1BIGRvbmMgQz1CKS4=",
+    "difficulte": "facile",
+    "references": [],
+    "version": 1,
+    "date_creation": "2026-10-07",
+    "date_derniere_modification": "2026-10-07",
+    "statut": "publie",
+    "origine": {
+      "v1_id": "NEW_CUL_0287",
+      "famille": "NOUV",
+      "lot": "CUL",
+      "migration_note": "Rattachement par la matière V1 ; thème déduit de la catégorie V1. Difficulté estimée par heuristique, à confirmer en relecture. Ordre des propositions rééquilibré pour l'équilibre des bonnes réponses."
+    }
+  },
+  {
+    "id": "NOUV-CULT-0056",
+    "domaine": "culture_generale",
+    "theme": "Analyse économique et sociale",
+    "type": "single",
+    "question": "Le projet de communication de l'AES prévoit la création d'une chaîne commune appelée :",
+    "options": [
+      "La Voix de la Confédération",
+      "AES TV",
+      "Télé Sahel",
+      "Sahel Vision"
+    ],
+    "reponses_correctes": "WzFd",
+    "explication": "UG91ciBjb250cmVyIGxlcyByw6ljaXRzIG3DqWRpYXRpcXVlcyBleHTDqXJpZXVycy4=",
+    "difficulte": "facile",
+    "references": [],
+    "version": 1,
+    "date_creation": "2026-10-07",
+    "date_derniere_modification": "2026-10-07",
+    "statut": "publie",
+    "origine": {
+      "v1_id": "NEW_CUL_0288",
+      "famille": "NOUV",
+      "lot": "CUL",
+      "migration_note": "Rattachement par la matière V1 ; thème déduit de la catégorie V1. Difficulté estimée par heuristique, à confirmer en relecture. Ordre des propositions rééquilibré pour l'équilibre des bonnes réponses."
+    }
+  },
+  {
+    "id": "NOUV-CULT-0057",
+    "domaine": "culture_generale",
+    "theme": "Actualité",
+    "type": "single",
+    "question": "Qui est le porte-parole du gouvernement burkinabè actuel (2024-2025) ?",
+    "options": [
+      "Bassolma Bazié",
+      "Olivia Rouamba",
+      "Rimtalba Jean Emmanuel Ouédraogo",
+      "Jean-Emmanuel Ouédraogo"
+    ],
+    "reponses_correctes": "WzJd",
+    "explication": "TWluaXN0cmUgZCfDiXRhdCwgZGUgbGEgQ29tbXVuaWNhdGlvbiwgZGUgbGEgQ3VsdHVyZSwgZGVzIEFydHMgZXQgZHUgVG91cmlzbWUu",
+    "difficulte": "facile",
+    "references": [],
+    "version": 1,
+    "date_creation": "2026-10-07",
+    "date_derniere_modification": "2026-10-07",
+    "statut": "publie",
+    "origine": {
+      "v1_id": "NEW_CUL_0289",
+      "famille": "NOUV",
+      "lot": "CUL",
+      "migration_note": "Rattachement par la matière V1 ; thème déduit de la catégorie V1. Difficulté estimée par heuristique, à confirmer en relecture. Ordre des propositions rééquilibré pour l'équilibre des bonnes réponses."
+    }
+  },
+  {
+    "id": "NOUV-CULT-0058",
+    "domaine": "culture_generale",
+    "theme": "Analyse économique et sociale",
+    "type": "single",
+    "question": "Quel pays de l'AES est le plus grand producteur de coton ?",
+    "options": [
+      "Burkina Faso",
+      "Mali",
+      "Niger",
+      "Le Mali et le Burkina (alternativement)"
+    ],
+    "reponses_correctes": "WzNd",
+    "explication": "TGUgTWFsaSBldCBsZSBCdXJraW5hIHNlIGRpc3B1dGVudCBzb3V2ZW50IGxhIDHDqHJlIHBsYWNlIGVuIEFmcmlxdWUgZGUgbCdPdWVzdC4=",
+    "difficulte": "facile",
+    "references": [],
+    "version": 1,
+    "date_creation": "2026-10-07",
+    "date_derniere_modification": "2026-10-07",
+    "statut": "publie",
+    "origine": {
+      "v1_id": "NEW_CUL_0292",
+      "famille": "NOUV",
+      "lot": "CUL",
+      "migration_note": "Rattachement par la matière V1 ; thème déduit de la catégorie V1. Difficulté estimée par heuristique, à confirmer en relecture. Ordre des propositions rééquilibré pour l'équilibre des bonnes réponses."
+    }
+  },
+  {
+    "id": "NOUV-CULT-0059",
+    "domaine": "culture_generale",
+    "theme": "Logique et raisonnement",
+    "type": "single",
+    "question": "Complétez la suite : 2, 4, 8, 16, 32, ...",
+    "options": [
+      "64",
+      "60",
+      "48",
+      "128"
+    ],
+    "reponses_correctes": "WzBd",
+    "explication": "UHJvZ3Jlc3Npb24gZ8Opb23DqXRyaXF1ZSBkZSByYWlzb24gMiAocHVpc3NhbmNlcyBkZSAyKS4=",
+    "difficulte": "facile",
+    "references": [],
+    "version": 1,
+    "date_creation": "2026-10-07",
+    "date_derniere_modification": "2026-10-07",
+    "statut": "publie",
+    "origine": {
+      "v1_id": "NEW_CUL_0293",
+      "famille": "NOUV",
+      "lot": "CUL",
+      "migration_note": "Rattachement par la matière V1 ; thème déduit de la catégorie V1. Difficulté estimée par heuristique, à confirmer en relecture. Ordre des propositions rééquilibré pour l'équilibre des bonnes réponses."
+    }
+  },
+  {
+    "id": "NOUV-CULT-0060",
+    "domaine": "culture_generale",
+    "theme": "Psychotechnique",
+    "type": "single",
+    "question": "Si 'BLEU' est 4, 'ROUGE' est 5, 'ORANGE' est 6, alors 'VIOLET' est :",
+    "options": [
+      "5",
+      "6",
+      "8",
+      "7"
+    ],
+    "reponses_correctes": "WzFd",
+    "explication": "TGUgbm9tYnJlIGNvcnJlc3BvbmQgYXUgbm9tYnJlIGRlIGxldHRyZXMgZGFucyBsZSBtb3Qu",
+    "difficulte": "facile",
+    "references": [],
+    "version": 1,
+    "date_creation": "2026-10-07",
+    "date_derniere_modification": "2026-10-07",
+    "statut": "publie",
+    "origine": {
+      "v1_id": "NEW_CUL_0294",
+      "famille": "NOUV",
+      "lot": "CUL",
+      "migration_note": "Rattachement par la matière V1 ; thème déduit de la catégorie V1. Difficulté estimée par heuristique, à confirmer en relecture. Ordre des propositions rééquilibré pour l'équilibre des bonnes réponses."
+    }
+  },
+  {
+    "id": "NOUV-CULT-0061",
+    "domaine": "culture_generale",
+    "theme": "Actualité",
+    "type": "single",
+    "question": "L'Offensive Agropastorale 2023-2025 au Burkina vise la souveraineté sur quel produit en priorité ?",
+    "options": [
+      "Le Vin",
+      "Le Café",
+      "Le Riz",
+      "Le Blé"
+    ],
+    "reponses_correctes": "WzJd",
+    "explication": "TGUgcml6IGVzdCBsJ3VuIGRlcyBwaWxpZXJzIHBvdXIgcsOpZHVpcmUgbGVzIGltcG9ydGF0aW9ucyBjb8O7dGV1c2VzLg==",
+    "difficulte": "facile",
+    "references": [],
+    "version": 1,
+    "date_creation": "2026-10-07",
+    "date_derniere_modification": "2026-10-07",
+    "statut": "publie",
+    "origine": {
+      "v1_id": "NEW_CUL_0295",
+      "famille": "NOUV",
+      "lot": "CUL",
+      "migration_note": "Rattachement par la matière V1 ; thème déduit de la catégorie V1. Difficulté estimée par heuristique, à confirmer en relecture. Ordre des propositions rééquilibré pour l'équilibre des bonnes réponses."
+    }
+  },
+  {
+    "id": "NOUV-CULT-0062",
+    "domaine": "culture_generale",
+    "theme": "Analyse économique et sociale",
+    "type": "single",
+    "question": "Quel protocole de l'AES permet l'assistance militaire automatique en cas d'attaque ?",
+    "options": [
+      "Le pacte de non-agression",
+      "L'accord de Bamako",
+      "Le traité de Niamey",
+      "La Charte du Liptako-Gourma"
+    ],
+    "reponses_correctes": "WzNd",
+    "explication": "Qydlc3QgbGEgYmFzZSBqdXJpZGlxdWUgZGUgbCdlbnRyYWlkZSBtaWxpdGFpcmUgZGUgbCdBRVMu",
+    "difficulte": "facile",
+    "references": [],
+    "version": 1,
+    "date_creation": "2026-10-07",
+    "date_derniere_modification": "2026-10-07",
+    "statut": "publie",
+    "origine": {
+      "v1_id": "NEW_CUL_0297",
+      "famille": "NOUV",
+      "lot": "CUL",
+      "migration_note": "Rattachement par la matière V1 ; thème déduit de la catégorie V1. Difficulté estimée par heuristique, à confirmer en relecture. Ordre des propositions rééquilibré pour l'équilibre des bonnes réponses."
+    }
+  },
+  {
+    "id": "NOUV-CULT-0063",
+    "domaine": "culture_generale",
+    "theme": "Logique et raisonnement",
+    "type": "single",
+    "question": "Un avion s'écrase exactement sur la frontière Mali-Burkina. Où enterre-t-on les rescapés ?",
+    "options": [
+      "On n'enterre pas les rescapés",
+      "Moitié-moitié",
+      "Au Burkina",
+      "Au Mali"
+    ],
+    "reponses_correctes": "WzBd",
+    "explication": "UGnDqGdlIGNsYXNzaXF1ZSA6IGxlcyByZXNjYXDDqXMgc29udCB2aXZhbnRzICE=",
+    "difficulte": "facile",
+    "references": [],
+    "version": 1,
+    "date_creation": "2026-10-07",
+    "date_derniere_modification": "2026-10-07",
+    "statut": "publie",
+    "origine": {
+      "v1_id": "NEW_CUL_0298",
+      "famille": "NOUV",
+      "lot": "CUL",
+      "migration_note": "Rattachement par la matière V1 ; thème déduit de la catégorie V1. Difficulté estimée par heuristique, à confirmer en relecture. Ordre des propositions rééquilibré pour l'équilibre des bonnes réponses."
+    }
+  },
+  {
+    "id": "NOUV-CULT-0064",
+    "domaine": "culture_generale",
+    "theme": "Psychotechnique",
+    "type": "single",
+    "question": "Trouvez l'intrus : Méthane, Éthane, Propane, Éthène",
+    "options": [
+      "Éthane",
+      "Éthène",
+      "Propane",
+      "Méthane"
+    ],
+    "reponses_correctes": "WzFd",
+    "explication": "TGVzIHRyb2lzIHByZW1pZXJzIHNvbnQgZGVzIGFsY2FuZXMgKGxpYWlzb25zIHNpbXBsZXMpLCBsJ8OpdGjDqG5lIGVzdCB1biBhbGPDqG5lIChsaWFpc29uIGRvdWJsZSku",
+    "difficulte": "facile",
+    "references": [],
+    "version": 1,
+    "date_creation": "2026-10-07",
+    "date_derniere_modification": "2026-10-07",
+    "statut": "publie",
+    "origine": {
+      "v1_id": "NEW_CUL_0300",
+      "famille": "NOUV",
+      "lot": "CUL",
+      "migration_note": "Rattachement par la matière V1 ; thème déduit de la catégorie V1. Difficulté estimée par heuristique, à confirmer en relecture. Ordre des propositions rééquilibré pour l'équilibre des bonnes réponses."
+    }
+  },
+  {
+    "id": "NOUV-CULT-0065",
+    "domaine": "culture_generale",
+    "theme": "Analyse économique et sociale",
+    "type": "single",
+    "question": "Le retrait de l'AES de la CEDEAO est qualifié par les trois pays de :",
+    "options": [
+      "Demande de renégociation",
+      "Retrait avec délai de 1 an",
+      "Retrait immédiat et irréversible",
+      "Suspension temporaire"
+    ],
+    "reponses_correctes": "WzJd",
+    "explication": "TGVzIGNvbW11bmlxdcOpcyBvZmZpY2llbHMgZHUgMjggamFudmllciAyMDI0IGluc2lzdGVudCBzdXIgbCdpcnLDqXZlcnNpYmlsaXTDqS4=",
+    "difficulte": "facile",
+    "references": [],
+    "version": 1,
+    "date_creation": "2026-10-07",
+    "date_derniere_modification": "2026-10-07",
+    "statut": "publie",
+    "origine": {
+      "v1_id": "NEW_CUL_0342",
+      "famille": "NOUV",
+      "lot": "CUL",
+      "migration_note": "Rattachement par la matière V1 ; thème déduit de la catégorie V1. Difficulté estimée par heuristique, à confirmer en relecture. Ordre des propositions rééquilibré pour l'équilibre des bonnes réponses."
+    }
+  },
+  {
+    "id": "NOUV-CULT-0066",
+    "domaine": "culture_generale",
+    "theme": "Actualité",
+    "type": "single",
+    "question": "Qui est le Ministre de la Défense et des Anciens Combattants du Burkina (2024-2025) ?",
+    "options": [
+      "Capitaine Ibrahim Traoré",
+      "Bassolma Bazié",
+      "Simon-Pierre Boussim",
+      "Général Kassoum Coulibaly"
+    ],
+    "reponses_correctes": "WzNd",
+    "explication": "TGUgR8OpbsOpcmFsIGRlIEJyaWdhZGUgS2Fzc291bSBDb3VsaWJhbHkgb2NjdXBlIGNlIHBvc3RlIHN0cmF0w6lnaXF1ZS4=",
+    "difficulte": "facile",
+    "references": [],
+    "version": 1,
+    "date_creation": "2026-10-07",
+    "date_derniere_modification": "2026-10-07",
+    "statut": "publie",
+    "origine": {
+      "v1_id": "NEW_CUL_0343",
+      "famille": "NOUV",
+      "lot": "CUL",
+      "migration_note": "Rattachement par la matière V1 ; thème déduit de la catégorie V1. Difficulté estimée par heuristique, à confirmer en relecture. Ordre des propositions rééquilibré pour l'équilibre des bonnes réponses."
+    }
+  },
+  {
+    "id": "NOUV-CULT-0067",
+    "domaine": "culture_generale",
+    "theme": "Analyse économique et sociale",
+    "type": "single",
+    "question": "L'Espace AES dispose d'un potentiel immense en énergies renouvelables, surtout :",
+    "options": [
+      "L'énergie solaire",
+      "L'énergie géothermique",
+      "L'énergie éolienne uniquement",
+      "L'énergie marémotrice"
+    ],
+    "reponses_correctes": "WzBd",
+    "explication": "TCdlbnNvbGVpbGxlbWVudCBleGNlcHRpb25uZWwgZHUgU2FoZWwgZXN0IGF1IGPFk3VyIGRlcyBwcm9qZXRzIGRlIHNvdXZlcmFpbmV0w6kgw6luZXJnw6l0aXF1ZS4=",
+    "difficulte": "facile",
+    "references": [],
+    "version": 1,
+    "date_creation": "2026-10-07",
+    "date_derniere_modification": "2026-10-07",
+    "statut": "publie",
+    "origine": {
+      "v1_id": "NEW_CUL_0345",
+      "famille": "NOUV",
+      "lot": "CUL",
+      "migration_note": "Rattachement par la matière V1 ; thème déduit de la catégorie V1. Difficulté estimée par heuristique, à confirmer en relecture. Ordre des propositions rééquilibré pour l'équilibre des bonnes réponses."
+    }
+  },
+  {
+    "id": "NOUV-CULT-0068",
+    "domaine": "culture_generale",
+    "theme": "Logique et raisonnement",
+    "type": "single",
+    "question": "Complétez : 1, 3, 6, 10, 15, ...",
+    "options": [
+      "25",
+      "21",
+      "18",
+      "20"
+    ],
+    "reponses_correctes": "WzFd",
+    "explication": "T24gYWpvdXRlICsyLCArMywgKzQsICs1Li4uIGRvbmMgKzYgw6AgMTUgPSAyMSAoTm9tYnJlcyB0cmlhbmd1bGFpcmVzKS4=",
+    "difficulte": "facile",
+    "references": [],
+    "version": 1,
+    "date_creation": "2026-10-07",
+    "date_derniere_modification": "2026-10-07",
+    "statut": "publie",
+    "origine": {
+      "v1_id": "NEW_CUL_0347",
+      "famille": "NOUV",
+      "lot": "CUL",
+      "migration_note": "Rattachement par la matière V1 ; thème déduit de la catégorie V1. Difficulté estimée par heuristique, à confirmer en relecture. Ordre des propositions rééquilibré pour l'équilibre des bonnes réponses."
+    }
+  },
+  {
+    "id": "NOUV-CULT-0069",
+    "domaine": "culture_generale",
+    "theme": "Actualité",
+    "type": "single",
+    "question": "Le Burkina Faso a créé l'Agence Burkinabè de l'Investissement Communautaire (ABIC) pour :",
+    "options": [
+      "Vendre des voitures",
+      "Taxer les paysans",
+      "Soutenir l'entrepreneuriat populaire (APEC)",
+      "Aider les banques étrangères"
+    ],
+    "reponses_correctes": "WzJd",
+    "explication": "T3V0aWwgZmluYW5jaWVyIHBvdXIgbGUgZMOpdmVsb3BwZW1lbnQgZW5kb2fDqG5lLg==",
+    "difficulte": "facile",
+    "references": [],
+    "version": 1,
+    "date_creation": "2026-10-07",
+    "date_derniere_modification": "2026-10-07",
+    "statut": "publie",
+    "origine": {
+      "v1_id": "NEW_CUL_0348",
+      "famille": "NOUV",
+      "lot": "CUL",
+      "migration_note": "Rattachement par la matière V1 ; thème déduit de la catégorie V1. Difficulté estimée par heuristique, à confirmer en relecture. Ordre des propositions rééquilibré pour l'équilibre des bonnes réponses."
+    }
+  },
+  {
+    "id": "NOUV-CULT-0070",
+    "domaine": "culture_generale",
+    "theme": "Analyse économique et sociale",
+    "type": "single",
+    "question": "Quel pays de l'AES possède la plus grande réserve de pétrole prouvée ?",
+    "options": [
+      "Mali",
+      "Sénégal",
+      "Burkina Faso",
+      "Niger"
+    ],
+    "reponses_correctes": "WzNd",
+    "explication": "TGUgTmlnZXIgZXN0IHVuIHBheXMgcHJvZHVjdGV1ciBldCBleHBvcnRhdGV1ciB2aWEgbGUgcGlwZWxpbmUgdmVycyBsZSBCw6luaW4u",
+    "difficulte": "facile",
+    "references": [],
+    "version": 1,
+    "date_creation": "2026-10-07",
+    "date_derniere_modification": "2026-10-07",
+    "statut": "publie",
+    "origine": {
+      "v1_id": "NEW_CUL_0351",
+      "famille": "NOUV",
+      "lot": "CUL",
+      "migration_note": "Rattachement par la matière V1 ; thème déduit de la catégorie V1. Difficulté estimée par heuristique, à confirmer en relecture. Ordre des propositions rééquilibré pour l'équilibre des bonnes réponses."
+    }
+  },
+  {
+    "id": "NOUV-CULT-0071",
+    "domaine": "culture_generale",
+    "theme": "Logique et raisonnement",
+    "type": "single",
+    "question": "Si 5 poules pondent 5 œufs en 5 jours, combien d'œufs pondent 100 poules en 100 jours ?",
+    "options": [
+      "2000",
+      "500",
+      "10000",
+      "100"
+    ],
+    "reponses_correctes": "WzBd",
+    "explication": "MSBwb3VsZSBwb25kIDEgxZN1ZiBlbiA1IGpvdXJzLiBEb25jIGVuIDEwMCBqb3VycywgMSBwb3VsZSBwb25kIDIwIMWTdWZzLiAxMDAgcG91bGVzIHBvbmRlbnQgMTAwKjIwID0gMjAwMCDFk3Vmcy4=",
+    "difficulte": "intermediaire",
+    "references": [],
+    "version": 1,
+    "date_creation": "2026-10-07",
+    "date_derniere_modification": "2026-10-07",
+    "statut": "publie",
+    "origine": {
+      "v1_id": "NEW_CUL_0352",
+      "famille": "NOUV",
+      "lot": "CUL",
+      "migration_note": "Rattachement par la matière V1 ; thème déduit de la catégorie V1. Difficulté estimée par heuristique, à confirmer en relecture. Ordre des propositions rééquilibré pour l'équilibre des bonnes réponses."
+    }
+  },
+  {
+    "id": "NOUV-CULT-0072",
+    "domaine": "culture_generale",
+    "theme": "Analyse économique et sociale",
+    "type": "single",
+    "question": "Le Mali, le Burkina et le Niger partagent une zone géographique instable appelée :",
+    "options": [
+      "Le désert du Kalahari",
+      "Le Liptako-Gourma (Zone des trois frontières)",
+      "Le Fouta Djallon",
+      "Le bassin du Congo"
+    ],
+    "reponses_correctes": "WzFd",
+    "explication": "Q8WTdXIgb3DDqXJhdGlvbm5lbCBkZSBsYSBsdXR0ZSBjb250cmUgbGUgdGVycm9yaXNtZSBkZSBsJ0FFUy4=",
+    "difficulte": "facile",
+    "references": [],
+    "version": 1,
+    "date_creation": "2026-10-07",
+    "date_derniere_modification": "2026-10-07",
+    "statut": "publie",
+    "origine": {
+      "v1_id": "NEW_CUL_0354",
+      "famille": "NOUV",
+      "lot": "CUL",
+      "migration_note": "Rattachement par la matière V1 ; thème déduit de la catégorie V1. Difficulté estimée par heuristique, à confirmer en relecture. Ordre des propositions rééquilibré pour l'équilibre des bonnes réponses."
+    }
+  },
+  {
+    "id": "NOUV-CULT-0073",
+    "domaine": "culture_generale",
+    "theme": "Actualité",
+    "type": "single",
+    "question": "Quel événement culturel mondial se tient à Ouagadougou les années impaires ?",
+    "options": [
+      "SNC",
+      "SIAO",
+      "FESPACO",
+      "FITMO"
+    ],
+    "reponses_correctes": "WzJd",
+    "explication": "TGUgRkVTUEFDTyAoQ2luw6ltYSkgYSBsaWV1IGxlcyBhbm7DqWVzIGltcGFpcmVzLCBsZSBTSUFPIChBcnRpc2FuYXQpIGxlcyBhbm7DqWVzIHBhaXJlcy4=",
+    "difficulte": "facile",
+    "references": [],
+    "version": 1,
+    "date_creation": "2026-10-07",
+    "date_derniere_modification": "2026-10-07",
+    "statut": "publie",
+    "origine": {
+      "v1_id": "NEW_CUL_0355",
+      "famille": "NOUV",
+      "lot": "CUL",
+      "migration_note": "Rattachement par la matière V1 ; thème déduit de la catégorie V1. Difficulté estimée par heuristique, à confirmer en relecture. Ordre des propositions rééquilibré pour l'équilibre des bonnes réponses."
+    }
+  },
+  {
+    "id": "NOUV-CULT-0074",
+    "domaine": "culture_generale",
+    "theme": "Psychotechnique",
+    "type": "single",
+    "question": "Trouvez l'intrus : Triangle, Carré, Cercle, Losange",
+    "options": [
+      "Triangle",
+      "Losange",
+      "Carré",
+      "Cercle"
+    ],
+    "reponses_correctes": "WzNd",
+    "explication": "TGUgY2VyY2xlIG4nZXN0IHBhcyB1biBwb2x5Z29uZSAocGFzIGRlIGPDtHTDqXMgcmVjdGlsaWduZXMpLg==",
+    "difficulte": "facile",
+    "references": [],
+    "version": 1,
+    "date_creation": "2026-10-07",
+    "date_derniere_modification": "2026-10-07",
+    "statut": "publie",
+    "origine": {
+      "v1_id": "NEW_CUL_0356",
+      "famille": "NOUV",
+      "lot": "CUL",
+      "migration_note": "Rattachement par la matière V1 ; thème déduit de la catégorie V1. Difficulté estimée par heuristique, à confirmer en relecture. Ordre des propositions rééquilibré pour l'équilibre des bonnes réponses."
+    }
+  },
+  {
+    "id": "NOUV-CULT-0075",
+    "domaine": "culture_generale",
+    "theme": "Analyse économique et sociale",
+    "type": "single",
+    "question": "Quel chef d'État préside actuellement (début 2024) le Mali ?",
+    "options": [
+      "Colonel Assimi Goïta",
+      "Ibrahim Boubacar Keïta",
+      "Choguel Maïga",
+      "Abdoulaye Diop"
+    ],
+    "reponses_correctes": "WzBd",
+    "explication": "QXNzaW1pIEdvw690YSBlc3QgbGUgUHLDqXNpZGVudCBkZSBsYSBUcmFuc2l0aW9uIGR1IE1hbGku",
+    "difficulte": "facile",
+    "references": [],
+    "version": 1,
+    "date_creation": "2026-10-07",
+    "date_derniere_modification": "2026-10-07",
+    "statut": "publie",
+    "origine": {
+      "v1_id": "NEW_CUL_0358",
+      "famille": "NOUV",
+      "lot": "CUL",
+      "migration_note": "Rattachement par la matière V1 ; thème déduit de la catégorie V1. Difficulté estimée par heuristique, à confirmer en relecture. Ordre des propositions rééquilibré pour l'équilibre des bonnes réponses."
+    }
+  },
+  {
+    "id": "NOUV-CULT-0076",
+    "domaine": "culture_generale",
+    "theme": "Logique et raisonnement",
+    "type": "single",
+    "question": "Le père de Marie a 5 filles : Lala, Lele, Lili, Lolo. Quel est le nom de la 5ème ?",
+    "options": [
+      "Lulu",
+      "Marie",
+      "Lela",
+      "Lyli"
+    ],
+    "reponses_correctes": "WzFd",
+    "explication": "Qydlc3QgJ2xlIHDDqHJlIGRlIE1hcmllJy4=",
+    "difficulte": "facile",
+    "references": [],
+    "version": 1,
+    "date_creation": "2026-10-07",
+    "date_derniere_modification": "2026-10-07",
+    "statut": "publie",
+    "origine": {
+      "v1_id": "NEW_CUL_0359",
+      "famille": "NOUV",
+      "lot": "CUL",
+      "migration_note": "Rattachement par la matière V1 ; thème déduit de la catégorie V1. Difficulté estimée par heuristique, à confirmer en relecture. Ordre des propositions rééquilibré pour l'équilibre des bonnes réponses."
+    }
+  },
+  {
+    "id": "NOUV-CULT-0077",
+    "domaine": "culture_generale",
+    "theme": "Analyse économique et sociale",
+    "type": "single",
+    "question": "Quel pays de l'AES est le plus grand producteur de bétail (cheptel) ?",
+    "options": [
+      "Burkina Faso",
+      "Togo",
+      "Mali",
+      "Niger"
+    ],
+    "reponses_correctes": "WzJd",
+    "explication": "TGUgTWFsaSBwb3Nzw6hkZSBsJ3VuIGRlcyBjaGVwdGVscyBsZXMgcGx1cyBpbXBvcnRhbnRzIGQnQWZyaXF1ZSBkZSBsJ091ZXN0Lg==",
+    "difficulte": "facile",
+    "references": [],
+    "version": 1,
+    "date_creation": "2026-10-07",
+    "date_derniere_modification": "2026-10-07",
+    "statut": "publie",
+    "origine": {
+      "v1_id": "NEW_CUL_0402",
+      "famille": "NOUV",
+      "lot": "CUL",
+      "migration_note": "Rattachement par la matière V1 ; thème déduit de la catégorie V1. Difficulté estimée par heuristique, à confirmer en relecture. Ordre des propositions rééquilibré pour l'équilibre des bonnes réponses."
+    }
+  },
+  {
+    "id": "NOUV-CULT-0078",
+    "domaine": "culture_generale",
+    "theme": "Actualité",
+    "type": "single",
+    "question": "Le projet 'Sira' de l'AES vise à renforcer l'interconnexion :",
+    "options": [
+      "Maritime uniquement",
+      "Spatiale",
+      "Bancaire uniquement",
+      "Numérique et ferroviaire"
+    ],
+    "reponses_correctes": "WzNd",
+    "explication": "TGUgZMOpdmVsb3BwZW1lbnQgZGVzIGluZnJhc3RydWN0dXJlcyBkZSB0cmFuc3BvcnQgZXQgZGUgZGF0YSBlc3QgYXUgY8WTdXIgZGUgbCdBRVMu",
+    "difficulte": "facile",
+    "references": [],
+    "version": 1,
+    "date_creation": "2026-10-07",
+    "date_derniere_modification": "2026-10-07",
+    "statut": "publie",
+    "origine": {
+      "v1_id": "NEW_CUL_0403",
+      "famille": "NOUV",
+      "lot": "CUL",
+      "migration_note": "Rattachement par la matière V1 ; thème déduit de la catégorie V1. Difficulté estimée par heuristique, à confirmer en relecture. Ordre des propositions rééquilibré pour l'équilibre des bonnes réponses."
+    }
+  },
+  {
+    "id": "NOUV-CULT-0079",
+    "domaine": "culture_generale",
+    "theme": "Analyse économique et sociale",
+    "type": "single",
+    "question": "En 2024, quel pays de l'AES a inauguré une usine de transformation d'uranium ?",
+    "options": [
+      "Aucun pour l'instant",
+      "Mali",
+      "Niger",
+      "Burkina Faso"
+    ],
+    "reponses_correctes": "WzBd",
+    "explication": "TGUgTmlnZXIgZXh0cmFpdCBsJ3VyYW5pdW0gbWFpcyBsZSBwcm9qZXQgZGUgdHJhbnNmb3JtYXRpb24gbG9jYWxlIGVzdCBlbiBkaXNjdXNzaW9uIHN0cmF0w6lnaXF1ZSAoMjAyNS0yMDI2KS4=",
+    "difficulte": "facile",
+    "references": [],
+    "version": 1,
+    "date_creation": "2026-10-07",
+    "date_derniere_modification": "2026-10-07",
+    "statut": "publie",
+    "origine": {
+      "v1_id": "NEW_CUL_0405",
+      "famille": "NOUV",
+      "lot": "CUL",
+      "migration_note": "Rattachement par la matière V1 ; thème déduit de la catégorie V1. Difficulté estimée par heuristique, à confirmer en relecture. Ordre des propositions rééquilibré pour l'équilibre des bonnes réponses."
+    }
+  },
+  {
+    "id": "NOUV-CULT-0080",
+    "domaine": "culture_generale",
+    "theme": "Logique et raisonnement",
+    "type": "single",
+    "question": "Quel mot complète : 'Sommet' est à 'Montagne' ce que 'Fond' est à ... ?",
+    "options": [
+      "Ciel",
+      "Mer",
+      "Vallée",
+      "Route"
+    ],
+    "reponses_correctes": "WzFd",
+    "explication": "TGUgc29tbWV0IGVzdCBsZSBwb2ludCBoYXV0LCBsZSBmb25kIGVzdCBsZSBwb2ludCBiYXMu",
+    "difficulte": "facile",
+    "references": [],
+    "version": 1,
+    "date_creation": "2026-10-07",
+    "date_derniere_modification": "2026-10-07",
+    "statut": "publie",
+    "origine": {
+      "v1_id": "NEW_CUL_0408",
+      "famille": "NOUV",
+      "lot": "CUL",
+      "migration_note": "Rattachement par la matière V1 ; thème déduit de la catégorie V1. Difficulté estimée par heuristique, à confirmer en relecture. Ordre des propositions rééquilibré pour l'équilibre des bonnes réponses."
+    }
+  },
+  {
+    "id": "NOUV-CULT-0081",
+    "domaine": "culture_generale",
+    "theme": "Analyse économique et sociale",
+    "type": "single",
+    "question": "Quel est l'un des objectifs de l'AES face aux sanctions internationales ?",
+    "options": [
+      "Arrêter le commerce",
+      "Rejoindre l'UE",
+      "La création d'un système de paiement souverain et indépendant du SWIFT",
+      "Demander l'aide du FMI"
+    ],
+    "reponses_correctes": "WzJd",
+    "explication": "TCdhdXRvbm9taWUgZmluYW5jacOocmUgZXQgYmFuY2FpcmUgZXN0IHVuZSBwcmlvcml0w6kgZGUgbGEgQ29uZsOpZMOpcmF0aW9uLg==",
+    "difficulte": "facile",
+    "references": [],
+    "version": 1,
+    "date_creation": "2026-10-07",
+    "date_derniere_modification": "2026-10-07",
+    "statut": "publie",
+    "origine": {
+      "v1_id": "NEW_CUL_0409",
+      "famille": "NOUV",
+      "lot": "CUL",
+      "migration_note": "Rattachement par la matière V1 ; thème déduit de la catégorie V1. Difficulté estimée par heuristique, à confirmer en relecture. Ordre des propositions rééquilibré pour l'équilibre des bonnes réponses."
+    }
+  },
+  {
+    "id": "NOUV-CULT-0082",
+    "domaine": "culture_generale",
+    "theme": "Actualité",
+    "type": "single",
+    "question": "Le 'Fonds de Soutien Patriotique' (FSP) sert principalement à :",
+    "options": [
+      "Construire des cinémas",
+      "Payer les diplomates",
+      "Aider les pays voisins",
+      "Financer les VDP et l'équipement des forces armées"
+    ],
+    "reponses_correctes": "WzNd",
+    "explication": "QWxpbWVudMOpIHBhciBkZXMgdGF4ZXMgZXQgY29udHJpYnV0aW9ucyB2b2xvbnRhaXJlcyBwb3VyIGwnZWZmb3J0IGRlIGd1ZXJyZS4=",
+    "difficulte": "facile",
+    "references": [],
+    "version": 1,
+    "date_creation": "2026-10-07",
+    "date_derniere_modification": "2026-10-07",
+    "statut": "publie",
+    "origine": {
+      "v1_id": "NEW_CUL_0411",
+      "famille": "NOUV",
+      "lot": "CUL",
+      "migration_note": "Rattachement par la matière V1 ; thème déduit de la catégorie V1. Difficulté estimée par heuristique, à confirmer en relecture. Ordre des propositions rééquilibré pour l'équilibre des bonnes réponses."
+    }
+  },
+  {
+    "id": "NOUV-CULT-0083",
+    "domaine": "culture_generale",
+    "theme": "Logique et raisonnement",
+    "type": "single",
+    "question": "Complétez : 12, 24, 36, 48, ...",
+    "options": [
+      "60",
+      "72",
+      "58",
+      "50"
+    ],
+    "reponses_correctes": "WzBd",
+    "explication": "VGFibGUgZGUgbXVsdGlwbGljYXRpb24gcGFyIDEyLg==",
+    "difficulte": "facile",
+    "references": [],
+    "version": 1,
+    "date_creation": "2026-10-07",
+    "date_derniere_modification": "2026-10-07",
+    "statut": "publie",
+    "origine": {
+      "v1_id": "NEW_CUL_0413",
+      "famille": "NOUV",
+      "lot": "CUL",
+      "migration_note": "Rattachement par la matière V1 ; thème déduit de la catégorie V1. Difficulté estimée par heuristique, à confirmer en relecture. Ordre des propositions rééquilibré pour l'équilibre des bonnes réponses."
+    }
+  },
+  {
+    "id": "NOUV-CULT-0084",
+    "domaine": "culture_generale",
+    "theme": "Psychotechnique",
+    "type": "single",
+    "question": "Trouvez l'intrus : Radio, Journal, Livre, Télévision",
+    "options": [
+      "Radio",
+      "Livre",
+      "Télévision",
+      "Journal"
+    ],
+    "reponses_correctes": "WzFd",
+    "explication": "TGUgbGl2cmUgbidlc3QgcGFzIHVuIG3DqWRpYSBww6lyaW9kaXF1ZSBvdSBkJ2FjdHVhbGl0w6kgZGlyZWN0ZSwgY29udHJhaXJlbWVudCBhdXggYXV0cmVzLg==",
+    "difficulte": "facile",
+    "references": [],
+    "version": 1,
+    "date_creation": "2026-10-07",
+    "date_derniere_modification": "2026-10-07",
+    "statut": "publie",
+    "origine": {
+      "v1_id": "NEW_CUL_0414",
+      "famille": "NOUV",
+      "lot": "CUL",
+      "migration_note": "Rattachement par la matière V1 ; thème déduit de la catégorie V1. Difficulté estimée par heuristique, à confirmer en relecture. Ordre des propositions rééquilibré pour l'équilibre des bonnes réponses."
+    }
+  },
+  {
+    "id": "NOUV-CULT-0085",
+    "domaine": "culture_generale",
+    "theme": "Analyse économique et sociale",
+    "type": "single",
+    "question": "Quelle est la principale ressource exportée par le Burkina Faso en valeur ?",
+    "options": [
+      "Le Coton",
+      "Le Zinc",
+      "L'Or",
+      "Le Sésame"
+    ],
+    "reponses_correctes": "WzJd",
+    "explication": "TCdvciByZXByw6lzZW50ZSBwbHVzIGRlIDcwJSBkZXMgcmVjZXR0ZXMgZCdleHBvcnRhdGlvbiBkdSBwYXlzLg==",
+    "difficulte": "facile",
+    "references": [],
+    "version": 1,
+    "date_creation": "2026-10-07",
+    "date_derniere_modification": "2026-10-07",
+    "statut": "publie",
+    "origine": {
+      "v1_id": "NEW_CUL_0415",
+      "famille": "NOUV",
+      "lot": "CUL",
+      "migration_note": "Rattachement par la matière V1 ; thème déduit de la catégorie V1. Difficulté estimée par heuristique, à confirmer en relecture. Ordre des propositions rééquilibré pour l'équilibre des bonnes réponses."
+    }
+  },
+  {
+    "id": "NOUV-CULT-0086",
+    "domaine": "culture_generale",
+    "theme": "Logique et raisonnement",
+    "type": "single",
+    "question": "Si 8 personnes se serrent la main, combien de poignées de main sont échangées ?",
+    "options": [
+      "8",
+      "56",
+      "64",
+      "28"
+    ],
+    "reponses_correctes": "WzNd",
+    "explication": "Rm9ybXVsZSBuKG4tMSkvMiA9IDgqNy8yID0gMjgu",
+    "difficulte": "intermediaire",
+    "references": [],
+    "version": 1,
+    "date_creation": "2026-10-07",
+    "date_derniere_modification": "2026-10-07",
+    "statut": "publie",
+    "origine": {
+      "v1_id": "NEW_CUL_0418",
+      "famille": "NOUV",
+      "lot": "CUL",
+      "migration_note": "Rattachement par la matière V1 ; thème déduit de la catégorie V1. Difficulté estimée par heuristique, à confirmer en relecture. Ordre des propositions rééquilibré pour l'équilibre des bonnes réponses."
+    }
+  },
+  {
+    "id": "NOUV-CULT-0087",
+    "domaine": "culture_generale",
+    "theme": "Actualité",
+    "type": "single",
+    "question": "Qui est le capitaine actuel de l'équipe nationale de football (Étalons) en 2024-2025 ?",
+    "options": [
+      "Bertrand Traoré",
+      "Issoufou Dayo",
+      "Edmond Tapsoba",
+      "Charles Kaboré"
+    ],
+    "reponses_correctes": "WzBd",
+    "explication": "QmVydHJhbmQgVHJhb3LDqSBlc3QgbGUgbGVhZGVyIGVtYmzDqW1hdGlxdWUgYWN0dWVsLg==",
+    "difficulte": "facile",
+    "references": [],
+    "version": 1,
+    "date_creation": "2026-10-07",
+    "date_derniere_modification": "2026-10-07",
+    "statut": "publie",
+    "origine": {
+      "v1_id": "NEW_CUL_0419",
+      "famille": "NOUV",
+      "lot": "CUL",
+      "migration_note": "Rattachement par la matière V1 ; thème déduit de la catégorie V1. Difficulté estimée par heuristique, à confirmer en relecture. Ordre des propositions rééquilibré pour l'équilibre des bonnes réponses."
+    }
+  },
+  {
+    "id": "NOUV-CULT-0088",
+    "domaine": "culture_generale",
+    "theme": "Psychotechnique",
+    "type": "single",
+    "question": "Si A=1, B=2, C=3, que vaut le mot 'SAHEL' ?",
+    "options": [
+      "45",
+      "42",
+      "40",
+      "50"
+    ],
+    "reponses_correctes": "WzFd",
+    "explication": "UygxOSkrQSgxKStIKDgpK0UoNSkrTCgxMikgPSA0NS4uLiBjb3JyZWN0aW9uIDogMTkrMSs4KzUrMTIgPSA0NS4=",
+    "difficulte": "facile",
+    "references": [],
+    "version": 1,
+    "date_creation": "2026-10-07",
+    "date_derniere_modification": "2026-10-07",
+    "statut": "publie",
+    "origine": {
+      "v1_id": "NEW_CUL_0420",
+      "famille": "NOUV",
+      "lot": "CUL",
+      "migration_note": "Rattachement par la matière V1 ; thème déduit de la catégorie V1. Difficulté estimée par heuristique, à confirmer en relecture. Ordre des propositions rééquilibré pour l'équilibre des bonnes réponses."
+    }
+  },
+  {
+    "id": "NOUV-CULT-0101",
+    "domaine": "culture_generale",
+    "theme": "Analyse économique et sociale",
+    "type": "single",
+    "question": "Quel pays de l'AES possède la plus grande réserve d'Uranium ?",
+    "options": [
+      "Mali",
+      "Burkina Faso",
+      "Niger",
+      "Togo"
+    ],
+    "reponses_correctes": "WzJd",
+    "explication": "TGUgTmlnZXIgZXN0IHVuIHByb2R1Y3RldXIgbW9uZGlhbCBtYWpldXIgZCd1cmFuaXVtLg==",
+    "difficulte": "facile",
+    "references": [],
+    "version": 1,
+    "date_creation": "2026-10-07",
+    "date_derniere_modification": "2026-10-07",
+    "statut": "publie",
+    "origine": {
+      "v1_id": "NEW_CUL_0522",
+      "famille": "NOUV",
+      "lot": "CUL",
+      "migration_note": "Rattachement par la matière V1 ; thème déduit de la catégorie V1. Difficulté estimée par heuristique, à confirmer en relecture. Ordre des propositions rééquilibré pour l'équilibre des bonnes réponses."
+    }
+  },
+  {
+    "id": "NOUV-CULT-0102",
+    "domaine": "culture_generale",
+    "theme": "Actualité",
+    "type": "single",
+    "question": "Qui est l'actuel Premier Ministre du Burkina Faso (2024-2025) ?",
+    "options": [
+      "Christophe Dabiré",
+      "Paul Kaba Thiéba",
+      "Lassina Zerbo",
+      "Apollinaire Joachim Kyélem de Tambèla"
+    ],
+    "reponses_correctes": "WzNd",
+    "explication": "Tm9tbcOpIHBhciBsZSBDYXBpdGFpbmUgSWJyYWhpbSBUcmFvcsOpLg==",
+    "difficulte": "facile",
+    "references": [],
+    "version": 1,
+    "date_creation": "2026-10-07",
+    "date_derniere_modification": "2026-10-07",
+    "statut": "publie",
+    "origine": {
+      "v1_id": "NEW_CUL_0523",
+      "famille": "NOUV",
+      "lot": "CUL",
+      "migration_note": "Rattachement par la matière V1 ; thème déduit de la catégorie V1. Difficulté estimée par heuristique, à confirmer en relecture. Ordre des propositions rééquilibré pour l'équilibre des bonnes réponses."
+    }
+  },
+  {
+    "id": "NOUV-CULT-0103",
+    "domaine": "culture_generale",
+    "theme": "Analyse économique et sociale",
+    "type": "single",
+    "question": "La Charte créant l'AES porte le nom de :",
+    "options": [
+      "Charte du Liptako-Gourma",
+      "Pacte de Bamako",
+      "Accord de Niamey",
+      "Charte de Ouagadougou"
+    ],
+    "reponses_correctes": "WzBd",
+    "explication": "U2lnbsOpZSBsZSAxNiBzZXB0ZW1icmUgMjAyMy4=",
+    "difficulte": "facile",
+    "references": [],
+    "version": 1,
+    "date_creation": "2026-10-07",
+    "date_derniere_modification": "2026-10-07",
+    "statut": "publie",
+    "origine": {
+      "v1_id": "NEW_CUL_0525",
+      "famille": "NOUV",
+      "lot": "CUL",
+      "migration_note": "Rattachement par la matière V1 ; thème déduit de la catégorie V1. Difficulté estimée par heuristique, à confirmer en relecture. Ordre des propositions rééquilibré pour l'équilibre des bonnes réponses."
+    }
+  },
+  {
+    "id": "NOUV-CULT-0104",
+    "domaine": "culture_generale",
+    "theme": "Actualité",
+    "type": "single",
+    "question": "Le FESPACO se déroule dans quelle ville ?",
+    "options": [
+      "Banfora",
+      "Ouagadougou",
+      "Koudougou",
+      "Bobo-Dioulasso"
+    ],
+    "reponses_correctes": "WzFd",
+    "explication": "Qydlc3QgbGEgY2FwaXRhbGUgbW9uZGlhbGUgZHUgY2luw6ltYSBhZnJpY2Fpbi4=",
+    "difficulte": "facile",
+    "references": [],
+    "version": 1,
+    "date_creation": "2026-10-07",
+    "date_derniere_modification": "2026-10-07",
+    "statut": "publie",
+    "origine": {
+      "v1_id": "NEW_CUL_0527",
+      "famille": "NOUV",
+      "lot": "CUL",
+      "migration_note": "Rattachement par la matière V1 ; thème déduit de la catégorie V1. Difficulté estimée par heuristique, à confirmer en relecture. Ordre des propositions rééquilibré pour l'équilibre des bonnes réponses."
+    }
+  },
+  {
+    "id": "NOUV-CULT-0105",
+    "domaine": "culture_generale",
+    "theme": "Analyse économique et sociale",
+    "type": "single",
+    "question": "Quel pays assure la présidence tournante de la Confédération AES en 2024-2025 ?",
+    "options": [
+      "Niger",
+      "Burkina Faso",
+      "Mali",
+      "Guinée"
+    ],
+    "reponses_correctes": "WzJd",
+    "explication": "TGUgQ29sb25lbCBBc3NpbWkgR2/Dr3RhIGEgw6l0w6kgZMOpc2lnbsOpIHByZW1pZXIgcHLDqXNpZGVudCBkZSBsYSBDb25mw6lkw6lyYXRpb24u",
+    "difficulte": "facile",
+    "references": [],
+    "version": 1,
+    "date_creation": "2026-10-07",
+    "date_derniere_modification": "2026-10-07",
+    "statut": "publie",
+    "origine": {
+      "v1_id": "NEW_CUL_0528",
+      "famille": "NOUV",
+      "lot": "CUL",
+      "migration_note": "Rattachement par la matière V1 ; thème déduit de la catégorie V1. Difficulté estimée par heuristique, à confirmer en relecture. Ordre des propositions rééquilibré pour l'équilibre des bonnes réponses."
+    }
+  },
+  {
+    "id": "NOUV-CULT-0106",
+    "domaine": "culture_generale",
+    "theme": "Logique et raisonnement",
+    "type": "single",
+    "question": "Complétez la suite : 1, 1, 2, 3, 5, 8, ...",
+    "options": [
+      "10",
+      "12",
+      "15",
+      "13"
+    ],
+    "reponses_correctes": "WzNd",
+    "explication": "U3VpdGUgZGUgRmlib25hY2NpIChjaGFxdWUgbm9tYnJlIGVzdCBsYSBzb21tZSBkZXMgZGV1eCBwcsOpY8OpZGVudHMpLg==",
+    "difficulte": "facile",
+    "references": [],
+    "version": 1,
+    "date_creation": "2026-10-07",
+    "date_derniere_modification": "2026-10-07",
+    "statut": "publie",
+    "origine": {
+      "v1_id": "NEW_CUL_0530",
+      "famille": "NOUV",
+      "lot": "CUL",
+      "migration_note": "Rattachement par la matière V1 ; thème déduit de la catégorie V1. Difficulté estimée par heuristique, à confirmer en relecture. Ordre des propositions rééquilibré pour l'équilibre des bonnes réponses."
+    }
+  },
+  {
+    "id": "NOUV-CULT-0107",
+    "domaine": "culture_generale",
+    "theme": "Actualité",
+    "type": "single",
+    "question": "Comment appelle-t-on les civils engagés pour la défense du territoire au Burkina ?",
+    "options": [
+      "Les VDP",
+      "Les Sentinelles",
+      "Les Casques bleus",
+      "Les Gardes nationaux"
+    ],
+    "reponses_correctes": "WzBd",
+    "explication": "Vm9sb250YWlyZXMgcG91ciBsYSBEw6lmZW5zZSBkZSBsYSBQYXRyaWUu",
+    "difficulte": "facile",
+    "references": [],
+    "version": 1,
+    "date_creation": "2026-10-07",
+    "date_derniere_modification": "2026-10-07",
+    "statut": "publie",
+    "origine": {
+      "v1_id": "NEW_CUL_0531",
+      "famille": "NOUV",
+      "lot": "CUL",
+      "migration_note": "Rattachement par la matière V1 ; thème déduit de la catégorie V1. Difficulté estimée par heuristique, à confirmer en relecture. Ordre des propositions rééquilibré pour l'équilibre des bonnes réponses."
+    }
+  },
+  {
+    "id": "NOUV-CULT-0108",
+    "domaine": "culture_generale",
+    "theme": "Analyse économique et sociale",
+    "type": "single",
+    "question": "Quel est le principal port utilisé par le Burkina Faso pour ses importations ?",
+    "options": [
+      "Port de Douala",
+      "Port d'Abidjan",
+      "Port de Dakar",
+      "Port de Libreville"
+    ],
+    "reponses_correctes": "WzFd",
+    "explication": "TWFsZ3LDqSBsZXMgY3Jpc2VzLCBsYSBDw7R0ZSBkJ0l2b2lyZSByZXN0ZSBsZSBjb3JyaWRvciBtYWpldXIu",
+    "difficulte": "facile",
+    "references": [],
+    "version": 1,
+    "date_creation": "2026-10-07",
+    "date_derniere_modification": "2026-10-07",
+    "statut": "publie",
+    "origine": {
+      "v1_id": "NEW_CUL_0532",
+      "famille": "NOUV",
+      "lot": "CUL",
+      "migration_note": "Rattachement par la matière V1 ; thème déduit de la catégorie V1. Difficulté estimée par heuristique, à confirmer en relecture. Ordre des propositions rééquilibré pour l'équilibre des bonnes réponses."
+    }
+  },
+  {
+    "id": "NOUV-CULT-0109",
+    "domaine": "culture_generale",
+    "theme": "Logique et raisonnement",
+    "type": "single",
+    "question": "Si tous les oiseaux volent et que l'autruche est un oiseau, que peut-on conclure logiquement ?",
+    "options": [
+      "Rien",
+      "L'autruche n'est pas un oiseau",
+      "L'autruche vole",
+      "L'autruche ne vole pas"
+    ],
+    "reponses_correctes": "WzJd",
+    "explication": "Qydlc3QgdW4gc3lsbG9naXNtZSAobcOqbWUgc2kgYmlvbG9naXF1ZW1lbnQgZmF1eCwgbGEgbG9naXF1ZSBzdWl0IGxlcyBwcsOpbWlzc2VzKS4=",
+    "difficulte": "facile",
+    "references": [],
+    "version": 1,
+    "date_creation": "2026-10-07",
+    "date_derniere_modification": "2026-10-07",
+    "statut": "publie",
+    "origine": {
+      "v1_id": "NEW_CUL_0534",
+      "famille": "NOUV",
+      "lot": "CUL",
+      "migration_note": "Rattachement par la matière V1 ; thème déduit de la catégorie V1. Difficulté estimée par heuristique, à confirmer en relecture. Ordre des propositions rééquilibré pour l'équilibre des bonnes réponses."
+    }
+  },
+  {
+    "id": "NOUV-CULT-0110",
+    "domaine": "culture_generale",
+    "theme": "Analyse économique et sociale",
+    "type": "single",
+    "question": "Le Mali, le Niger et le Burkina ont quitté quelle organisation en 2024 ?",
+    "options": [
+      "L'ONU",
+      "L'UEMOA",
+      "L'UA",
+      "La CEDEAO"
+    ],
+    "reponses_correctes": "WzNd",
+    "explication": "UmV0cmFpdCBhbm5vbmPDqSBjb25qb2ludGVtZW50IGVuIGphbnZpZXIgMjAyNC4=",
+    "difficulte": "facile",
+    "references": [],
+    "version": 1,
+    "date_creation": "2026-10-07",
+    "date_derniere_modification": "2026-10-07",
+    "statut": "publie",
+    "origine": {
+      "v1_id": "NEW_CUL_0536",
+      "famille": "NOUV",
+      "lot": "CUL",
+      "migration_note": "Rattachement par la matière V1 ; thème déduit de la catégorie V1. Difficulté estimée par heuristique, à confirmer en relecture. Ordre des propositions rééquilibré pour l'équilibre des bonnes réponses."
+    }
+  },
+  {
+    "id": "NOUV-CULT-0111",
+    "domaine": "culture_generale",
+    "theme": "Psychotechnique",
+    "type": "single",
+    "question": "Quel mot est l'intrus : Triangle, Carré, Sphère, Pentagone ?",
+    "options": [
+      "Sphère",
+      "Triangle",
+      "Pentagone",
+      "Carré"
+    ],
+    "reponses_correctes": "WzBd",
+    "explication": "TGEgc3Bow6hyZSBlc3QgZW4gM0QgKHZvbHVtZSksIGxlcyBhdXRyZXMgc29udCBlbiAyRCAocG9seWdvbmVzKS4=",
+    "difficulte": "facile",
+    "references": [],
+    "version": 1,
+    "date_creation": "2026-10-07",
+    "date_derniere_modification": "2026-10-07",
+    "statut": "publie",
+    "origine": {
+      "v1_id": "NEW_CUL_0538",
+      "famille": "NOUV",
+      "lot": "CUL",
+      "migration_note": "Rattachement par la matière V1 ; thème déduit de la catégorie V1. Difficulté estimée par heuristique, à confirmer en relecture. Ordre des propositions rééquilibré pour l'équilibre des bonnes réponses."
+    }
+  },
+  {
+    "id": "NOUV-CULT-0112",
+    "domaine": "culture_generale",
+    "theme": "Analyse économique et sociale",
+    "type": "single",
+    "question": "Quelle est la capitale du Mali ?",
+    "options": [
+      "Kayes",
+      "Bamako",
+      "Ouagadougou",
+      "Niamey"
+    ],
+    "reponses_correctes": "WzFd",
+    "explication": "QmFtYWtvIGVzdCBsYSBjYXBpdGFsZSBkdSBNYWxpLg==",
+    "difficulte": "facile",
+    "references": [],
+    "version": 1,
+    "date_creation": "2026-10-07",
+    "date_derniere_modification": "2026-10-07",
+    "statut": "publie",
+    "origine": {
+      "v1_id": "NEW_CUL_0539",
+      "famille": "NOUV",
+      "lot": "CUL",
+      "migration_note": "Rattachement par la matière V1 ; thème déduit de la catégorie V1. Difficulté estimée par heuristique, à confirmer en relecture. Ordre des propositions rééquilibré pour l'équilibre des bonnes réponses."
+    }
+  },
+  {
+    "id": "NOUV-CULT-0113",
+    "domaine": "culture_generale",
+    "theme": "Logique et raisonnement",
+    "type": "single",
+    "question": "Si 3 chats attrapent 3 souris en 3 minutes, combien de temps faut-il à 100 chats pour attraper 100 souris ?",
+    "options": [
+      "100 minutes",
+      "33 minutes",
+      "3 minutes",
+      "1 minute"
+    ],
+    "reponses_correctes": "WzJd",
+    "explication": "Q2hhcXVlIGNoYXQgbWV0IDMgbWludXRlcyBwb3VyIGF0dHJhcGVyIHNhIHNvdXJpcy4=",
+    "difficulte": "intermediaire",
+    "references": [],
+    "version": 1,
+    "date_creation": "2026-10-07",
+    "date_derniere_modification": "2026-10-07",
+    "statut": "publie",
+    "origine": {
+      "v1_id": "NEW_CUL_0540",
+      "famille": "NOUV",
+      "lot": "CUL",
+      "migration_note": "Rattachement par la matière V1 ; thème déduit de la catégorie V1. Difficulté estimée par heuristique, à confirmer en relecture. Ordre des propositions rééquilibré pour l'équilibre des bonnes réponses."
+    }
+  },
+  {
+    "id": "NOUV-CULT-0114",
+    "domaine": "culture_generale",
+    "theme": "Analyse économique et sociale",
+    "type": "single",
+    "question": "Quel pays de l'AES est le premier producteur mondial de sésame (en termes de qualité/exportation en Afrique) ?",
+    "options": [
+      "Niger",
+      "Mali",
+      "Sénégal",
+      "Burkina Faso"
+    ],
+    "reponses_correctes": "WzNd",
+    "explication": "TGUgQnVya2luYSBGYXNvIGVzdCB1bmUgcHVpc3NhbmNlIGV4cG9ydGF0cmljZSBkZSBzw6lzYW1lIGJpbyBldCBjb252ZW50aW9ubmVsLg==",
+    "difficulte": "facile",
+    "references": [],
+    "version": 1,
+    "date_creation": "2026-10-07",
+    "date_derniere_modification": "2026-10-07",
+    "statut": "publie",
+    "origine": {
+      "v1_id": "NEW_CUL_0583",
+      "famille": "NOUV",
+      "lot": "CUL",
+      "migration_note": "Rattachement par la matière V1 ; thème déduit de la catégorie V1. Difficulté estimée par heuristique, à confirmer en relecture. Ordre des propositions rééquilibré pour l'équilibre des bonnes réponses."
+    }
+  },
+  {
+    "id": "NOUV-CULT-0115",
+    "domaine": "culture_generale",
+    "theme": "Actualité",
+    "type": "single",
+    "question": "En 2024, le Burkina Faso a lancé le projet 'I-Burkina' pour :",
+    "options": [
+      "La dématérialisation et la souveraineté numérique",
+      "La surveillance par satellite",
+      "L'achat de drones",
+      "La vente de téléphones"
+    ],
+    "reponses_correctes": "WzBd",
+    "explication": "VmlzZSDDoCByZW5kcmUgbCdhZG1pbmlzdHJhdGlvbiBwbHVzIGVmZmljYWNlIGV0IGluZMOpcGVuZGFudGUgZGVzIHNlcnZldXJzIMOpdHJhbmdlcnMu",
+    "difficulte": "facile",
+    "references": [],
+    "version": 1,
+    "date_creation": "2026-10-07",
+    "date_derniere_modification": "2026-10-07",
+    "statut": "publie",
+    "origine": {
+      "v1_id": "NEW_CUL_0584",
+      "famille": "NOUV",
+      "lot": "CUL",
+      "migration_note": "Rattachement par la matière V1 ; thème déduit de la catégorie V1. Difficulté estimée par heuristique, à confirmer en relecture. Ordre des propositions rééquilibré pour l'équilibre des bonnes réponses."
+    }
+  },
+  {
+    "id": "NOUV-CULT-0116",
+    "domaine": "culture_generale",
+    "theme": "Analyse économique et sociale",
+    "type": "single",
+    "question": "Où se trouve le Secrétariat Exécutif de l'Autorité du Liptako-Gourma (noyau de l'AES) ?",
+    "options": [
+      "Gao",
+      "Ouagadougou",
+      "Niamey",
+      "Bamako"
+    ],
+    "reponses_correctes": "WzFd",
+    "explication": "TGUgc2nDqGdlIGhpc3RvcmlxdWUgZXN0IMOgIE91YWdhZG91Z291Lg==",
+    "difficulte": "facile",
+    "references": [],
+    "version": 1,
+    "date_creation": "2026-10-07",
+    "date_derniere_modification": "2026-10-07",
+    "statut": "publie",
+    "origine": {
+      "v1_id": "NEW_CUL_0585",
+      "famille": "NOUV",
+      "lot": "CUL",
+      "migration_note": "Rattachement par la matière V1 ; thème déduit de la catégorie V1. Difficulté estimée par heuristique, à confirmer en relecture. Ordre des propositions rééquilibré pour l'équilibre des bonnes réponses."
+    }
+  },
+  {
+    "id": "NOUV-CULT-0117",
+    "domaine": "culture_generale",
+    "theme": "Actualité",
+    "type": "single",
+    "question": "La Confédération AES a pour ambition de créer une compagnie aérienne commune. Son nom pressenti est :",
+    "options": [
+      "L'Oiseau du Désert",
+      "AES Airlines",
+      "Air Sahel",
+      "Sahel Express"
+    ],
+    "reponses_correctes": "WzJd",
+    "explication": "UHJvamV0IHBvdXIgcmVuZm9yY2VyIGwnaW50w6lncmF0aW9uIGV0IGxhIHNvdXZlcmFpbmV0w6kgYcOpcmllbm5lLg==",
+    "difficulte": "facile",
+    "references": [],
+    "version": 1,
+    "date_creation": "2026-10-07",
+    "date_derniere_modification": "2026-10-07",
+    "statut": "publie",
+    "origine": {
+      "v1_id": "NEW_CUL_0588",
+      "famille": "NOUV",
+      "lot": "CUL",
+      "migration_note": "Rattachement par la matière V1 ; thème déduit de la catégorie V1. Difficulté estimée par heuristique, à confirmer en relecture. Ordre des propositions rééquilibré pour l'équilibre des bonnes réponses."
+    }
+  },
+  {
+    "id": "NOUV-CULT-0118",
+    "domaine": "culture_generale",
+    "theme": "Logique et raisonnement",
+    "type": "single",
+    "question": "Trouvez le nombre suivant : 1, 2, 4, 7, 11, ...",
+    "options": [
+      "18",
+      "17",
+      "15",
+      "16"
+    ],
+    "reponses_correctes": "WzNd",
+    "explication": "T24gYWpvdXRlICsxLCArMiwgKzMsICs0Li4uIGRvbmMgMTEgKyA1ID0gMTYu",
+    "difficulte": "facile",
+    "references": [],
+    "version": 1,
+    "date_creation": "2026-10-07",
+    "date_derniere_modification": "2026-10-07",
+    "statut": "publie",
+    "origine": {
+      "v1_id": "NEW_CUL_0589",
+      "famille": "NOUV",
+      "lot": "CUL",
+      "migration_note": "Rattachement par la matière V1 ; thème déduit de la catégorie V1. Difficulté estimée par heuristique, à confirmer en relecture. Ordre des propositions rééquilibré pour l'équilibre des bonnes réponses."
+    }
+  },
+  {
+    "id": "NOUV-CULT-0119",
+    "domaine": "culture_generale",
+    "theme": "Logique et raisonnement",
+    "type": "single",
+    "question": "Si 4 chats mangent 4 souris en 4 minutes, combien de chats pour 100 souris en 100 minutes ?",
+    "options": [
+      "4",
+      "25",
+      "100",
+      "1"
+    ],
+    "reponses_correctes": "WzBd",
+    "explication": "TGUgcmFwcG9ydCByZXN0ZSBsZSBtw6ptZSA6IDEgY2hhdCBtYW5nZSAxIHNvdXJpcyBlbiA0IG1pbnV0ZXMuIEVuIDEwMCBtaW51dGVzLCBpbCBwZXV0IGVuIG1hbmdlciAyNS4gRG9uYyA0IGNoYXRzIGVuIG1hbmdlbnQgMTAwLg==",
+    "difficulte": "intermediaire",
+    "references": [],
+    "version": 1,
+    "date_creation": "2026-10-07",
+    "date_derniere_modification": "2026-10-07",
+    "statut": "publie",
+    "origine": {
+      "v1_id": "NEW_CUL_0590",
+      "famille": "NOUV",
+      "lot": "CUL",
+      "migration_note": "Rattachement par la matière V1 ; thème déduit de la catégorie V1. Difficulté estimée par heuristique, à confirmer en relecture. Ordre des propositions rééquilibré pour l'équilibre des bonnes réponses."
+    }
+  },
+  {
+    "id": "NOUV-CULT-0120",
+    "domaine": "culture_generale",
+    "theme": "Psychotechnique",
+    "type": "single",
+    "question": "Quel mot est l'intrus : Aluminium, Cuivre, Or, Carbone ?",
+    "options": [
+      "Aluminium",
+      "Carbone",
+      "Cuivre",
+      "Or"
+    ],
+    "reponses_correctes": "WzFd",
+    "explication": "TGUgY2FyYm9uZSBlc3QgdW4gbm9uLW3DqXRhbCwgbGVzIGF1dHJlcyBzb250IGRlcyBtw6l0YXV4Lg==",
+    "difficulte": "facile",
+    "references": [],
+    "version": 1,
+    "date_creation": "2026-10-07",
+    "date_derniere_modification": "2026-10-07",
+    "statut": "publie",
+    "origine": {
+      "v1_id": "NEW_CUL_0591",
+      "famille": "NOUV",
+      "lot": "CUL",
+      "migration_note": "Rattachement par la matière V1 ; thème déduit de la catégorie V1. Difficulté estimée par heuristique, à confirmer en relecture. Ordre des propositions rééquilibré pour l'équilibre des bonnes réponses."
+    }
+  },
+  {
+    "id": "NOUV-CULT-0121",
+    "domaine": "culture_generale",
+    "theme": "Analyse économique et sociale",
+    "type": "single",
+    "question": "Quel est le ministre des Affaires étrangères du Mali, figure clé de l'AES ?",
+    "options": [
+      "Choguel Maïga",
+      "Bakary Sangaré",
+      "Abdoulaye Diop",
+      "Karamoko Traoré"
+    ],
+    "reponses_correctes": "WzJd",
+    "explication": "QWJkb3VsYXllIERpb3AgZXN0IHRyw6hzIGFjdGlmIGRhbnMgbGEgZGlwbG9tYXRpZSBkZSBsJ0FFUy4=",
+    "difficulte": "facile",
+    "references": [],
+    "version": 1,
+    "date_creation": "2026-10-07",
+    "date_derniere_modification": "2026-10-07",
+    "statut": "publie",
+    "origine": {
+      "v1_id": "NEW_CUL_0592",
+      "famille": "NOUV",
+      "lot": "CUL",
+      "migration_note": "Rattachement par la matière V1 ; thème déduit de la catégorie V1. Difficulté estimée par heuristique, à confirmer en relecture. Ordre des propositions rééquilibré pour l'équilibre des bonnes réponses."
+    }
+  },
+  {
+    "id": "NOUV-CULT-0122",
+    "domaine": "culture_generale",
+    "theme": "Analyse économique et sociale",
+    "type": "single",
+    "question": "Laquelle de ces organisations l'AES rejette-t-elle le plus fermement ?",
+    "options": [
+      "ONU",
+      "UEMOA",
+      "UA",
+      "CEDEAO (sous influence étrangère)"
+    ],
+    "reponses_correctes": "WzNd",
+    "explication": "Qydlc3QgbCdvcmdhbmlzYXRpb24gZG9udCBpbHMgc2Ugc29udCByZXRpcsOpcyBhdmVjIGZyYWNhcy4=",
+    "difficulte": "facile",
+    "references": [],
+    "version": 1,
+    "date_creation": "2026-10-07",
+    "date_derniere_modification": "2026-10-07",
+    "statut": "publie",
+    "origine": {
+      "v1_id": "NEW_CUL_0595",
+      "famille": "NOUV",
+      "lot": "CUL",
+      "migration_note": "Rattachement par la matière V1 ; thème déduit de la catégorie V1. Difficulté estimée par heuristique, à confirmer en relecture. Ordre des propositions rééquilibré pour l'équilibre des bonnes réponses."
+    }
+  },
+  {
+    "id": "NOUV-CULT-0123",
+    "domaine": "culture_generale",
+    "theme": "Actualité",
+    "type": "single",
+    "question": "Quel grand barrage est en construction dans le Sud-Ouest du Burkina ?",
+    "options": [
+      "Ouessa",
+      "Ziga",
+      "Bagré",
+      "Samandéni"
+    ],
+    "reponses_correctes": "WzBd",
+    "explication": "TGUgYmFycmFnZSBkZSBPdWVzc2EgZXN0IHVuIHByb2pldCBzdHJhdMOpZ2lxdWUgcG91ciBsJ8OpbmVyZ2llIGV0IGwnYWdyaWN1bHR1cmUgZHUgU3VkLU91ZXN0Lg==",
+    "difficulte": "facile",
+    "references": [],
+    "version": 1,
+    "date_creation": "2026-10-07",
+    "date_derniere_modification": "2026-10-07",
+    "statut": "publie",
+    "origine": {
+      "v1_id": "NEW_CUL_0596",
+      "famille": "NOUV",
+      "lot": "CUL",
+      "migration_note": "Rattachement par la matière V1 ; thème déduit de la catégorie V1. Difficulté estimée par heuristique, à confirmer en relecture. Ordre des propositions rééquilibré pour l'équilibre des bonnes réponses."
+    }
+  },
+  {
+    "id": "NOUV-CULT-0124",
+    "domaine": "culture_generale",
+    "theme": "Logique et raisonnement",
+    "type": "single",
+    "question": "Si tous les VDP sont courageux et que certains citoyens sont des VDP, alors :",
+    "options": [
+      "Aucun citoyen n'est courageux",
+      "Certains citoyens sont courageux",
+      "Tous les citoyens sont courageux",
+      "On ne peut pas conclure"
+    ],
+    "reponses_correctes": "WzFd",
+    "explication": "U3lsbG9naXNtZSA6IGwnaW50ZXJzZWN0aW9uIChjaXRveWVucyBWRFApIHBvc3PDqGRlIGxhIHByb3ByacOpdMOpIGRlIGwnZW5zZW1ibGUgKGNvdXJhZ2UpLg==",
+    "difficulte": "facile",
+    "references": [],
+    "version": 1,
+    "date_creation": "2026-10-07",
+    "date_derniere_modification": "2026-10-07",
+    "statut": "publie",
+    "origine": {
+      "v1_id": "NEW_CUL_0597",
+      "famille": "NOUV",
+      "lot": "CUL",
+      "migration_note": "Rattachement par la matière V1 ; thème déduit de la catégorie V1. Difficulté estimée par heuristique, à confirmer en relecture. Ordre des propositions rééquilibré pour l'équilibre des bonnes réponses."
+    }
+  }
+]

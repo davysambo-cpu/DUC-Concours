@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512" role="img" aria-label="DUC Concours">
+  <title>DUC Concours</title>
+  <rect width="512" height="512" rx="96" fill="#183b32" />
+  <path d="M112 148h176c62 0 104 34 104 92 0 40-22 68-58 80l72 44h-76l-62-40h-56v40h-100V148zm100 78v34h72c26 0 40-6 40-17s-14-17-40-17h-72z" fill="#f4f2ea" />
+  <circle cx="352" cy="352" r="52" fill="none" stroke="#c8a24a" stroke-width="18" />
+  <path d="M352 318v68" stroke="#c8a24a" stroke-width="18" stroke-linecap="round" />
+</svg>

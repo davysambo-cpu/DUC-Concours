@@ -20,7 +20,9 @@ DUC-Concours-V2/
 │
 ├── assets/
 │   ├── vendor/
-│   │   └── chart.umd.min.js           # Chart.js servi localement (pas de CDN)
+│   │   ├── chart.umd.min.js           # Chart.js servi localement (pas de CDN)
+│   │   ├── dexie.mjs                  # Dexie servi localement (pas de CDN)
+│   │   └── supabase.umd.js            # Supabase servi localement (pas de CDN)
 │   └── styles/
 │       ├── tokens.css                 # Variables CSS : couleurs, typographie, espacements, ombres
 │       ├── base.css                   # Reset, body, liens, focus, utilitaires (.cache, .sr-only)
@@ -140,6 +142,7 @@ DUC-Concours-V2/
 │   │   └── detecteur_doublons.py      # Similarité normalisée, seuil 85 %
 │   ├── lots/
 │   │   └── source/                    # Lots bruts, avant intégration
+│   ├── rapports/                      # Rapports générés par la chaîne de contenu
 │   └── tests/
 │       └── test_pipeline.py           # Tests du pipeline (pytest)
 │
@@ -219,6 +222,18 @@ y figure doit exister.
 **DUC-V2-062.** `data/catalogue/` est un **artefact de
 build versionné**. Il n'est jamais régénéré par une commande destructive : la
 commande de compilation fusionne, elle ne remplace pas.
+
+**DUC-V2-064.** Un dossier déclaré dans l'arborescence est
+**transparent** : seul son emplacement est normatif, le détail de son contenu
+ne l'est pas. Un fichier placé dans un dossier déclaré ne viole donc pas
+DUC-V2-061 ; un fichier placé dans un dossier qui n'est pas déclaré le viole.
+Cette règle s'applique notamment à `data/catalogue/lots/`,
+`outils/lots/source/` et `outils/rapports/`, dont le contenu évolue avec la
+production de contenu.
+
+**DUC-V2-065.** Les bibliothèques tierces utilisées par l'application
+(Dexie, Supabase, Chart.js) DOIVENT être servies **localement** depuis
+`assets/vendor/`, sans aucune dépendance à un CDN externe.
 
 **DUC-V2-063.** `outils/`, `tests/`, `scripts/`, `docs/`,
 `sql/` et `SPEC/` ne sont jamais servis en production. La configuration de

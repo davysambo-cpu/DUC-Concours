@@ -1,0 +1,33 @@
+{
+  "id": "revision-libre",
+  "libelle": "Révision libre",
+  "description": "Révision à son rythme, sans chronomètre, avec explication immédiate et priorité Leitner.",
+  "duree_minutes": null,
+  "longueur": {
+    "mode": "variable",
+    "choix": [
+      { "valeur": 10, "libelle": "Rapide · 10 questions" },
+      { "valeur": 20, "libelle": "Standard · 20 questions" },
+      { "valeur": 30, "libelle": "Approfondie · 30 questions" },
+      { "valeur": 40, "libelle": "Complète · 40 questions" }
+    ]
+  },
+  "sections": [
+    {
+      "type": "domaine",
+      "cibles": [],
+      "quota": 0,
+      "repartition": "proportionnelle"
+    }
+  ],
+  "comportement": {
+    "correction_immediate": true,
+    "melanger_options": true,
+    "utiliser_leitner": true,
+    "melanger_questions": true,
+    "statut_reussi": 60
+  },
+  "disponibilite": {
+    "seuil_par_cible": 0
+  }
+}

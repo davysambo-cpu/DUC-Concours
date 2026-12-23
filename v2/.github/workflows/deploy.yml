@@ -1,0 +1,44 @@
+name: Déploiement
+
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
+
+# Le déploiement est déclenché par Vercel lui-même à partir de la branche
+# `main`. Ce workflow garde une trace lisible du déploiement et permet un
+# redéploiement manuel de la version déjà publiée.
+permissions:
+  contents: read
+
+jobs:
+  deploiement:
+    name: Déploiement sur Vercel
+    runs-on: ubuntu-latest
+    environment: production
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Vérification de l'arborescence normative
+        run: node scripts/verifier-arborescence.js
+
+      - name: Vérification des en-têtes de sécurité
+        run: node scripts/verifier-spec.js --en-tetes
+
+      - name: Installation de Vercel CLI
+        run: npm install --global vercel@latest
+
+      - name: Déploiement
+        run: vercel deploy --prod --yes --token "$VERCEL_TOKEN"
+        env:
+          VERCEL_ORG_ID: ${{ secrets.VERCEL_ORG_ID }}
+          VERCEL_PROJECT_ID: ${{ secrets.VERCEL_PROJECT_ID }}
+          VERCEL_TOKEN: ${{ secrets.VERCEL_TOKEN }}
+
+      - name: Vérification du déploiement
+        run: |
+          curl --fail --silent --show-error --location \
+            "$VERCEL_URL" --output /tmp/index.html
+          grep --quiet "DUC Concours" /tmp/index.html
+        env:
+          VERCEL_URL: ${{ steps.deploy.outputs.url }}

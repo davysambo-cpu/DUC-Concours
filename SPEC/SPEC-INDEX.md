@@ -135,7 +135,7 @@ La source de vérité est `90-TRACABILITE/registre-exigences.json`.
 | Couche | Exigences | Bande | Utilisés | Réserves |
 |---|---|---|---|---|
 | `00-VISION/` | 42 | `001`–`060` | `001`–`042` | 18 |
-| `10-ARBORESCENCE/` | 3 | `061`–`090` | `061`–`063` | 27 |
+| `10-ARBORESCENCE/` | 5 | `061`–`090` | `061`–`065` | 25 |
 | `20-MODELE-DONNEES/` | 117 | `091`–`250` | `091`–`207` | 43 |
 | `30-FONCTIONNEL/` | 162 | `251`–`460` | `251`–`412` | 48 |
 | `40-INTERFACE/` | 41 | `461`–`540` | `461`–`501` | 39 |
@@ -143,7 +143,7 @@ La source de vérité est `90-TRACABILITE/registre-exigences.json`.
 | `60-TESTS/` | 9 | `621`–`660` | `621`–`629` | 31 |
 | `70-DEPLOIEMENT/` | 20 | `661`–`720` | `661`–`680` | 40 |
 | `90-TRACABILITE/` | 5 | `721`–`760` | `721`–`725` | 35 |
-| **Total** | **436** | | | |
+| **Total** | **438** | | | |
 
 <!-- COUVERTURE:FIN -->
 

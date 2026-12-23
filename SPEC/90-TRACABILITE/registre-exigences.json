@@ -1,7 +1,7 @@
 {
   "version": 2,
   "format_identifiant": "DUC-V2-###",
-  "nombre_exigences": 436,
+  "nombre_exigences": 438,
   "couches": {
     "00-VISION": "Vision, périmètre, décisions, glossaire, conventions",
     "10-ARBORESCENCE": "Arborescence cible du dépôt V2",
@@ -73,8 +73,6 @@
       60
     ],
     "10-ARBORESCENCE": [
-      64,
-      65,
       66,
       67,
       68,
@@ -853,7 +851,7 @@
       "id": "DUC-V2-061",
       "couche": "10-ARBORESCENCE",
       "fichier": "SPEC/10-ARBORESCENCE/01-arborescence-cible.md",
-      "ligne": 215,
+      "ligne": 218,
       "enonce": "L'arborescence ci-dessus est normative : un fichier qui n'y figure pas ne doit pas exister, un fichier qui y figure doit exister.",
       "alias": []
     },
@@ -861,7 +859,7 @@
       "id": "DUC-V2-062",
       "couche": "10-ARBORESCENCE",
       "fichier": "SPEC/10-ARBORESCENCE/01-arborescence-cible.md",
-      "ligne": 219,
+      "ligne": 222,
       "enonce": "`data/catalogue/` est un **artefact de build versionné**. Il n'est jamais régénéré par une commande destructive : la commande de compilation fusionne, elle ne remplace pas.",
       "alias": []
     },
@@ -869,7 +867,7 @@
       "id": "DUC-V2-063",
       "couche": "10-ARBORESCENCE",
       "fichier": "SPEC/10-ARBORESCENCE/01-arborescence-cible.md",
-      "ligne": 223,
+      "ligne": 238,
       "enonce": "`outils/`, `tests/`, `scripts/`, `docs/`, `sql/` et `SPEC/` ne sont jamais servis en production. La configuration de déploiement doit les exclure.",
       "alias": [
         {
@@ -877,6 +875,22 @@
           "ligne": 103
         }
       ]
+    },
+    {
+      "id": "DUC-V2-064",
+      "couche": "10-ARBORESCENCE",
+      "fichier": "SPEC/10-ARBORESCENCE/01-arborescence-cible.md",
+      "ligne": 226,
+      "enonce": "Un dossier déclaré dans l'arborescence est",
+      "alias": []
+    },
+    {
+      "id": "DUC-V2-065",
+      "couche": "10-ARBORESCENCE",
+      "fichier": "SPEC/10-ARBORESCENCE/01-arborescence-cible.md",
+      "ligne": 234,
+      "enonce": "Les bibliothèques tierces utilisées par l'application (Dexie, Supabase, Chart.js) DOIVENT être servies **localement** depuis `assets/vendor/`, sans aucune dépendance à un CDN externe.",
+      "alias": []
     },
     {
       "id": "DUC-V2-091",

@@ -1,0 +1,14 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://duc-concours.bf/schemas/theme.schema.json",
+  "title": "Thème",
+  "description": "Thème de second niveau, unique au sein d'un domaine.",
+  "type": "object",
+  "required": ["domaine", "nom"],
+  "properties": {
+    "domaine": { "type": "string" },
+    "nom": { "type": "string", "minLength": 2, "maxLength": 80 },
+    "description": { "type": "string", "maxLength": 400 },
+    "questions": { "type": "array", "items": { "type": "string" } }
+  }
+}

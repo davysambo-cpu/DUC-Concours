@@ -1,0 +1,33 @@
+{
+  "id": "entrainement-matiere",
+  "libelle": "Entraînement par matière",
+  "description": "Entraînement ciblé sur une matière, avec chronomètre. La matière et la longueur sont choisies au lancement.",
+  "duree_minutes": 30,
+  "longueur": {
+    "mode": "variable",
+    "choix": [
+      { "valeur": 10, "libelle": "10 questions" },
+      { "valeur": 20, "libelle": "20 questions" },
+      { "valeur": 30, "libelle": "30 questions" },
+      { "valeur": 40, "libelle": "40 questions" }
+    ]
+  },
+  "sections": [
+    {
+      "type": "domaine",
+      "cibles": [],
+      "quota": 0,
+      "repartition": "proportionnelle"
+    }
+  ],
+  "comportement": {
+    "correction_immediate": false,
+    "melanger_options": true,
+    "utiliser_leitner": false,
+    "melanger_questions": true,
+    "statut_reussi": 60
+  },
+  "disponibilite": {
+    "seuil_par_cible": 3
+  }
+}

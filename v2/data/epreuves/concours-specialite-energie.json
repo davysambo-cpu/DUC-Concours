@@ -1,0 +1,40 @@
+{
+  "id": "concours-specialite-energie",
+  "libelle": "Concours blanc — Ingénieur en application de l'énergie",
+  "description": "Concours de spécialité : 40 questions techniques sur les 7 domaines de l'énergie et 20 questions de culture générale.",
+  "duree_minutes": 60,
+  "longueur": { "mode": "fixe", "valeur": 60 },
+  "sections": [
+    {
+      "type": "domaine",
+      "cibles": [
+        "technologie_generale",
+        "electrotechnique",
+        "electronique",
+        "energies_renouvelables",
+        "energie_photovoltaique",
+        "machines_industrielles",
+        "transformateurs"
+      ],
+      "quota": 40,
+      "repartition": "proportionnelle"
+    }
+  ],
+  "culture_generale": {
+    "quota": 20,
+    "themes_prioritaires": ["aes", "psychotechnique", "actualite"],
+    "themes_complementaires": ["logique", "histoire"]
+  },
+  "comportement": {
+    "correction_immediate": false,
+    "melanger_options": true,
+    "utiliser_leitner": false,
+    "melanger_questions": true,
+    "statut_reussi": 60
+  },
+  "disponibilite": {
+    "seuil_par_cible": 3,
+    "message_si_indisponible": "Le concours de spécialité exige 3 questions publiées par domaine technique : les banques manquantes sont indiquées."
+  },
+  "specialite": "ingenieur_application_energie"
+}

@@ -1,0 +1,47 @@
+/**
+ * ecran-admin.css — KPI, graphique, tables et tables de l'espace de gestion.
+ *
+ * L'espace d'administration est visuellement distinct de l'espace candidat,
+ * tout en partageant le même design system.
+ */
+
+#ecran-admin {
+  background: var(--paper-deep);
+  border-radius: var(--radius);
+  padding: var(--espace-8);
+}
+
+.admin-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: var(--espace-4);
+  flex-wrap: wrap;
+  margin-bottom: var(--espace-5);
+}
+
+.admin-subtitle {
+  color: var(--ink-soft);
+}
+
+.admin-kpi {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+  gap: var(--espace-4);
+  margin-bottom: var(--espace-6);
+}
+
+.admin-chart-container {
+  position: relative;
+  min-height: 220px;
+}
+
+.admin-chart-container canvas {
+  max-width: 100%;
+}
+
+@media (max-width: 768px) {
+  #ecran-admin {
+    padding: var(--espace-5);
+  }
+}

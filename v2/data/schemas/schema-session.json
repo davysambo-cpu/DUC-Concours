@@ -1,0 +1,43 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://duc-concours.bf/schemas/session.schema.json",
+  "title": "Session",
+  "description": "Session d'épreuve, telle qu'enregistrée dans la base locale.",
+  "type": "object",
+  "required": [
+    "local_session_id",
+    "epreuve_id",
+    "mode",
+    "questions",
+    "reponses",
+    "index_courant",
+    "score_total",
+    "total_questions",
+    "duree_secondes",
+    "date_passage",
+    "etat",
+    "sync_state"
+  ],
+  "properties": {
+    "local_session_id": { "type": "string", "pattern": "^sess_[0-9]+$" },
+    "epreuve_id": { "type": ["string", "null"] },
+    "mode": {
+      "type": "string",
+      "enum": ["standard", "unidisciplinaire", "entrainement", "specialite"]
+    },
+    "matiere": { "type": ["string", "null"] },
+    "specialite": { "type": ["string", "null"] },
+    "questions": { "type": "array", "items": { "type": "object" } },
+    "reponses": { "type": "array", "items": { "type": "object" } },
+    "index_courant": { "type": "integer", "minimum": 0 },
+    "score_total": { "type": "integer", "minimum": 0 },
+    "total_questions": { "type": "integer", "minimum": 0 },
+    "duree_secondes": { "type": "integer", "minimum": 0 },
+    "date_passage": { "type": "string", "format": "date-time" },
+    "etat": { "type": "string", "enum": ["en_cours", "terminee", "abandonnee"] },
+    "sync_state": {
+      "type": "string",
+      "enum": ["local", "en_attente", "synchronisee", "echec"]
+    }
+  }
+}

@@ -1,0 +1,21 @@
+# Dépendances et installations
+node_modules/
+__pycache__/
+*.pyc
+.venv/
+venv/
+.env
+.env.*
+.vercel
+.DS_Store
+
+# Fichiers de travail locaux de la chaîne de contenu
+outils/rapports/*.tmp
+
+# Sortis de compilation — jamais versionnés, car le catalogue est versionné
+dist/
+build/
+
+# Sorties de tests
+coverage/
+.pytest_cache/

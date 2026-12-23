@@ -1,0 +1,982 @@
+{
+  "version": "2.0.0",
+  "date_audit": "2026-12-23",
+  "source": "questions_prod.json",
+  "questions_v1": 1360,
+  "questions_publiees": 1254,
+  "questions_retirees": 106,
+  "doublons_intra_domaine": [
+    {
+      "domaine": "biologie",
+      "conservée": "NEW_BIO_0395",
+      "retirées": [
+        "NEW_BIO_0455"
+      ],
+      "similarite": 1.0,
+      "motif": "Doublon intra-domaine : énoncés trop similaires (seuil 85 %)."
+    },
+    {
+      "domaine": "biologie",
+      "conservée": "NEW_BIO_0391",
+      "retirées": [
+        "NEW_BIO_0451"
+      ],
+      "similarite": 1.0,
+      "motif": "Doublon intra-domaine : énoncés trop similaires (seuil 85 %)."
+    },
+    {
+      "domaine": "biologie",
+      "conservée": "NEW_BIO_0398",
+      "retirées": [
+        "NEW_BIO_0458"
+      ],
+      "similarite": 1.0,
+      "motif": "Doublon intra-domaine : énoncés trop similaires (seuil 85 %)."
+    },
+    {
+      "domaine": "biologie",
+      "conservée": "NEW_BIO_0392",
+      "retirées": [
+        "NEW_BIO_0452"
+      ],
+      "similarite": 1.0,
+      "motif": "Doublon intra-domaine : énoncés trop similaires (seuil 85 %)."
+    },
+    {
+      "domaine": "biologie",
+      "conservée": "NEW_BIO_0393",
+      "retirées": [
+        "NEW_BIO_0453"
+      ],
+      "similarite": 1.0,
+      "motif": "Doublon intra-domaine : énoncés trop similaires (seuil 85 %)."
+    },
+    {
+      "domaine": "biologie",
+      "conservée": "NEW_BIO_0396",
+      "retirées": [
+        "NEW_BIO_0456"
+      ],
+      "similarite": 1.0,
+      "motif": "Doublon intra-domaine : énoncés trop similaires (seuil 85 %)."
+    },
+    {
+      "domaine": "biologie",
+      "conservée": "NEW_BIO_0400",
+      "retirées": [
+        "NEW_BIO_0460"
+      ],
+      "similarite": 1.0,
+      "motif": "Doublon intra-domaine : énoncés trop similaires (seuil 85 %)."
+    },
+    {
+      "domaine": "burkina_faso",
+      "conservée": "FR_2026_213",
+      "retirées": [
+        "NEW_BUR_0299"
+      ],
+      "similarite": 0.8889,
+      "motif": "Doublon intra-domaine : énoncés trop similaires (seuil 85 %)."
+    },
+    {
+      "domaine": "burkina_faso",
+      "conservée": "NEW_BUR_0401",
+      "retirées": [
+        "NEW_BUR_0461"
+      ],
+      "similarite": 1.0,
+      "motif": "Doublon intra-domaine : énoncés trop similaires (seuil 85 %)."
+    },
+    {
+      "domaine": "burkina_faso",
+      "conservée": "NEW_BUR_0404",
+      "retirées": [
+        "NEW_BUR_0464"
+      ],
+      "similarite": 1.0,
+      "motif": "Doublon intra-domaine : énoncés trop similaires (seuil 85 %)."
+    },
+    {
+      "domaine": "burkina_faso",
+      "conservée": "NEW_BUR_0406",
+      "retirées": [
+        "NEW_BUR_0466"
+      ],
+      "similarite": 1.0,
+      "motif": "Doublon intra-domaine : énoncés trop similaires (seuil 85 %)."
+    },
+    {
+      "domaine": "burkina_faso",
+      "conservée": "NEW_BUR_0410",
+      "retirées": [
+        "NEW_BUR_0470"
+      ],
+      "similarite": 1.0,
+      "motif": "Doublon intra-domaine : énoncés trop similaires (seuil 85 %)."
+    },
+    {
+      "domaine": "burkina_faso",
+      "conservée": "NEW_BUR_0416",
+      "retirées": [
+        "NEW_BUR_0476"
+      ],
+      "similarite": 1.0,
+      "motif": "Doublon intra-domaine : énoncés trop similaires (seuil 85 %)."
+    },
+    {
+      "domaine": "burkina_faso",
+      "conservée": "NEW_BUR_0407",
+      "retirées": [
+        "NEW_BUR_0467"
+      ],
+      "similarite": 1.0,
+      "motif": "Doublon intra-domaine : énoncés trop similaires (seuil 85 %)."
+    },
+    {
+      "domaine": "burkina_faso",
+      "conservée": "NEW_BUR_0412",
+      "retirées": [
+        "NEW_BUR_0472"
+      ],
+      "similarite": 1.0,
+      "motif": "Doublon intra-domaine : énoncés trop similaires (seuil 85 %)."
+    },
+    {
+      "domaine": "burkina_faso",
+      "conservée": "NEW_BUR_0417",
+      "retirées": [
+        "NEW_BUR_0477"
+      ],
+      "similarite": 1.0,
+      "motif": "Doublon intra-domaine : énoncés trop similaires (seuil 85 %)."
+    },
+    {
+      "domaine": "chimie",
+      "conservée": "NEW_CHI_0381",
+      "retirées": [
+        "NEW_CHI_0441"
+      ],
+      "similarite": 1.0,
+      "motif": "Doublon intra-domaine : énoncés trop similaires (seuil 85 %)."
+    },
+    {
+      "domaine": "chimie",
+      "conservée": "NEW_CHI_0382",
+      "retirées": [
+        "NEW_CHI_0442"
+      ],
+      "similarite": 1.0,
+      "motif": "Doublon intra-domaine : énoncés trop similaires (seuil 85 %)."
+    },
+    {
+      "domaine": "chimie",
+      "conservée": "NEW_CHI_0383",
+      "retirées": [
+        "NEW_CHI_0443"
+      ],
+      "similarite": 1.0,
+      "motif": "Doublon intra-domaine : énoncés trop similaires (seuil 85 %)."
+    },
+    {
+      "domaine": "chimie",
+      "conservée": "NEW_CHI_0384",
+      "retirées": [
+        "NEW_CHI_0444"
+      ],
+      "similarite": 1.0,
+      "motif": "Doublon intra-domaine : énoncés trop similaires (seuil 85 %)."
+    },
+    {
+      "domaine": "chimie",
+      "conservée": "NEW_CHI_0387",
+      "retirées": [
+        "NEW_CHI_0447"
+      ],
+      "similarite": 1.0,
+      "motif": "Doublon intra-domaine : énoncés trop similaires (seuil 85 %)."
+    },
+    {
+      "domaine": "chimie",
+      "conservée": "NEW_CHI_0389",
+      "retirées": [
+        "NEW_CHI_0449"
+      ],
+      "similarite": 1.0,
+      "motif": "Doublon intra-domaine : énoncés trop similaires (seuil 85 %)."
+    },
+    {
+      "domaine": "chimie",
+      "conservée": "NEW_CHI_0390",
+      "retirées": [
+        "NEW_CHI_0450"
+      ],
+      "similarite": 1.0,
+      "motif": "Doublon intra-domaine : énoncés trop similaires (seuil 85 %)."
+    },
+    {
+      "domaine": "chimie",
+      "conservée": "NEW_CHI_0386",
+      "retirées": [
+        "NEW_CHI_0446"
+      ],
+      "similarite": 1.0,
+      "motif": "Doublon intra-domaine : énoncés trop similaires (seuil 85 %)."
+    },
+    {
+      "domaine": "chimie",
+      "conservée": "NEW_CHI_0388",
+      "retirées": [
+        "NEW_CHI_0448"
+      ],
+      "similarite": 1.0,
+      "motif": "Doublon intra-domaine : énoncés trop similaires (seuil 85 %)."
+    },
+    {
+      "domaine": "chimie",
+      "conservée": "NEW_CHI_0385",
+      "retirées": [
+        "NEW_CHI_0445"
+      ],
+      "similarite": 1.0,
+      "motif": "Doublon intra-domaine : énoncés trop similaires (seuil 85 %)."
+    },
+    {
+      "domaine": "culture_generale",
+      "conservée": "NEW_CUL_0402",
+      "retirées": [
+        "NEW_CUL_0462"
+      ],
+      "similarite": 1.0,
+      "motif": "Doublon intra-domaine : énoncés trop similaires (seuil 85 %)."
+    },
+    {
+      "domaine": "culture_generale",
+      "conservée": "NEW_CUL_0405",
+      "retirées": [
+        "NEW_CUL_0465"
+      ],
+      "similarite": 1.0,
+      "motif": "Doublon intra-domaine : énoncés trop similaires (seuil 85 %)."
+    },
+    {
+      "domaine": "culture_generale",
+      "conservée": "NEW_CUL_0408",
+      "retirées": [
+        "NEW_CUL_0468"
+      ],
+      "similarite": 1.0,
+      "motif": "Doublon intra-domaine : énoncés trop similaires (seuil 85 %)."
+    },
+    {
+      "domaine": "culture_generale",
+      "conservée": "NEW_CUL_0409",
+      "retirées": [
+        "NEW_CUL_0469"
+      ],
+      "similarite": 1.0,
+      "motif": "Doublon intra-domaine : énoncés trop similaires (seuil 85 %)."
+    },
+    {
+      "domaine": "culture_generale",
+      "conservée": "NEW_CUL_0413",
+      "retirées": [
+        "NEW_CUL_0473"
+      ],
+      "similarite": 1.0,
+      "motif": "Doublon intra-domaine : énoncés trop similaires (seuil 85 %)."
+    },
+    {
+      "domaine": "culture_generale",
+      "conservée": "NEW_CUL_0414",
+      "retirées": [
+        "NEW_CUL_0474"
+      ],
+      "similarite": 1.0,
+      "motif": "Doublon intra-domaine : énoncés trop similaires (seuil 85 %)."
+    },
+    {
+      "domaine": "culture_generale",
+      "conservée": "NEW_CUL_0415",
+      "retirées": [
+        "NEW_CUL_0475"
+      ],
+      "similarite": 1.0,
+      "motif": "Doublon intra-domaine : énoncés trop similaires (seuil 85 %)."
+    },
+    {
+      "domaine": "culture_generale",
+      "conservée": "NEW_CUL_0418",
+      "retirées": [
+        "NEW_CUL_0478"
+      ],
+      "similarite": 1.0,
+      "motif": "Doublon intra-domaine : énoncés trop similaires (seuil 85 %)."
+    },
+    {
+      "domaine": "culture_generale",
+      "conservée": "NEW_CUL_0420",
+      "retirées": [
+        "NEW_CUL_0480"
+      ],
+      "similarite": 1.0,
+      "motif": "Doublon intra-domaine : énoncés trop similaires (seuil 85 %)."
+    },
+    {
+      "domaine": "culture_generale",
+      "conservée": "NEW_CUL_0403",
+      "retirées": [
+        "NEW_CUL_0463"
+      ],
+      "similarite": 1.0,
+      "motif": "Doublon intra-domaine : énoncés trop similaires (seuil 85 %)."
+    },
+    {
+      "domaine": "culture_generale",
+      "conservée": "NEW_CUL_0411",
+      "retirées": [
+        "NEW_CUL_0471"
+      ],
+      "similarite": 1.0,
+      "motif": "Doublon intra-domaine : énoncés trop similaires (seuil 85 %)."
+    },
+    {
+      "domaine": "culture_generale",
+      "conservée": "NEW_CUL_0419",
+      "retirées": [
+        "NEW_CUL_0479"
+      ],
+      "similarite": 1.0,
+      "motif": "Doublon intra-domaine : énoncés trop similaires (seuil 85 %)."
+    },
+    {
+      "domaine": "mathematiques",
+      "conservée": "NEW_MAT_0362",
+      "retirées": [
+        "NEW_MAT_0422"
+      ],
+      "similarite": 1.0,
+      "motif": "Doublon intra-domaine : énoncés trop similaires (seuil 85 %)."
+    },
+    {
+      "domaine": "mathematiques",
+      "conservée": "NEW_MAT_0363",
+      "retirées": [
+        "NEW_MAT_0423"
+      ],
+      "similarite": 1.0,
+      "motif": "Doublon intra-domaine : énoncés trop similaires (seuil 85 %)."
+    },
+    {
+      "domaine": "mathematiques",
+      "conservée": "NEW_MAT_0368",
+      "retirées": [
+        "NEW_MAT_0428"
+      ],
+      "similarite": 1.0,
+      "motif": "Doublon intra-domaine : énoncés trop similaires (seuil 85 %)."
+    },
+    {
+      "domaine": "mathematiques",
+      "conservée": "NEW_MAT_0361",
+      "retirées": [
+        "NEW_MAT_0421"
+      ],
+      "similarite": 1.0,
+      "motif": "Doublon intra-domaine : énoncés trop similaires (seuil 85 %)."
+    },
+    {
+      "domaine": "mathematiques",
+      "conservée": "NEW_MAT_0364",
+      "retirées": [
+        "NEW_MAT_0424"
+      ],
+      "similarite": 1.0,
+      "motif": "Doublon intra-domaine : énoncés trop similaires (seuil 85 %)."
+    },
+    {
+      "domaine": "mathematiques",
+      "conservée": "NEW_MAT_0365",
+      "retirées": [
+        "NEW_MAT_0425"
+      ],
+      "similarite": 1.0,
+      "motif": "Doublon intra-domaine : énoncés trop similaires (seuil 85 %)."
+    },
+    {
+      "domaine": "mathematiques",
+      "conservée": "NEW_MAT_0366",
+      "retirées": [
+        "NEW_MAT_0426"
+      ],
+      "similarite": 1.0,
+      "motif": "Doublon intra-domaine : énoncés trop similaires (seuil 85 %)."
+    },
+    {
+      "domaine": "mathematiques",
+      "conservée": "NEW_MAT_0367",
+      "retirées": [
+        "NEW_MAT_0427"
+      ],
+      "similarite": 1.0,
+      "motif": "Doublon intra-domaine : énoncés trop similaires (seuil 85 %)."
+    },
+    {
+      "domaine": "mathematiques",
+      "conservée": "NEW_MAT_0369",
+      "retirées": [
+        "NEW_MAT_0429"
+      ],
+      "similarite": 1.0,
+      "motif": "Doublon intra-domaine : énoncés trop similaires (seuil 85 %)."
+    },
+    {
+      "domaine": "mathematiques",
+      "conservée": "NEW_MAT_0370",
+      "retirées": [
+        "NEW_MAT_0430"
+      ],
+      "similarite": 1.0,
+      "motif": "Doublon intra-domaine : énoncés trop similaires (seuil 85 %)."
+    },
+    {
+      "domaine": "physique",
+      "conservée": "NEW_PHY_0374",
+      "retirées": [
+        "NEW_PHY_0434"
+      ],
+      "similarite": 1.0,
+      "motif": "Doublon intra-domaine : énoncés trop similaires (seuil 85 %)."
+    },
+    {
+      "domaine": "physique",
+      "conservée": "NEW_PHY_0377",
+      "retirées": [
+        "NEW_PHY_0437"
+      ],
+      "similarite": 1.0,
+      "motif": "Doublon intra-domaine : énoncés trop similaires (seuil 85 %)."
+    },
+    {
+      "domaine": "physique",
+      "conservée": "NEW_PHY_0378",
+      "retirées": [
+        "NEW_PHY_0438"
+      ],
+      "similarite": 1.0,
+      "motif": "Doublon intra-domaine : énoncés trop similaires (seuil 85 %)."
+    },
+    {
+      "domaine": "physique",
+      "conservée": "NEW_PHY_0379",
+      "retirées": [
+        "NEW_PHY_0439"
+      ],
+      "similarite": 1.0,
+      "motif": "Doublon intra-domaine : énoncés trop similaires (seuil 85 %)."
+    },
+    {
+      "domaine": "physique",
+      "conservée": "NEW_PHY_0371",
+      "retirées": [
+        "NEW_PHY_0431"
+      ],
+      "similarite": 1.0,
+      "motif": "Doublon intra-domaine : énoncés trop similaires (seuil 85 %)."
+    },
+    {
+      "domaine": "physique",
+      "conservée": "NEW_PHY_0372",
+      "retirées": [
+        "NEW_PHY_0432"
+      ],
+      "similarite": 1.0,
+      "motif": "Doublon intra-domaine : énoncés trop similaires (seuil 85 %)."
+    },
+    {
+      "domaine": "physique",
+      "conservée": "NEW_PHY_0373",
+      "retirées": [
+        "NEW_PHY_0433"
+      ],
+      "similarite": 1.0,
+      "motif": "Doublon intra-domaine : énoncés trop similaires (seuil 85 %)."
+    },
+    {
+      "domaine": "physique",
+      "conservée": "NEW_PHY_0375",
+      "retirées": [
+        "NEW_PHY_0435"
+      ],
+      "similarite": 1.0,
+      "motif": "Doublon intra-domaine : énoncés trop similaires (seuil 85 %)."
+    },
+    {
+      "domaine": "physique",
+      "conservée": "NEW_PHY_0376",
+      "retirées": [
+        "NEW_PHY_0436"
+      ],
+      "similarite": 1.0,
+      "motif": "Doublon intra-domaine : énoncés trop similaires (seuil 85 %)."
+    },
+    {
+      "domaine": "physique",
+      "conservée": "NEW_PHY_0380",
+      "retirées": [
+        "NEW_PHY_0440"
+      ],
+      "similarite": 1.0,
+      "motif": "Doublon intra-domaine : énoncés trop similaires (seuil 85 %)."
+    },
+    {
+      "domaine": "questions_mixtes",
+      "conservée": "NEW_GEN_0361",
+      "retirées": [
+        "NEW_GEN_0421"
+      ],
+      "similarite": 1.0,
+      "motif": "Doublon intra-domaine : énoncés trop similaires (seuil 85 %)."
+    },
+    {
+      "domaine": "questions_mixtes",
+      "conservée": "NEW_GEN_0364",
+      "retirées": [
+        "NEW_GEN_0424"
+      ],
+      "similarite": 1.0,
+      "motif": "Doublon intra-domaine : énoncés trop similaires (seuil 85 %)."
+    },
+    {
+      "domaine": "questions_mixtes",
+      "conservée": "NEW_GEN_0365",
+      "retirées": [
+        "NEW_GEN_0425"
+      ],
+      "similarite": 1.0,
+      "motif": "Doublon intra-domaine : énoncés trop similaires (seuil 85 %)."
+    },
+    {
+      "domaine": "questions_mixtes",
+      "conservée": "NEW_GEN_0366",
+      "retirées": [
+        "NEW_GEN_0426"
+      ],
+      "similarite": 1.0,
+      "motif": "Doublon intra-domaine : énoncés trop similaires (seuil 85 %)."
+    },
+    {
+      "domaine": "questions_mixtes",
+      "conservée": "NEW_GEN_0367",
+      "retirées": [
+        "NEW_GEN_0427"
+      ],
+      "similarite": 1.0,
+      "motif": "Doublon intra-domaine : énoncés trop similaires (seuil 85 %)."
+    },
+    {
+      "domaine": "questions_mixtes",
+      "conservée": "NEW_GEN_0369",
+      "retirées": [
+        "NEW_GEN_0429"
+      ],
+      "similarite": 1.0,
+      "motif": "Doublon intra-domaine : énoncés trop similaires (seuil 85 %)."
+    },
+    {
+      "domaine": "questions_mixtes",
+      "conservée": "NEW_GEN_0370",
+      "retirées": [
+        "NEW_GEN_0430"
+      ],
+      "similarite": 1.0,
+      "motif": "Doublon intra-domaine : énoncés trop similaires (seuil 85 %)."
+    },
+    {
+      "domaine": "questions_mixtes",
+      "conservée": "NEW_GEN_0371",
+      "retirées": [
+        "NEW_GEN_0431"
+      ],
+      "similarite": 1.0,
+      "motif": "Doublon intra-domaine : énoncés trop similaires (seuil 85 %)."
+    },
+    {
+      "domaine": "questions_mixtes",
+      "conservée": "NEW_GEN_0372",
+      "retirées": [
+        "NEW_GEN_0432"
+      ],
+      "similarite": 1.0,
+      "motif": "Doublon intra-domaine : énoncés trop similaires (seuil 85 %)."
+    },
+    {
+      "domaine": "questions_mixtes",
+      "conservée": "NEW_GEN_0373",
+      "retirées": [
+        "NEW_GEN_0433"
+      ],
+      "similarite": 1.0,
+      "motif": "Doublon intra-domaine : énoncés trop similaires (seuil 85 %)."
+    },
+    {
+      "domaine": "questions_mixtes",
+      "conservée": "NEW_GEN_0375",
+      "retirées": [
+        "NEW_GEN_0435"
+      ],
+      "similarite": 1.0,
+      "motif": "Doublon intra-domaine : énoncés trop similaires (seuil 85 %)."
+    },
+    {
+      "domaine": "questions_mixtes",
+      "conservée": "NEW_GEN_0376",
+      "retirées": [
+        "NEW_GEN_0436"
+      ],
+      "similarite": 1.0,
+      "motif": "Doublon intra-domaine : énoncés trop similaires (seuil 85 %)."
+    },
+    {
+      "domaine": "questions_mixtes",
+      "conservée": "NEW_GEN_0380",
+      "retirées": [
+        "NEW_GEN_0440"
+      ],
+      "similarite": 1.0,
+      "motif": "Doublon intra-domaine : énoncés trop similaires (seuil 85 %)."
+    },
+    {
+      "domaine": "questions_mixtes",
+      "conservée": "NEW_GEN_0385",
+      "retirées": [
+        "NEW_GEN_0445"
+      ],
+      "similarite": 1.0,
+      "motif": "Doublon intra-domaine : énoncés trop similaires (seuil 85 %)."
+    },
+    {
+      "domaine": "questions_mixtes",
+      "conservée": "NEW_GEN_0386",
+      "retirées": [
+        "NEW_GEN_0446"
+      ],
+      "similarite": 1.0,
+      "motif": "Doublon intra-domaine : énoncés trop similaires (seuil 85 %)."
+    },
+    {
+      "domaine": "questions_mixtes",
+      "conservée": "NEW_GEN_0388",
+      "retirées": [
+        "NEW_GEN_0448"
+      ],
+      "similarite": 1.0,
+      "motif": "Doublon intra-domaine : énoncés trop similaires (seuil 85 %)."
+    },
+    {
+      "domaine": "questions_mixtes",
+      "conservée": "NEW_GEN_0391",
+      "retirées": [
+        "NEW_GEN_0451"
+      ],
+      "similarite": 1.0,
+      "motif": "Doublon intra-domaine : énoncés trop similaires (seuil 85 %)."
+    },
+    {
+      "domaine": "questions_mixtes",
+      "conservée": "NEW_GEN_0392",
+      "retirées": [
+        "NEW_GEN_0452"
+      ],
+      "similarite": 1.0,
+      "motif": "Doublon intra-domaine : énoncés trop similaires (seuil 85 %)."
+    },
+    {
+      "domaine": "questions_mixtes",
+      "conservée": "NEW_GEN_0393",
+      "retirées": [
+        "NEW_GEN_0453"
+      ],
+      "similarite": 1.0,
+      "motif": "Doublon intra-domaine : énoncés trop similaires (seuil 85 %)."
+    },
+    {
+      "domaine": "questions_mixtes",
+      "conservée": "NEW_GEN_0394",
+      "retirées": [
+        "NEW_GEN_0454"
+      ],
+      "similarite": 1.0,
+      "motif": "Doublon intra-domaine : énoncés trop similaires (seuil 85 %)."
+    },
+    {
+      "domaine": "questions_mixtes",
+      "conservée": "NEW_GEN_0396",
+      "retirées": [
+        "NEW_GEN_0456"
+      ],
+      "similarite": 1.0,
+      "motif": "Doublon intra-domaine : énoncés trop similaires (seuil 85 %)."
+    },
+    {
+      "domaine": "questions_mixtes",
+      "conservée": "NEW_GEN_0397",
+      "retirées": [
+        "NEW_GEN_0457"
+      ],
+      "similarite": 1.0,
+      "motif": "Doublon intra-domaine : énoncés trop similaires (seuil 85 %)."
+    },
+    {
+      "domaine": "questions_mixtes",
+      "conservée": "NEW_GEN_0398",
+      "retirées": [
+        "NEW_GEN_0458"
+      ],
+      "similarite": 1.0,
+      "motif": "Doublon intra-domaine : énoncés trop similaires (seuil 85 %)."
+    },
+    {
+      "domaine": "questions_mixtes",
+      "conservée": "NEW_GEN_0399",
+      "retirées": [
+        "NEW_GEN_0459"
+      ],
+      "similarite": 1.0,
+      "motif": "Doublon intra-domaine : énoncés trop similaires (seuil 85 %)."
+    },
+    {
+      "domaine": "questions_mixtes",
+      "conservée": "NEW_GEN_0400",
+      "retirées": [
+        "NEW_GEN_0460"
+      ],
+      "similarite": 1.0,
+      "motif": "Doublon intra-domaine : énoncés trop similaires (seuil 85 %)."
+    },
+    {
+      "domaine": "questions_mixtes",
+      "conservée": "NEW_GEN_0401",
+      "retirées": [
+        "NEW_GEN_0461"
+      ],
+      "similarite": 1.0,
+      "motif": "Doublon intra-domaine : énoncés trop similaires (seuil 85 %)."
+    },
+    {
+      "domaine": "questions_mixtes",
+      "conservée": "NEW_GEN_0402",
+      "retirées": [
+        "NEW_GEN_0462"
+      ],
+      "similarite": 1.0,
+      "motif": "Doublon intra-domaine : énoncés trop similaires (seuil 85 %)."
+    },
+    {
+      "domaine": "questions_mixtes",
+      "conservée": "NEW_GEN_0403",
+      "retirées": [
+        "NEW_GEN_0463"
+      ],
+      "similarite": 1.0,
+      "motif": "Doublon intra-domaine : énoncés trop similaires (seuil 85 %)."
+    },
+    {
+      "domaine": "questions_mixtes",
+      "conservée": "NEW_GEN_0404",
+      "retirées": [
+        "NEW_GEN_0464"
+      ],
+      "similarite": 1.0,
+      "motif": "Doublon intra-domaine : énoncés trop similaires (seuil 85 %)."
+    },
+    {
+      "domaine": "questions_mixtes",
+      "conservée": "NEW_GEN_0405",
+      "retirées": [
+        "NEW_GEN_0465"
+      ],
+      "similarite": 1.0,
+      "motif": "Doublon intra-domaine : énoncés trop similaires (seuil 85 %)."
+    },
+    {
+      "domaine": "questions_mixtes",
+      "conservée": "NEW_GEN_0406",
+      "retirées": [
+        "NEW_GEN_0466"
+      ],
+      "similarite": 1.0,
+      "motif": "Doublon intra-domaine : énoncés trop similaires (seuil 85 %)."
+    },
+    {
+      "domaine": "questions_mixtes",
+      "conservée": "NEW_GEN_0407",
+      "retirées": [
+        "NEW_GEN_0467"
+      ],
+      "similarite": 1.0,
+      "motif": "Doublon intra-domaine : énoncés trop similaires (seuil 85 %)."
+    },
+    {
+      "domaine": "questions_mixtes",
+      "conservée": "NEW_GEN_0408",
+      "retirées": [
+        "NEW_GEN_0468"
+      ],
+      "similarite": 1.0,
+      "motif": "Doublon intra-domaine : énoncés trop similaires (seuil 85 %)."
+    },
+    {
+      "domaine": "questions_mixtes",
+      "conservée": "NEW_GEN_0409",
+      "retirées": [
+        "NEW_GEN_0469"
+      ],
+      "similarite": 1.0,
+      "motif": "Doublon intra-domaine : énoncés trop similaires (seuil 85 %)."
+    },
+    {
+      "domaine": "questions_mixtes",
+      "conservée": "NEW_GEN_0410",
+      "retirées": [
+        "NEW_GEN_0470"
+      ],
+      "similarite": 1.0,
+      "motif": "Doublon intra-domaine : énoncés trop similaires (seuil 85 %)."
+    },
+    {
+      "domaine": "questions_mixtes",
+      "conservée": "NEW_GEN_0411",
+      "retirées": [
+        "NEW_GEN_0471"
+      ],
+      "similarite": 1.0,
+      "motif": "Doublon intra-domaine : énoncés trop similaires (seuil 85 %)."
+    },
+    {
+      "domaine": "questions_mixtes",
+      "conservée": "NEW_GEN_0412",
+      "retirées": [
+        "NEW_GEN_0472"
+      ],
+      "similarite": 1.0,
+      "motif": "Doublon intra-domaine : énoncés trop similaires (seuil 85 %)."
+    },
+    {
+      "domaine": "questions_mixtes",
+      "conservée": "NEW_GEN_0413",
+      "retirées": [
+        "NEW_GEN_0473"
+      ],
+      "similarite": 1.0,
+      "motif": "Doublon intra-domaine : énoncés trop similaires (seuil 85 %)."
+    },
+    {
+      "domaine": "questions_mixtes",
+      "conservée": "NEW_GEN_0414",
+      "retirées": [
+        "NEW_GEN_0474"
+      ],
+      "similarite": 1.0,
+      "motif": "Doublon intra-domaine : énoncés trop similaires (seuil 85 %)."
+    },
+    {
+      "domaine": "questions_mixtes",
+      "conservée": "NEW_GEN_0415",
+      "retirées": [
+        "NEW_GEN_0475"
+      ],
+      "similarite": 1.0,
+      "motif": "Doublon intra-domaine : énoncés trop similaires (seuil 85 %)."
+    },
+    {
+      "domaine": "questions_mixtes",
+      "conservée": "NEW_GEN_0416",
+      "retirées": [
+        "NEW_GEN_0476"
+      ],
+      "similarite": 1.0,
+      "motif": "Doublon intra-domaine : énoncés trop similaires (seuil 85 %)."
+    },
+    {
+      "domaine": "questions_mixtes",
+      "conservée": "NEW_GEN_0417",
+      "retirées": [
+        "NEW_GEN_0477"
+      ],
+      "similarite": 1.0,
+      "motif": "Doublon intra-domaine : énoncés trop similaires (seuil 85 %)."
+    },
+    {
+      "domaine": "questions_mixtes",
+      "conservée": "NEW_GEN_0418",
+      "retirées": [
+        "NEW_GEN_0478"
+      ],
+      "similarite": 1.0,
+      "motif": "Doublon intra-domaine : énoncés trop similaires (seuil 85 %)."
+    },
+    {
+      "domaine": "questions_mixtes",
+      "conservée": "NEW_GEN_0419",
+      "retirées": [
+        "NEW_GEN_0479"
+      ],
+      "similarite": 1.0,
+      "motif": "Doublon intra-domaine : énoncés trop similaires (seuil 85 %)."
+    },
+    {
+      "domaine": "questions_mixtes",
+      "conservée": "NEW_GEN_0420",
+      "retirées": [
+        "NEW_GEN_0480"
+      ],
+      "similarite": 1.0,
+      "motif": "Doublon intra-domaine : énoncés trop similaires (seuil 85 %)."
+    },
+    {
+      "domaine": "svt",
+      "conservée": "NEW_SVT_0394",
+      "retirées": [
+        "NEW_SVT_0454"
+      ],
+      "similarite": 1.0,
+      "motif": "Doublon intra-domaine : énoncés trop similaires (seuil 85 %)."
+    },
+    {
+      "domaine": "svt",
+      "conservée": "NEW_SVT_0397",
+      "retirées": [
+        "NEW_SVT_0457"
+      ],
+      "similarite": 1.0,
+      "motif": "Doublon intra-domaine : énoncés trop similaires (seuil 85 %)."
+    },
+    {
+      "domaine": "svt",
+      "conservée": "NEW_SVT_0399",
+      "retirées": [
+        "NEW_SVT_0459"
+      ],
+      "similarite": 1.0,
+      "motif": "Doublon intra-domaine : énoncés trop similaires (seuil 85 %)."
+    }
+  ],
+  "miroir_inter_domaines": {
+    "nombre": 414,
+    "commentaire": "La banque « questions mixtes » reproduit les banques disciplinaires avec les propositions permutées : c'est la vue transversale du référentiel, assumée par construction. Le moteur de tirage interdit de retenir deux questions de même énoncé dans une même épreuve."
+  },
+  "distribution_bonnes_reponses": {
+    "0": 314,
+    "1": 314,
+    "2": 313,
+    "3": 313
+  },
+  "controles": {
+    "equilibre_bonnes_reponses": {
+      "ecart": 1,
+      "seuil": "1 pour 1000 questions"
+    },
+    "identifiants_uniques": true,
+    "domaines_complets": true
+  }
+}

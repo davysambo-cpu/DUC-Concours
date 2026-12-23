@@ -1,0 +1,188 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://duc-concours.bf/schemas/epreuve.schema.json",
+  "title": "Plan d'épreuve",
+  "description": "Description déclarative d'une épreuve simulée. Le moteur de tirage ne connaît QUE ce document.",
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["id", "libelle", "duree_minutes", "longueur", "sections", "comportement"],
+  "properties": {
+    "id": {
+      "type": "string",
+      "pattern": "^[a-z0-9]+(-[a-z0-9]+)*$",
+      "description": "Identifiant kebab-case stable.",
+      "examples": ["concours-blanc-global", "revision-libre", "concours-specialite-energie"]
+    },
+    "libelle": {
+      "type": "string",
+      "minLength": 3,
+      "maxLength": 120
+    },
+    "description": {
+      "type": "string",
+      "maxLength": 400
+    },
+    "duree_minutes": {
+      "type": ["integer", "null"],
+      "minimum": 1,
+      "maximum": 240,
+      "description": "null = pas de chronomètre (révision libre)."
+    },
+    "longueur": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["mode"],
+      "properties": {
+        "mode": {
+          "type": "string",
+          "enum": ["fixe", "variable", "tout_le_catalogue"],
+          "description": "fixe = nombre exact ; variable = choisi par le candidat ; tout_le_catalogue = tout l'ensemble éligible."
+        },
+        "valeur": {
+          "type": "integer",
+          "minimum": 1,
+          "maximum": 500,
+          "description": "Requis si mode=fixe."
+        },
+        "choix": {
+          "type": "array",
+          "minItems": 2,
+          "maxItems": 10,
+          "items": {
+            "type": "object",
+            "additionalProperties": false,
+            "required": ["valeur", "libelle"],
+            "properties": {
+              "valeur": { "type": "integer", "minimum": 1 },
+              "libelle": { "type": "string", "maxLength": 80 }
+            }
+          },
+          "description": "Requis si mode=variable."
+        }
+      }
+    },
+    "sections": {
+      "type": "array",
+      "minItems": 1,
+      "maxItems": 20,
+      "description": "Répartition du quota entre domaines et catégories. Le total des quotas doit être exactement égal à la longueur de l'épreuve.",
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": ["type", "quota"],
+        "properties": {
+          "type": {
+            "type": "string",
+            "enum": ["domaine", "theme", "categorie"],
+            "description": "domaine = un domaine entier ; theme = un thème précis ; categorie = un ensemble de thèmes listés."
+          },
+          "cibles": {
+            "type": "array",
+            "minItems": 1,
+            "maxItems": 60,
+            "items": { "type": "string" },
+            "description": "Domaines ou thèmes concernés. Requis pour type=domaine et type=theme."
+          },
+          "themes": {
+            "type": "array",
+            "minItems": 1,
+            "maxItems": 120,
+            "items": { "type": "string" },
+            "description": "Thèmes concernés. Requis pour type=categorie."
+          },
+          "quota": {
+            "type": "integer",
+            "minimum": 0,
+            "maximum": 500,
+            "description": "Nombre de questions tirées pour cette section. 0 = non applicable."
+          },
+          "repartition": {
+            "type": "string",
+            "enum": ["proportionnelle", "egale", "ordre"],
+            "default": "proportionnelle",
+            "description": "proportionnelle = au prorata de la taille des banques ; egale = un quota identique par cible ; ordre = ordre de priorité, les cibles vides cèdent leur place."
+          },
+          "priorite": {
+            "type": "integer",
+            "minimum": 1,
+            "maximum": 100,
+            "description": "Ordre de priorité pour type=ordre."
+          },
+          "seuil_activation": {
+            "type": "integer",
+            "minimum": 0,
+            "maximum": 1000,
+            "description": "Nombre minimal de questions disponibles dans les cibles pour que la section soit servie. 0 = pas de seuil."
+          }
+        }
+      }
+    },
+    "culture_generale": {
+      "type": "object",
+      "description": "Paramètres de la partie culture générale, distincte des sections disciplinaires.",
+      "additionalProperties": false,
+      "properties": {
+        "quota": { "type": "integer", "minimum": 0, "maximum": 500 },
+        "themes_prioritaires": {
+          "type": "array",
+          "maxItems": 30,
+          "items": { "type": "string" },
+          "description": "Tirage en alternance entre ces thèmes, pour qu'aucun ne monopolise le quota."
+        },
+        "themes_complementaires": {
+          "type": "array",
+          "maxItems": 30,
+          "items": { "type": "string" },
+          "description": "Utilisés uniquement si les thèmes prioritaires ne couvrent pas le quota."
+        }
+      }
+    },
+    "comportement": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["correction_immediate", "melanger_options", "utiliser_leitner", "melanger_questions"],
+      "properties": {
+        "correction_immediate": {
+          "type": "boolean",
+          "description": "true = l'explication s'affiche après chaque validation (révision libre). false = correction en fin de session uniquement."
+        },
+        "melanger_options": { "type": "boolean", "default": true },
+        "melanger_questions": { "type": "boolean", "default": true },
+        "utiliser_leitner": {
+          "type": "boolean",
+          "description": "true = priorité aux questions jamais vues puis au plus fort taux d'échec."
+        },
+        "statut_reussi": {
+          "type": "integer",
+          "minimum": 0,
+          "maximum": 100,
+          "default": 60,
+          "description": "Score en % au-delà duquel la matière est considérée acquise. Utilisé par les recommandations."
+        }
+      }
+    },
+    "disponibilite": {
+      "type": "object",
+      "description": "Conditions d'activation de l'épreuve.",
+      "additionalProperties": false,
+      "properties": {
+        "seuil_par_cible": {
+          "type": "integer",
+          "minimum": 0,
+          "maximum": 1000,
+          "default": 0,
+          "description": "Nombre minimal de questions par cible pour que l'épreuve soit proposée."
+        },
+        "message_si_indisponible": {
+          "type": "string",
+          "maxLength": 400,
+          "description": "Message affiché au candidat. Si absent, un message par défaut listant les cibles manquantes est généré."
+        }
+      }
+    },
+    "specialite": {
+      "type": "string",
+      "description": "Clé de la spécialité à laquelle l'épreuve est rattachée, le cas échéant."
+    }
+  }
+}

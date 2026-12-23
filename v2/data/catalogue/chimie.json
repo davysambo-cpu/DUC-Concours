@@ -1,0 +1,2351 @@
+[
+  {
+    "id": "NOUV-CHIM-0001",
+    "domaine": "chimie",
+    "theme": "Solutions",
+    "type": "single",
+    "question": "Le produit ionique de l'eau Ke à 25°C vaut :",
+    "options": [
+      "14",
+      "10^-7",
+      "7",
+      "10^-14"
+    ],
+    "reponses_correctes": "WzNd",
+    "explication": "UsOpcG9uc2UgYXR0ZW5kdWUgOiBbSDNPK10gKiBbT0gtXSA9IDEwXi0xNC4=",
+    "difficulte": "facile",
+    "references": [],
+    "version": 1,
+    "date_creation": "2026-10-07",
+    "date_derniere_modification": "2026-10-07",
+    "statut": "publie",
+    "origine": {
+      "v1_id": "NEW_CHI_0013",
+      "famille": "NOUV",
+      "lot": "CHI",
+      "migration_note": "Rattachement par la matière V1 ; thème déduit de la catégorie V1. Difficulté estimée par heuristique, à confirmer en relecture. Ordre des propositions rééquilibré pour l'équilibre des bonnes réponses."
+    }
+  },
+  {
+    "id": "NOUV-CHIM-0002",
+    "domaine": "chimie",
+    "theme": "Chimie organique",
+    "type": "single",
+    "question": "Le groupe caractéristique des amines est :",
+    "options": [
+      "-NH2",
+      "-CONH2",
+      "-OH",
+      "-CHO"
+    ],
+    "reponses_correctes": "WzBd",
+    "explication": "TGVzIGFtaW5lcyBzb250IGTDqXJpdsOpZXMgZGUgbCdhbW1vbmlhYyBOSDMgcGFyIHN1YnN0aXR1dGlvbiBkJ2Fsa3lsZXMu",
+    "difficulte": "facile",
+    "references": [],
+    "version": 1,
+    "date_creation": "2026-10-07",
+    "date_derniere_modification": "2026-10-07",
+    "statut": "publie",
+    "origine": {
+      "v1_id": "NEW_CHI_0015",
+      "famille": "NOUV",
+      "lot": "CHI",
+      "migration_note": "Rattachement par la matière V1 ; thème déduit de la catégorie V1. Difficulté estimée par heuristique, à confirmer en relecture. Ordre des propositions rééquilibré pour l'équilibre des bonnes réponses."
+    }
+  },
+  {
+    "id": "NOUV-CHIM-0003",
+    "domaine": "chimie",
+    "theme": "Électrochimie",
+    "type": "single",
+    "question": "À l'anode d'une pile, il se produit toujours :",
+    "options": [
+      "Un dégagement de chaleur",
+      "Une oxydation",
+      "Une réduction",
+      "Une fusion"
+    ],
+    "reponses_correctes": "WzFd",
+    "explication": "TW95ZW4gbW7DqW1vdGVjaG5pcXVlIDogQW5vZGUgPSBPeHlkYXRpb24gKHZveWVsbGVzKSA7IENhdGhvZGUgPSBSw6lkdWN0aW9uIChjb25zb25uZXMpLg==",
+    "difficulte": "facile",
+    "references": [],
+    "version": 1,
+    "date_creation": "2026-10-07",
+    "date_derniere_modification": "2026-10-07",
+    "statut": "publie",
+    "origine": {
+      "v1_id": "NEW_CHI_0017",
+      "famille": "NOUV",
+      "lot": "CHI",
+      "migration_note": "Rattachement par la matière V1 ; thème déduit de la catégorie V1. Difficulté estimée par heuristique, à confirmer en relecture. Ordre des propositions rééquilibré pour l'équilibre des bonnes réponses."
+    }
+  },
+  {
+    "id": "NOUV-CHIM-0004",
+    "domaine": "chimie",
+    "theme": "Cinétique chimique",
+    "type": "single",
+    "question": "L'unité d'une vitesse de réaction est généralement :",
+    "options": [
+      "g/L",
+      "mol/L",
+      "mol.L^-1.s^-1",
+      "s/mol"
+    ],
+    "reponses_correctes": "WzJd",
+    "explication": "Qydlc3QgbGEgdmFyaWF0aW9uIGRlIGNvbmNlbnRyYXRpb24gKG1vbC9MKSBwYXIgdW5pdMOpIGRlIHRlbXBzIChzKS4=",
+    "difficulte": "facile",
+    "references": [],
+    "version": 1,
+    "date_creation": "2026-10-07",
+    "date_derniere_modification": "2026-10-07",
+    "statut": "publie",
+    "origine": {
+      "v1_id": "NEW_CHI_0019",
+      "famille": "NOUV",
+      "lot": "CHI",
+      "migration_note": "Rattachement par la matière V1 ; thème déduit de la catégorie V1. Difficulté estimée par heuristique, à confirmer en relecture. Ordre des propositions rééquilibré pour l'équilibre des bonnes réponses."
+    }
+  },
+  {
+    "id": "NOUV-CHIM-0005",
+    "domaine": "chimie",
+    "theme": "Atomistique",
+    "type": "single",
+    "question": "Combien d'électrons peut contenir au maximum la sous-couche 'p' ?",
+    "options": [
+      "2",
+      "10",
+      "14",
+      "6"
+    ],
+    "reponses_correctes": "WzNd",
+    "explication": "UsOpcG9uc2UgYXR0ZW5kdWUgOiBzPTIsIHA9NiwgZD0xMCwgZj0xNC4=",
+    "difficulte": "intermediaire",
+    "references": [],
+    "version": 1,
+    "date_creation": "2026-10-07",
+    "date_derniere_modification": "2026-10-07",
+    "statut": "publie",
+    "origine": {
+      "v1_id": "NEW_CHI_0021",
+      "famille": "NOUV",
+      "lot": "CHI",
+      "migration_note": "Rattachement par la matière V1 ; thème déduit de la catégorie V1. Difficulté estimée par heuristique, à confirmer en relecture. Ordre des propositions rééquilibré pour l'équilibre des bonnes réponses."
+    }
+  },
+  {
+    "id": "NOUV-CHIM-0006",
+    "domaine": "chimie",
+    "theme": "Liaisons chimiques",
+    "type": "single",
+    "question": "Une liaison covalente résulte de :",
+    "options": [
+      "Une mise en commun d'électrons",
+      "Une attraction magnétique",
+      "La fusion de deux noyaux",
+      "Un transfert d'électrons"
+    ],
+    "reponses_correctes": "WzBd",
+    "explication": "TGUgcGFydGFnZSBkZSBkb3VibGV0cyDDqWxlY3Ryb25pcXVlcyBlbnRyZSBkZXV4IGF0b21lcy4=",
+    "difficulte": "facile",
+    "references": [],
+    "version": 1,
+    "date_creation": "2026-10-07",
+    "date_derniere_modification": "2026-10-07",
+    "statut": "publie",
+    "origine": {
+      "v1_id": "NEW_CHI_0023",
+      "famille": "NOUV",
+      "lot": "CHI",
+      "migration_note": "Rattachement par la matière V1 ; thème déduit de la catégorie V1. Difficulté estimée par heuristique, à confirmer en relecture. Ordre des propositions rééquilibré pour l'équilibre des bonnes réponses."
+    }
+  },
+  {
+    "id": "NOUV-CHIM-0007",
+    "domaine": "chimie",
+    "theme": "Acides et bases",
+    "type": "single",
+    "question": "L'ammoniac (NH3) est :",
+    "options": [
+      "Un acide fort",
+      "Une base faible",
+      "Un sel",
+      "Un gaz neutre"
+    ],
+    "reponses_correctes": "WzFd",
+    "explication": "TkgzIHBldXQgY2FwdGVyIHVuIHByb3RvbiBwb3VyIGRldmVuaXIgTkg0Ky4=",
+    "difficulte": "facile",
+    "references": [],
+    "version": 1,
+    "date_creation": "2026-10-07",
+    "date_derniere_modification": "2026-10-07",
+    "statut": "publie",
+    "origine": {
+      "v1_id": "NEW_CHI_0025",
+      "famille": "NOUV",
+      "lot": "CHI",
+      "migration_note": "Rattachement par la matière V1 ; thème déduit de la catégorie V1. Difficulté estimée par heuristique, à confirmer en relecture. Ordre des propositions rééquilibré pour l'équilibre des bonnes réponses."
+    }
+  },
+  {
+    "id": "NOUV-CHIM-0008",
+    "domaine": "chimie",
+    "theme": "Équilibre chimique",
+    "type": "single",
+    "question": "Le principe de Le Chatelier stipule qu'un système en équilibre :",
+    "options": [
+      "S'arrête de réagir",
+      "Double sa vitesse",
+      "S'oppose aux modifications imposées",
+      "Ne change jamais"
+    ],
+    "reponses_correctes": "WzJd",
+    "explication": "U2kgb24gYXVnbWVudGUgbGEgcHJlc3Npb24sIGxlIHN5c3TDqG1lIMOpdm9sdWUgcG91ciBsYSBkaW1pbnVlci4=",
+    "difficulte": "facile",
+    "references": [],
+    "version": 1,
+    "date_creation": "2026-10-07",
+    "date_derniere_modification": "2026-10-07",
+    "statut": "publie",
+    "origine": {
+      "v1_id": "NEW_CHI_0081",
+      "famille": "NOUV",
+      "lot": "CHI",
+      "migration_note": "Rattachement par la matière V1 ; thème déduit de la catégorie V1. Difficulté estimée par heuristique, à confirmer en relecture. Ordre des propositions rééquilibré pour l'équilibre des bonnes réponses."
+    }
+  },
+  {
+    "id": "NOUV-CHIM-0009",
+    "domaine": "chimie",
+    "theme": "Chimie organique",
+    "type": "single",
+    "question": "Une réaction de substitution nucléophile SN2 est :",
+    "options": [
+      "Indépendante du nucléophile",
+      "Impossible sur les carbones primaires",
+      "En deux étapes",
+      "En une seule étape concertée"
+    ],
+    "reponses_correctes": "WzNd",
+    "explication": "Qydlc3QgdW5lIHLDqWFjdGlvbiBkJ29yZHJlIDIgYXZlYyBpbnZlcnNpb24gZGUgV2FsZGVuLg==",
+    "difficulte": "facile",
+    "references": [],
+    "version": 1,
+    "date_creation": "2026-10-07",
+    "date_derniere_modification": "2026-10-07",
+    "statut": "publie",
+    "origine": {
+      "v1_id": "NEW_CHI_0082",
+      "famille": "NOUV",
+      "lot": "CHI",
+      "migration_note": "Rattachement par la matière V1 ; thème déduit de la catégorie V1. Difficulté estimée par heuristique, à confirmer en relecture. Ordre des propositions rééquilibré pour l'équilibre des bonnes réponses."
+    }
+  },
+  {
+    "id": "NOUV-CHIM-0010",
+    "domaine": "chimie",
+    "theme": "Solutions",
+    "type": "single",
+    "question": "Une solution tampon :",
+    "options": [
+      "Limite les variations de pH",
+      "Explose à la chaleur",
+      "Est composée d'un acide fort",
+      "Est très acide"
+    ],
+    "reponses_correctes": "WzBd",
+    "explication": "TcOpbGFuZ2UgZCd1biBhY2lkZSBmYWlibGUgZXQgZGUgc2EgYmFzZSBjb25qdWd1w6llLg==",
+    "difficulte": "facile",
+    "references": [],
+    "version": 1,
+    "date_creation": "2026-10-07",
+    "date_derniere_modification": "2026-10-07",
+    "statut": "publie",
+    "origine": {
+      "v1_id": "NEW_CHI_0083",
+      "famille": "NOUV",
+      "lot": "CHI",
+      "migration_note": "Rattachement par la matière V1 ; thème déduit de la catégorie V1. Difficulté estimée par heuristique, à confirmer en relecture. Ordre des propositions rééquilibré pour l'équilibre des bonnes réponses."
+    }
+  },
+  {
+    "id": "NOUV-CHIM-0011",
+    "domaine": "chimie",
+    "theme": "Atomistique",
+    "type": "single",
+    "question": "La règle de Hund stipule que les électrons :",
+    "options": [
+      "Vont vers le noyau",
+      "Occupent d'abord les orbitales vides d'un même niveau",
+      "S'apparient immédiatement",
+      "Tournent tous dans le même sens"
+    ],
+    "reponses_correctes": "WzFd",
+    "explication": "T24gcmVtcGxpdCBsZSBtYXhpbXVtIGQnb3JiaXRhbGVzIGF2ZWMgZGVzIMOpbGVjdHJvbnMgZGUgc3BpbnMgcGFyYWxsw6hsZXMgYXZhbnQgbCdhcHBhcmllbWVudC4=",
+    "difficulte": "facile",
+    "references": [],
+    "version": 1,
+    "date_creation": "2026-10-07",
+    "date_derniere_modification": "2026-10-07",
+    "statut": "publie",
+    "origine": {
+      "v1_id": "NEW_CHI_0084",
+      "famille": "NOUV",
+      "lot": "CHI",
+      "migration_note": "Rattachement par la matière V1 ; thème déduit de la catégorie V1. Difficulté estimée par heuristique, à confirmer en relecture. Ordre des propositions rééquilibré pour l'équilibre des bonnes réponses."
+    }
+  },
+  {
+    "id": "NOUV-CHIM-0012",
+    "domaine": "chimie",
+    "theme": "Chimie organique",
+    "type": "single",
+    "question": "L'hydrolyse d'un ester en milieu basique s'appelle :",
+    "options": [
+      "Hydratation",
+      "Ozonolyse",
+      "Saponification",
+      "Estérification"
+    ],
+    "reponses_correctes": "WzJd",
+    "explication": "RWxsZSBwcm9kdWl0IHVuIGlvbiBjYXJib3h5bGF0ZSAoc2F2b24pIGV0IHVuIGFsY29vbC4gQydlc3QgaXJyw6l2ZXJzaWJsZS4=",
+    "difficulte": "facile",
+    "references": [],
+    "version": 1,
+    "date_creation": "2026-10-07",
+    "date_derniere_modification": "2026-10-07",
+    "statut": "publie",
+    "origine": {
+      "v1_id": "NEW_CHI_0085",
+      "famille": "NOUV",
+      "lot": "CHI",
+      "migration_note": "Rattachement par la matière V1 ; thème déduit de la catégorie V1. Difficulté estimée par heuristique, à confirmer en relecture. Ordre des propositions rééquilibré pour l'équilibre des bonnes réponses."
+    }
+  },
+  {
+    "id": "NOUV-CHIM-0013",
+    "domaine": "chimie",
+    "theme": "Thermochimie",
+    "type": "single",
+    "question": "Si ΔH < 0, la réaction est :",
+    "options": [
+      "Athermique",
+      "Isotherme",
+      "Endothermique",
+      "Exothermique"
+    ],
+    "reponses_correctes": "WzNd",
+    "explication": "TGUgc3lzdMOobWUgbGliw6hyZSBkZSBsJ8OpbmVyZ2llIHZlcnMgbCdleHTDqXJpZXVyLg==",
+    "difficulte": "facile",
+    "references": [],
+    "version": 1,
+    "date_creation": "2026-10-07",
+    "date_derniere_modification": "2026-10-07",
+    "statut": "publie",
+    "origine": {
+      "v1_id": "NEW_CHI_0086",
+      "famille": "NOUV",
+      "lot": "CHI",
+      "migration_note": "Rattachement par la matière V1 ; thème déduit de la catégorie V1. Difficulté estimée par heuristique, à confirmer en relecture. Ordre des propositions rééquilibré pour l'équilibre des bonnes réponses."
+    }
+  },
+  {
+    "id": "NOUV-CHIM-0014",
+    "domaine": "chimie",
+    "theme": "Électrochimie",
+    "type": "single",
+    "question": "Le nombre d'oxydation du Fer dans Fe2O3 est :",
+    "options": [
+      "+III",
+      "+II",
+      "0",
+      "+VI"
+    ],
+    "reponses_correctes": "WzBd",
+    "explication": "MyooLTIpIHBvdXIgbCdveHlnw6huZSA9IC02LiBEb25jIDIqRmUgPSArNiA9PiBGZSA9ICszLg==",
+    "difficulte": "facile",
+    "references": [],
+    "version": 1,
+    "date_creation": "2026-10-07",
+    "date_derniere_modification": "2026-10-07",
+    "statut": "publie",
+    "origine": {
+      "v1_id": "NEW_CHI_0087",
+      "famille": "NOUV",
+      "lot": "CHI",
+      "migration_note": "Rattachement par la matière V1 ; thème déduit de la catégorie V1. Difficulté estimée par heuristique, à confirmer en relecture. Ordre des propositions rééquilibré pour l'équilibre des bonnes réponses."
+    }
+  },
+  {
+    "id": "NOUV-CHIM-0015",
+    "domaine": "chimie",
+    "theme": "Les gaz",
+    "type": "single",
+    "question": "La loi des gaz parfaits PV=nRT n'est plus valable à :",
+    "options": [
+      "Basse pression",
+      "Haute pression et basse température",
+      "Haute température",
+      "Ouagadougou"
+    ],
+    "reponses_correctes": "WzFd",
+    "explication": "T24gZG9pdCBhbG9ycyB1dGlsaXNlciBsJ8OpcXVhdGlvbiBkZSBWYW4gZGVyIFdhYWxzIChpbnRlcmFjdGlvbnMgbW9sw6ljdWxhaXJlcyku",
+    "difficulte": "facile",
+    "references": [],
+    "version": 1,
+    "date_creation": "2026-10-07",
+    "date_derniere_modification": "2026-10-07",
+    "statut": "publie",
+    "origine": {
+      "v1_id": "NEW_CHI_0088",
+      "famille": "NOUV",
+      "lot": "CHI",
+      "migration_note": "Rattachement par la matière V1 ; thème déduit de la catégorie V1. Difficulté estimée par heuristique, à confirmer en relecture. Ordre des propositions rééquilibré pour l'équilibre des bonnes réponses."
+    }
+  },
+  {
+    "id": "NOUV-CHIM-0016",
+    "domaine": "chimie",
+    "theme": "Chimie organique",
+    "type": "single",
+    "question": "Quelle est l'hybridation du carbone dans l'éthylène (C2H4) ?",
+    "options": [
+      "dsp²",
+      "sp³",
+      "sp²",
+      "sp"
+    ],
+    "reponses_correctes": "WzJd",
+    "explication": "TGUgY2FyYm9uZSBmb3JtZSB1bmUgZG91YmxlIGxpYWlzb24gKGfDqW9tw6l0cmllIHBsYW5lKS4=",
+    "difficulte": "facile",
+    "references": [],
+    "version": 1,
+    "date_creation": "2026-10-07",
+    "date_derniere_modification": "2026-10-07",
+    "statut": "publie",
+    "origine": {
+      "v1_id": "NEW_CHI_0089",
+      "famille": "NOUV",
+      "lot": "CHI",
+      "migration_note": "Rattachement par la matière V1 ; thème déduit de la catégorie V1. Difficulté estimée par heuristique, à confirmer en relecture. Ordre des propositions rééquilibré pour l'équilibre des bonnes réponses."
+    }
+  },
+  {
+    "id": "NOUV-CHIM-0017",
+    "domaine": "chimie",
+    "theme": "Solubilité",
+    "type": "single",
+    "question": "Le produit de solubilité Ks dépend de :",
+    "options": [
+      "Le volume d'eau",
+      "La quantité de solide",
+      "La forme du bécher",
+      "La température"
+    ],
+    "reponses_correctes": "WzNd",
+    "explication": "Q29tbWUgdG91dGUgY29uc3RhbnRlIGQnw6lxdWlsaWJyZSwgS3MgZXN0IGZvbmN0aW9uIGRlIFQgdW5pcXVlbWVudC4=",
+    "difficulte": "facile",
+    "references": [],
+    "version": 1,
+    "date_creation": "2026-10-07",
+    "date_derniere_modification": "2026-10-07",
+    "statut": "publie",
+    "origine": {
+      "v1_id": "NEW_CHI_0090",
+      "famille": "NOUV",
+      "lot": "CHI",
+      "migration_note": "Rattachement par la matière V1 ; thème déduit de la catégorie V1. Difficulté estimée par heuristique, à confirmer en relecture. Ordre des propositions rééquilibré pour l'équilibre des bonnes réponses."
+    }
+  },
+  {
+    "id": "NOUV-CHIM-0018",
+    "domaine": "chimie",
+    "theme": "Chimie organique",
+    "type": "single",
+    "question": "Le mécanisme de la nitration du benzène est une :",
+    "options": [
+      "Substitution Électrophile Aromatique (SEA)",
+      "Substitution Nucléophile",
+      "Addition Électrophile",
+      "Élimination"
+    ],
+    "reponses_correctes": "WzBd",
+    "explication": "TCdpb24gbml0cm9uaXVtIE5PMisgYXR0YXF1ZSBsZSBjeWNsZSBhcm9tYXRpcXVlIHJpY2hlIGVuIMOpbGVjdHJvbnMu",
+    "difficulte": "facile",
+    "references": [],
+    "version": 1,
+    "date_creation": "2026-10-07",
+    "date_derniere_modification": "2026-10-07",
+    "statut": "publie",
+    "origine": {
+      "v1_id": "NEW_CHI_0141",
+      "famille": "NOUV",
+      "lot": "CHI",
+      "migration_note": "Rattachement par la matière V1 ; thème déduit de la catégorie V1. Difficulté estimée par heuristique, à confirmer en relecture. Ordre des propositions rééquilibré pour l'équilibre des bonnes réponses."
+    }
+  },
+  {
+    "id": "NOUV-CHIM-0019",
+    "domaine": "chimie",
+    "theme": "Méthodes analytiques",
+    "type": "single",
+    "question": "À l'équivalence d'un dosage acide fort / base forte, le pH est :",
+    "options": [
+      "Dépendant de la concentration",
+      "7",
+      "1",
+      "14"
+    ],
+    "reponses_correctes": "WzFd",
+    "explication": "w4AgMjXCsEMsIGxhIG5ldXRyYWxpc2F0aW9uIHRvdGFsZSBkZSBIM08rIHBhciBPSC0gZG9ubmUgZGUgbCdlYXUgcHVyZS4=",
+    "difficulte": "facile",
+    "references": [],
+    "version": 1,
+    "date_creation": "2026-10-07",
+    "date_derniere_modification": "2026-10-07",
+    "statut": "publie",
+    "origine": {
+      "v1_id": "NEW_CHI_0142",
+      "famille": "NOUV",
+      "lot": "CHI",
+      "migration_note": "Rattachement par la matière V1 ; thème déduit de la catégorie V1. Difficulté estimée par heuristique, à confirmer en relecture. Ordre des propositions rééquilibré pour l'équilibre des bonnes réponses."
+    }
+  },
+  {
+    "id": "NOUV-CHIM-0020",
+    "domaine": "chimie",
+    "theme": "Thermochimie",
+    "type": "single",
+    "question": "L'enthalpie libre G permet de prévoir :",
+    "options": [
+      "La vitesse de réaction",
+      "La couleur des réactifs",
+      "La spontanéité d'une réaction",
+      "Le nombre d'électrons"
+    ],
+    "reponses_correctes": "WzJd",
+    "explication": "VW5lIHLDqWFjdGlvbiBlc3Qgc3BvbnRhbsOpZSDDoCBUIGV0IFAgY29uc3RhbnRlcyBzaSDOlEcgPCAwLg==",
+    "difficulte": "facile",
+    "references": [],
+    "version": 1,
+    "date_creation": "2026-10-07",
+    "date_derniere_modification": "2026-10-07",
+    "statut": "publie",
+    "origine": {
+      "v1_id": "NEW_CHI_0143",
+      "famille": "NOUV",
+      "lot": "CHI",
+      "migration_note": "Rattachement par la matière V1 ; thème déduit de la catégorie V1. Difficulté estimée par heuristique, à confirmer en relecture. Ordre des propositions rééquilibré pour l'équilibre des bonnes réponses."
+    }
+  },
+  {
+    "id": "NOUV-CHIM-0021",
+    "domaine": "chimie",
+    "theme": "Cinétique chimique",
+    "type": "single",
+    "question": "Pour une réaction d'ordre 1, le temps de demi-réaction (t1/2) est :",
+    "options": [
+      "Toujours de 10 secondes",
+      "Nul",
+      "Proportionnel à la concentration initiale",
+      "Indépendant de la concentration initiale"
+    ],
+    "reponses_correctes": "WzNd",
+    "explication": "dDEvMiA9IGxuKDIpIC8gay4gQydlc3QgdW5lIHByb3ByacOpdMOpIHVuaXF1ZSBkZSBsJ29yZHJlIDEgKHRyw6hzIHV0aWxpc8OpIGVuIHJhZGlvYWN0aXZpdMOpKS4=",
+    "difficulte": "facile",
+    "references": [],
+    "version": 1,
+    "date_creation": "2026-10-07",
+    "date_derniere_modification": "2026-10-07",
+    "statut": "publie",
+    "origine": {
+      "v1_id": "NEW_CHI_0144",
+      "famille": "NOUV",
+      "lot": "CHI",
+      "migration_note": "Rattachement par la matière V1 ; thème déduit de la catégorie V1. Difficulté estimée par heuristique, à confirmer en relecture. Ordre des propositions rééquilibré pour l'équilibre des bonnes réponses."
+    }
+  },
+  {
+    "id": "NOUV-CHIM-0022",
+    "domaine": "chimie",
+    "theme": "Liaisons chimiques",
+    "type": "single",
+    "question": "Une liaison π (pi) est formée par le recouvrement :",
+    "options": [
+      "Latéral d'orbitales p",
+      "Axial d'orbitales p",
+      "Entre un proton et un électron",
+      "Axial d'orbitales s"
+    ],
+    "reponses_correctes": "WzBd",
+    "explication": "TGUgcmVjb3V2cmVtZW50IGxhdMOpcmFsIGNyw6llIGxlcyBkb3VibGVzIGV0IHRyaXBsZXMgbGlhaXNvbnMu",
+    "difficulte": "facile",
+    "references": [],
+    "version": 1,
+    "date_creation": "2026-10-07",
+    "date_derniere_modification": "2026-10-07",
+    "statut": "publie",
+    "origine": {
+      "v1_id": "NEW_CHI_0145",
+      "famille": "NOUV",
+      "lot": "CHI",
+      "migration_note": "Rattachement par la matière V1 ; thème déduit de la catégorie V1. Difficulté estimée par heuristique, à confirmer en relecture. Ordre des propositions rééquilibré pour l'équilibre des bonnes réponses."
+    }
+  },
+  {
+    "id": "NOUV-CHIM-0023",
+    "domaine": "chimie",
+    "theme": "Chimie organique",
+    "type": "single",
+    "question": "Les énantiomères sont des molécules qui :",
+    "options": [
+      "N'ont pas la même formule brute",
+      "Sont images l'une de l'autre dans un miroir et non superposables",
+      "Sont des gaz",
+      "Sont superposables"
+    ],
+    "reponses_correctes": "WzFd",
+    "explication": "Qydlc3QgbGEgZMOpZmluaXRpb24gZGUgbGEgY2hpcmFsaXTDqS4=",
+    "difficulte": "facile",
+    "references": [],
+    "version": 1,
+    "date_creation": "2026-10-07",
+    "date_derniere_modification": "2026-10-07",
+    "statut": "publie",
+    "origine": {
+      "v1_id": "NEW_CHI_0146",
+      "famille": "NOUV",
+      "lot": "CHI",
+      "migration_note": "Rattachement par la matière V1 ; thème déduit de la catégorie V1. Difficulté estimée par heuristique, à confirmer en relecture. Ordre des propositions rééquilibré pour l'équilibre des bonnes réponses."
+    }
+  },
+  {
+    "id": "NOUV-CHIM-0024",
+    "domaine": "chimie",
+    "theme": "Électrochimie",
+    "type": "single",
+    "question": "L'équation de Nernst permet de calculer :",
+    "options": [
+      "La masse de l'électrode",
+      "La résistance du fil",
+      "Le potentiel d'électrode hors conditions standards",
+      "La vitesse d'une pile"
+    ],
+    "reponses_correctes": "WzJd",
+    "explication": "RSA9IEXCsCArIChSVC9uRikgbG4oT3gvUmVkKS4=",
+    "difficulte": "intermediaire",
+    "references": [],
+    "version": 1,
+    "date_creation": "2026-10-07",
+    "date_derniere_modification": "2026-10-07",
+    "statut": "publie",
+    "origine": {
+      "v1_id": "NEW_CHI_0147",
+      "famille": "NOUV",
+      "lot": "CHI",
+      "migration_note": "Rattachement par la matière V1 ; thème déduit de la catégorie V1. Difficulté estimée par heuristique, à confirmer en relecture. Ordre des propositions rééquilibré pour l'équilibre des bonnes réponses."
+    }
+  },
+  {
+    "id": "NOUV-CHIM-0025",
+    "domaine": "chimie",
+    "theme": "Chimie minérale",
+    "type": "single",
+    "question": "Quel gaz est produit par l'action de l'acide chlorhydrique sur le calcaire ?",
+    "options": [
+      "O2",
+      "Cl2",
+      "H2",
+      "CO2"
+    ],
+    "reponses_correctes": "WzNd",
+    "explication": "Q2FDTzMgKyAySENsIC0+IENhQ2wyICsgSDJPICsgQ08yIChlZmZlcnZlc2NlbmNlKS4=",
+    "difficulte": "facile",
+    "references": [],
+    "version": 1,
+    "date_creation": "2026-10-07",
+    "date_derniere_modification": "2026-10-07",
+    "statut": "publie",
+    "origine": {
+      "v1_id": "NEW_CHI_0148",
+      "famille": "NOUV",
+      "lot": "CHI",
+      "migration_note": "Rattachement par la matière V1 ; thème déduit de la catégorie V1. Difficulté estimée par heuristique, à confirmer en relecture. Ordre des propositions rééquilibré pour l'équilibre des bonnes réponses."
+    }
+  },
+  {
+    "id": "NOUV-CHIM-0026",
+    "domaine": "chimie",
+    "theme": "Chimie organique",
+    "type": "single",
+    "question": "L'oxydation ménagée d'un alcool primaire conduit d'abord à :",
+    "options": [
+      "Un aldéhyde",
+      "Un alcane",
+      "Une cétone",
+      "Un ester"
+    ],
+    "reponses_correctes": "WzBd",
+    "explication": "QWxjb29sIHByaW1haXJlIC0+IEFsZMOpaHlkZSAtPiBBY2lkZSBjYXJib3h5bGlxdWUuIEwnYWxjb29sIHNlY29uZGFpcmUgZG9ubmUgdW5lIGPDqXRvbmUu",
+    "difficulte": "facile",
+    "references": [],
+    "version": 1,
+    "date_creation": "2026-10-07",
+    "date_derniere_modification": "2026-10-07",
+    "statut": "publie",
+    "origine": {
+      "v1_id": "NEW_CHI_0149",
+      "famille": "NOUV",
+      "lot": "CHI",
+      "migration_note": "Rattachement par la matière V1 ; thème déduit de la catégorie V1. Difficulté estimée par heuristique, à confirmer en relecture. Ordre des propositions rééquilibré pour l'équilibre des bonnes réponses."
+    }
+  },
+  {
+    "id": "NOUV-CHIM-0027",
+    "domaine": "chimie",
+    "theme": "Solubilité",
+    "type": "single",
+    "question": "L'effet d'ion commun :",
+    "options": [
+      "Augmente la solubilité",
+      "Diminue la solubilité",
+      "N'a aucun effet",
+      "Change la couleur"
+    ],
+    "reponses_correctes": "WzFd",
+    "explication": "TCdham91dCBkJ3VuIGlvbiBkw6lqw6AgcHLDqXNlbnQgZMOpcGxhY2UgbCfDqXF1aWxpYnJlIHZlcnMgbGEgZm9ybWF0aW9uIGRlIHNvbGlkZSAoTGUgQ2hhdGVsaWVyKS4=",
+    "difficulte": "facile",
+    "references": [],
+    "version": 1,
+    "date_creation": "2026-10-07",
+    "date_derniere_modification": "2026-10-07",
+    "statut": "publie",
+    "origine": {
+      "v1_id": "NEW_CHI_0150",
+      "famille": "NOUV",
+      "lot": "CHI",
+      "migration_note": "Rattachement par la matière V1 ; thème déduit de la catégorie V1. Difficulté estimée par heuristique, à confirmer en relecture. Ordre des propositions rééquilibré pour l'équilibre des bonnes réponses."
+    }
+  },
+  {
+    "id": "NOUV-CHIM-0028",
+    "domaine": "chimie",
+    "theme": "Chimie organique",
+    "type": "single",
+    "question": "Un carbone lié à 4 groupements différents est dit :",
+    "options": [
+      "Saturé",
+      "Symétrique",
+      "Asymétrique (ou chiral)",
+      "Primaire"
+    ],
+    "reponses_correctes": "WzJd",
+    "explication": "SWwgY29uc3RpdHVlIHVuIGNlbnRyZSBkZSBjaGlyYWxpdMOpIG5vdMOpIEMqLg==",
+    "difficulte": "facile",
+    "references": [],
+    "version": 1,
+    "date_creation": "2026-10-07",
+    "date_derniere_modification": "2026-10-07",
+    "statut": "publie",
+    "origine": {
+      "v1_id": "NEW_CHI_0201",
+      "famille": "NOUV",
+      "lot": "CHI",
+      "migration_note": "Rattachement par la matière V1 ; thème déduit de la catégorie V1. Difficulté estimée par heuristique, à confirmer en relecture. Ordre des propositions rééquilibré pour l'équilibre des bonnes réponses."
+    }
+  },
+  {
+    "id": "NOUV-CHIM-0029",
+    "domaine": "chimie",
+    "theme": "Équilibre chimique",
+    "type": "single",
+    "question": "La constante d'équilibre K d'une réaction dépend de :",
+    "options": [
+      "La présence d'un catalyseur",
+      "La pression uniquement",
+      "La concentration des réactifs",
+      "La température uniquement"
+    ],
+    "reponses_correctes": "WzNd",
+    "explication": "TG9pIGRlIFZhbid0IEhvZmYgOiBLIGVzdCB1bmUgZm9uY3Rpb24gZXhjbHVzaXZlIGRlIFQu",
+    "difficulte": "facile",
+    "references": [],
+    "version": 1,
+    "date_creation": "2026-10-07",
+    "date_derniere_modification": "2026-10-07",
+    "statut": "publie",
+    "origine": {
+      "v1_id": "NEW_CHI_0202",
+      "famille": "NOUV",
+      "lot": "CHI",
+      "migration_note": "Rattachement par la matière V1 ; thème déduit de la catégorie V1. Difficulté estimée par heuristique, à confirmer en relecture. Ordre des propositions rééquilibré pour l'équilibre des bonnes réponses."
+    }
+  },
+  {
+    "id": "NOUV-CHIM-0030",
+    "domaine": "chimie",
+    "theme": "Atomistique",
+    "type": "single",
+    "question": "L'orbitale 's' a une forme :",
+    "options": [
+      "Sphérique",
+      "Céline",
+      "En haltère (bilobée)",
+      "Cubique"
+    ],
+    "reponses_correctes": "WzBd",
+    "explication": "TCdvcmJpdGFsZSBzIChsPTApIGVzdCBkZSBzeW3DqXRyaWUgc3Bow6lyaXF1ZS4=",
+    "difficulte": "facile",
+    "references": [],
+    "version": 1,
+    "date_creation": "2026-10-07",
+    "date_derniere_modification": "2026-10-07",
+    "statut": "publie",
+    "origine": {
+      "v1_id": "NEW_CHI_0203",
+      "famille": "NOUV",
+      "lot": "CHI",
+      "migration_note": "Rattachement par la matière V1 ; thème déduit de la catégorie V1. Difficulté estimée par heuristique, à confirmer en relecture. Ordre des propositions rééquilibré pour l'équilibre des bonnes réponses."
+    }
+  },
+  {
+    "id": "NOUV-CHIM-0031",
+    "domaine": "chimie",
+    "theme": "Solutions",
+    "type": "single",
+    "question": "Le pKa d'un acide fort est :",
+    "options": [
+      "Très grand",
+      "Très petit (voire négatif)",
+      "Égal à 14",
+      "Égal à 7"
+    ],
+    "reponses_correctes": "WzFd",
+    "explication": "UGx1cyBsJ2FjaWRlIGVzdCBmb3J0LCBwbHVzIHNvbiBLYSBlc3QgZ3JhbmQgZXQgc29uIHBLYSBlc3QgcGV0aXQu",
+    "difficulte": "facile",
+    "references": [],
+    "version": 1,
+    "date_creation": "2026-10-07",
+    "date_derniere_modification": "2026-10-07",
+    "statut": "publie",
+    "origine": {
+      "v1_id": "NEW_CHI_0204",
+      "famille": "NOUV",
+      "lot": "CHI",
+      "migration_note": "Rattachement par la matière V1 ; thème déduit de la catégorie V1. Difficulté estimée par heuristique, à confirmer en relecture. Ordre des propositions rééquilibré pour l'équilibre des bonnes réponses."
+    }
+  },
+  {
+    "id": "NOUV-CHIM-0032",
+    "domaine": "chimie",
+    "theme": "Chimie organique",
+    "type": "single",
+    "question": "Les alcènes présentent une isomérie de type :",
+    "options": [
+      "L/D",
+      "R/S",
+      "Z/E",
+      "Alpha/Bêta"
+    ],
+    "reponses_correctes": "WzJd",
+    "explication": "RHVlIMOgIGxhIHJpZ2lkaXTDqSBkZSBsYSBkb3VibGUgbGlhaXNvbiBDPUMu",
+    "difficulte": "facile",
+    "references": [],
+    "version": 1,
+    "date_creation": "2026-10-07",
+    "date_derniere_modification": "2026-10-07",
+    "statut": "publie",
+    "origine": {
+      "v1_id": "NEW_CHI_0205",
+      "famille": "NOUV",
+      "lot": "CHI",
+      "migration_note": "Rattachement par la matière V1 ; thème déduit de la catégorie V1. Difficulté estimée par heuristique, à confirmer en relecture. Ordre des propositions rééquilibré pour l'équilibre des bonnes réponses."
+    }
+  },
+  {
+    "id": "NOUV-CHIM-0033",
+    "domaine": "chimie",
+    "theme": "Cristallographie",
+    "type": "single",
+    "question": "Le chlorure de sodium (NaCl) cristallise dans un système :",
+    "options": [
+      "Cubique simple",
+      "Amorphe",
+      "Hexagonal",
+      "Cubique à faces centrées"
+    ],
+    "reponses_correctes": "WzNd",
+    "explication": "U3RydWN0dXJlIGRlIHR5cGUgQ0ZDIHBvdXIgbGVzIGlvbnMgQ2wtIGF2ZWMgTmErIGRhbnMgbGVzIHNpdGVzIG9jdGHDqWRyaXF1ZXMu",
+    "difficulte": "facile",
+    "references": [],
+    "version": 1,
+    "date_creation": "2026-10-07",
+    "date_derniere_modification": "2026-10-07",
+    "statut": "publie",
+    "origine": {
+      "v1_id": "NEW_CHI_0206",
+      "famille": "NOUV",
+      "lot": "CHI",
+      "migration_note": "Rattachement par la matière V1 ; thème déduit de la catégorie V1. Difficulté estimée par heuristique, à confirmer en relecture. Ordre des propositions rééquilibré pour l'équilibre des bonnes réponses."
+    }
+  },
+  {
+    "id": "NOUV-CHIM-0034",
+    "domaine": "chimie",
+    "theme": "Réactions chimiques",
+    "type": "single",
+    "question": "L'oxydation d'un aldéhyde donne :",
+    "options": [
+      "Un acide carboxylique",
+      "Un alcane",
+      "Un alcool",
+      "Une cétone"
+    ],
+    "reponses_correctes": "WzBd",
+    "explication": "TCdhbGTDqWh5ZGUgZXN0IHVuIHLDqWR1Y3RldXIgZm9ydCBxdWkgcydveHlkZSBmYWNpbGVtZW50IGVuIGFjaWRlLg==",
+    "difficulte": "facile",
+    "references": [],
+    "version": 1,
+    "date_creation": "2026-10-07",
+    "date_derniere_modification": "2026-10-07",
+    "statut": "publie",
+    "origine": {
+      "v1_id": "NEW_CHI_0207",
+      "famille": "NOUV",
+      "lot": "CHI",
+      "migration_note": "Rattachement par la matière V1 ; thème déduit de la catégorie V1. Difficulté estimée par heuristique, à confirmer en relecture. Ordre des propositions rééquilibré pour l'équilibre des bonnes réponses."
+    }
+  },
+  {
+    "id": "NOUV-CHIM-0035",
+    "domaine": "chimie",
+    "theme": "Matériaux",
+    "type": "single",
+    "question": "Le constituant principal de l'acier est :",
+    "options": [
+      "Le cuivre",
+      "Le fer",
+      "Le plomb",
+      "L'aluminium"
+    ],
+    "reponses_correctes": "WzFd",
+    "explication": "TCdhY2llciBlc3QgdW4gYWxsaWFnZSBkZSBmZXIgZXQgZGUgY2FyYm9uZSAoPCAyJSku",
+    "difficulte": "facile",
+    "references": [],
+    "version": 1,
+    "date_creation": "2026-10-07",
+    "date_derniere_modification": "2026-10-07",
+    "statut": "publie",
+    "origine": {
+      "v1_id": "NEW_CHI_0208",
+      "famille": "NOUV",
+      "lot": "CHI",
+      "migration_note": "Rattachement par la matière V1 ; thème déduit de la catégorie V1. Difficulté estimée par heuristique, à confirmer en relecture. Ordre des propositions rééquilibré pour l'équilibre des bonnes réponses."
+    }
+  },
+  {
+    "id": "NOUV-CHIM-0036",
+    "domaine": "chimie",
+    "theme": "Les gaz",
+    "type": "single",
+    "question": "À TPN (0°C, 1 atm), le volume molaire d'un gaz parfait est :",
+    "options": [
+      "10 L/mol",
+      "24 L/mol",
+      "22,4 L/mol",
+      "1 L/mol"
+    ],
+    "reponses_correctes": "WzJd",
+    "explication": "VmFsZXVyIHN0YW5kYXJkIGFwcHJpc2UgZW4gY2hpbWllIGfDqW7DqXJhbGUu",
+    "difficulte": "facile",
+    "references": [],
+    "version": 1,
+    "date_creation": "2026-10-07",
+    "date_derniere_modification": "2026-10-07",
+    "statut": "publie",
+    "origine": {
+      "v1_id": "NEW_CHI_0209",
+      "famille": "NOUV",
+      "lot": "CHI",
+      "migration_note": "Rattachement par la matière V1 ; thème déduit de la catégorie V1. Difficulté estimée par heuristique, à confirmer en relecture. Ordre des propositions rééquilibré pour l'équilibre des bonnes réponses."
+    }
+  },
+  {
+    "id": "NOUV-CHIM-0037",
+    "domaine": "chimie",
+    "theme": "Sécurité en laboratoire",
+    "type": "single",
+    "question": "Le pictogramme 'flamme sur un cercle' désigne un produit :",
+    "options": [
+      "Explosif",
+      "Inflammable",
+      "Corrosif",
+      "Comburant"
+    ],
+    "reponses_correctes": "WzNd",
+    "explication": "TGUgY29tYnVyYW50IGZhdm9yaXNlIGxhIGNvbWJ1c3Rpb24gZGVzIGF1dHJlcyBtYXRpw6hyZXMu",
+    "difficulte": "facile",
+    "references": [],
+    "version": 1,
+    "date_creation": "2026-10-07",
+    "date_derniere_modification": "2026-10-07",
+    "statut": "publie",
+    "origine": {
+      "v1_id": "NEW_CHI_0210",
+      "famille": "NOUV",
+      "lot": "CHI",
+      "migration_note": "Rattachement par la matière V1 ; thème déduit de la catégorie V1. Difficulté estimée par heuristique, à confirmer en relecture. Ordre des propositions rééquilibré pour l'équilibre des bonnes réponses."
+    }
+  },
+  {
+    "id": "NOUV-CHIM-0038",
+    "domaine": "chimie",
+    "theme": "Complexes de coordination",
+    "type": "single",
+    "question": "Dans un complexe, l'atome central est généralement :",
+    "options": [
+      "Un métal de transition (acide de Lewis)",
+      "Un gaz rare",
+      "Un alcalin",
+      "Un halogène"
+    ],
+    "reponses_correctes": "WzBd",
+    "explication": "TGVzIG3DqXRhdXggZGUgdHJhbnNpdGlvbiBwb3Nzw6hkZW50IGRlcyBvcmJpdGFsZXMgZCB2aWRlcyBjYXBhYmxlcyBkJ2FjY2VwdGVyIGRlcyBkb3VibGV0cyBkJ8OpbGVjdHJvbnMu",
+    "difficulte": "facile",
+    "references": [],
+    "version": 1,
+    "date_creation": "2026-10-07",
+    "date_derniere_modification": "2026-10-07",
+    "statut": "publie",
+    "origine": {
+      "v1_id": "NEW_CHI_0261",
+      "famille": "NOUV",
+      "lot": "CHI",
+      "migration_note": "Rattachement par la matière V1 ; thème déduit de la catégorie V1. Difficulté estimée par heuristique, à confirmer en relecture. Ordre des propositions rééquilibré pour l'équilibre des bonnes réponses."
+    }
+  },
+  {
+    "id": "NOUV-CHIM-0039",
+    "domaine": "chimie",
+    "theme": "Cinétique chimique",
+    "type": "single",
+    "question": "L'énergie d'activation peut être abaissée par :",
+    "options": [
+      "Une augmentation de concentration",
+      "L'ajout d'un catalyseur",
+      "Une augmentation de température",
+      "Un changement de récipient"
+    ],
+    "reponses_correctes": "WzFd",
+    "explication": "TGUgY2F0YWx5c2V1ciBvZmZyZSB1biBub3V2ZWF1IGNoZW1pbiByw6lhY3Rpb25uZWwgZGUgcGx1cyBiYXNzZSDDqW5lcmdpZS4=",
+    "difficulte": "facile",
+    "references": [],
+    "version": 1,
+    "date_creation": "2026-10-07",
+    "date_derniere_modification": "2026-10-07",
+    "statut": "publie",
+    "origine": {
+      "v1_id": "NEW_CHI_0262",
+      "famille": "NOUV",
+      "lot": "CHI",
+      "migration_note": "Rattachement par la matière V1 ; thème déduit de la catégorie V1. Difficulté estimée par heuristique, à confirmer en relecture. Ordre des propositions rééquilibré pour l'équilibre des bonnes réponses."
+    }
+  },
+  {
+    "id": "NOUV-CHIM-0040",
+    "domaine": "chimie",
+    "theme": "Chimie organique",
+    "type": "single",
+    "question": "Le passage d'un alcool à un alcène est une réaction :",
+    "options": [
+      "De substitution",
+      "De combustion",
+      "D'élimination (déshydratation)",
+      "D'addition"
+    ],
+    "reponses_correctes": "WzJd",
+    "explication": "T24gw6lsaW1pbmUgdW5lIG1vbMOpY3VsZSBkJ2VhdSAoSDJPKSBwb3VyIGZvcm1lciB1bmUgZG91YmxlIGxpYWlzb24u",
+    "difficulte": "facile",
+    "references": [],
+    "version": 1,
+    "date_creation": "2026-10-07",
+    "date_derniere_modification": "2026-10-07",
+    "statut": "publie",
+    "origine": {
+      "v1_id": "NEW_CHI_0263",
+      "famille": "NOUV",
+      "lot": "CHI",
+      "migration_note": "Rattachement par la matière V1 ; thème déduit de la catégorie V1. Difficulté estimée par heuristique, à confirmer en relecture. Ordre des propositions rééquilibré pour l'équilibre des bonnes réponses."
+    }
+  },
+  {
+    "id": "NOUV-CHIM-0041",
+    "domaine": "chimie",
+    "theme": "Thermochimie",
+    "type": "single",
+    "question": "Une réaction pour laquelle ΔG = 0 est :",
+    "options": [
+      "Très rapide",
+      "Impossible",
+      "Explosive",
+      "À l'équilibre"
+    ],
+    "reponses_correctes": "WzNd",
+    "explication": "TCdlbnRoYWxwaWUgbGlicmUgZXN0IG1pbmltYWxlIMOgIGwnw6lxdWlsaWJyZSBjaGltaXF1ZS4=",
+    "difficulte": "facile",
+    "references": [],
+    "version": 1,
+    "date_creation": "2026-10-07",
+    "date_derniere_modification": "2026-10-07",
+    "statut": "publie",
+    "origine": {
+      "v1_id": "NEW_CHI_0264",
+      "famille": "NOUV",
+      "lot": "CHI",
+      "migration_note": "Rattachement par la matière V1 ; thème déduit de la catégorie V1. Difficulté estimée par heuristique, à confirmer en relecture. Ordre des propositions rééquilibré pour l'équilibre des bonnes réponses."
+    }
+  },
+  {
+    "id": "NOUV-CHIM-0042",
+    "domaine": "chimie",
+    "theme": "Liaisons chimiques",
+    "type": "single",
+    "question": "La liaison hydrogène est une liaison de type :",
+    "options": [
+      "Intermoléculaire (Van der Waals forte)",
+      "Covalente",
+      "Ionique",
+      "Métallique"
+    ],
+    "reponses_correctes": "WzBd",
+    "explication": "RWxsZSBsaWUgdW4gSCAobGnDqSDDoCBPLCBOIG91IEYpIGF1IGRvdWJsZXQgbm9uLWxpYW50IGQndW4gYXV0cmUgYXRvbWUgw6lsZWN0cm9uw6lnYXRpZi4=",
+    "difficulte": "facile",
+    "references": [],
+    "version": 1,
+    "date_creation": "2026-10-07",
+    "date_derniere_modification": "2026-10-07",
+    "statut": "publie",
+    "origine": {
+      "v1_id": "NEW_CHI_0265",
+      "famille": "NOUV",
+      "lot": "CHI",
+      "migration_note": "Rattachement par la matière V1 ; thème déduit de la catégorie V1. Difficulté estimée par heuristique, à confirmer en relecture. Ordre des propositions rééquilibré pour l'équilibre des bonnes réponses."
+    }
+  },
+  {
+    "id": "NOUV-CHIM-0043",
+    "domaine": "chimie",
+    "theme": "Chimie organique",
+    "type": "single",
+    "question": "Quelle est la fonction chimique de R-CO-R' ?",
+    "options": [
+      "Éther",
+      "Cétone",
+      "Ester",
+      "Aldéhyde"
+    ],
+    "reponses_correctes": "WzFd",
+    "explication": "TGUgZ3JvdXBlbWVudCBjYXJib255bGUgZXN0IHNpdHXDqSBlbnRyZSBkZXV4IGNoYcOubmVzIGNhcmJvbsOpZXMu",
+    "difficulte": "facile",
+    "references": [],
+    "version": 1,
+    "date_creation": "2026-10-07",
+    "date_derniere_modification": "2026-10-07",
+    "statut": "publie",
+    "origine": {
+      "v1_id": "NEW_CHI_0266",
+      "famille": "NOUV",
+      "lot": "CHI",
+      "migration_note": "Rattachement par la matière V1 ; thème déduit de la catégorie V1. Difficulté estimée par heuristique, à confirmer en relecture. Ordre des propositions rééquilibré pour l'équilibre des bonnes réponses."
+    }
+  },
+  {
+    "id": "NOUV-CHIM-0044",
+    "domaine": "chimie",
+    "theme": "Acides et bases",
+    "type": "single",
+    "question": "Un acide selon Lewis est une espèce capable :",
+    "options": [
+      "De produire des ions OH-",
+      "De céder un proton",
+      "D'accepter un doublet d'électrons",
+      "De céder un doublet d'électrons"
+    ],
+    "reponses_correctes": "WzJd",
+    "explication": "RMOpZmluaXRpb24gcGx1cyBsYXJnZSBxdWUgY2VsbGUgZGUgQnLDtm5zdGVkIChwcm90b25zKS4=",
+    "difficulte": "facile",
+    "references": [],
+    "version": 1,
+    "date_creation": "2026-10-07",
+    "date_derniere_modification": "2026-10-07",
+    "statut": "publie",
+    "origine": {
+      "v1_id": "NEW_CHI_0267",
+      "famille": "NOUV",
+      "lot": "CHI",
+      "migration_note": "Rattachement par la matière V1 ; thème déduit de la catégorie V1. Difficulté estimée par heuristique, à confirmer en relecture. Ordre des propositions rééquilibré pour l'équilibre des bonnes réponses."
+    }
+  },
+  {
+    "id": "NOUV-CHIM-0045",
+    "domaine": "chimie",
+    "theme": "Chimie organique",
+    "type": "single",
+    "question": "Dans le thème « Chimie organique », le glucose est un :",
+    "options": [
+      "Polymère",
+      "Pentose",
+      "Cétohexose",
+      "Aldohexose"
+    ],
+    "reponses_correctes": "WzNd",
+    "explication": "Qydlc3QgdW4gc3VjcmUgw6AgNiBjYXJib25lcyBwb3Nzw6lkYW50IHVuZSBmb25jdGlvbiBhbGTDqWh5ZGUu",
+    "difficulte": "facile",
+    "references": [],
+    "version": 1,
+    "date_creation": "2026-10-07",
+    "date_derniere_modification": "2026-10-07",
+    "statut": "publie",
+    "origine": {
+      "v1_id": "NEW_CHI_0268",
+      "famille": "NOUV",
+      "lot": "CHI",
+      "migration_note": "Rattachement par la matière V1 ; thème déduit de la catégorie V1. Difficulté estimée par heuristique, à confirmer en relecture. Ordre des propositions rééquilibré pour l'équilibre des bonnes réponses."
+    }
+  },
+  {
+    "id": "NOUV-CHIM-0046",
+    "domaine": "chimie",
+    "theme": "Électrochimie",
+    "type": "single",
+    "question": "Dans une électrolyse, l'électrode reliée à la borne positive du générateur est :",
+    "options": [
+      "L'anode",
+      "En cuivre obligatoirement",
+      "Neutre",
+      "La cathode"
+    ],
+    "reponses_correctes": "WzBd",
+    "explication": "TCdhbm9kZSBhdHRpcmUgbGVzIGFuaW9ucyBldCBlc3QgbGUgc2nDqGdlIGRlIGwnb3h5ZGF0aW9uLg==",
+    "difficulte": "facile",
+    "references": [],
+    "version": 1,
+    "date_creation": "2026-10-07",
+    "date_derniere_modification": "2026-10-07",
+    "statut": "publie",
+    "origine": {
+      "v1_id": "NEW_CHI_0269",
+      "famille": "NOUV",
+      "lot": "CHI",
+      "migration_note": "Rattachement par la matière V1 ; thème déduit de la catégorie V1. Difficulté estimée par heuristique, à confirmer en relecture. Ordre des propositions rééquilibré pour l'équilibre des bonnes réponses."
+    }
+  },
+  {
+    "id": "NOUV-CHIM-0047",
+    "domaine": "chimie",
+    "theme": "Polymères",
+    "type": "single",
+    "question": "Le PVC est obtenu par polymérisation du :",
+    "options": [
+      "Éthylène",
+      "Chlorure de vinyle",
+      "Propylène",
+      "Styrène"
+    ],
+    "reponses_correctes": "WzFd",
+    "explication": "UsOpcG9uc2UgYXR0ZW5kdWUgOiBQb2x5VmlueWwgQ2hsb3JpZGUu",
+    "difficulte": "facile",
+    "references": [],
+    "version": 1,
+    "date_creation": "2026-10-07",
+    "date_derniere_modification": "2026-10-07",
+    "statut": "publie",
+    "origine": {
+      "v1_id": "NEW_CHI_0270",
+      "famille": "NOUV",
+      "lot": "CHI",
+      "migration_note": "Rattachement par la matière V1 ; thème déduit de la catégorie V1. Difficulté estimée par heuristique, à confirmer en relecture. Ordre des propositions rééquilibré pour l'équilibre des bonnes réponses."
+    }
+  },
+  {
+    "id": "NOUV-CHIM-0048",
+    "domaine": "chimie",
+    "theme": "Thermochimie",
+    "type": "single",
+    "question": "L'enthalpie libre G est définie par :",
+    "options": [
+      "G = H + TS",
+      "G = U + PV",
+      "G = H - TS",
+      "G = TS - H"
+    ],
+    "reponses_correctes": "WzJd",
+    "explication": "Q3JpdMOocmUgZGUgc3BvbnRhbsOpaXTDqSDOlEcgPCAwLg==",
+    "difficulte": "facile",
+    "references": [],
+    "version": 1,
+    "date_creation": "2026-10-07",
+    "date_derniere_modification": "2026-10-07",
+    "statut": "publie",
+    "origine": {
+      "v1_id": "NEW_CHI_0321",
+      "famille": "NOUV",
+      "lot": "CHI",
+      "migration_note": "Rattachement par la matière V1 ; thème déduit de la catégorie V1. Difficulté estimée par heuristique, à confirmer en relecture. Ordre des propositions rééquilibré pour l'équilibre des bonnes réponses."
+    }
+  },
+  {
+    "id": "NOUV-CHIM-0049",
+    "domaine": "chimie",
+    "theme": "Cinétique chimique",
+    "type": "single",
+    "question": "L'équation d'Arrhenius lie la constante de vitesse k à :",
+    "options": [
+      "Le pH",
+      "La pression",
+      "Le volume",
+      "La température T"
+    ],
+    "reponses_correctes": "WzNd",
+    "explication": "UsOpcG9uc2UgYXR0ZW5kdWUgOiBrID0gQSAqIGV4cCgtRWEvUlQpLg==",
+    "difficulte": "facile",
+    "references": [],
+    "version": 1,
+    "date_creation": "2026-10-07",
+    "date_derniere_modification": "2026-10-07",
+    "statut": "publie",
+    "origine": {
+      "v1_id": "NEW_CHI_0322",
+      "famille": "NOUV",
+      "lot": "CHI",
+      "migration_note": "Rattachement par la matière V1 ; thème déduit de la catégorie V1. Difficulté estimée par heuristique, à confirmer en relecture. Ordre des propositions rééquilibré pour l'équilibre des bonnes réponses."
+    }
+  },
+  {
+    "id": "NOUV-CHIM-0050",
+    "domaine": "chimie",
+    "theme": "Chimie organique",
+    "type": "single",
+    "question": "Une réaction SN1 (substitution nucléophile) se déroule via :",
+    "options": [
+      "Un carbocation intermédiaire",
+      "Une inversion de Walden",
+      "Un état de transition unique",
+      "Une explosion"
+    ],
+    "reponses_correctes": "WzBd",
+    "explication": "UsOpYWN0aW9uIGVuIGRldXggw6l0YXBlcyA6IGZvcm1hdGlvbiBkdSBjYXJib2NhdGlvbiBwdWlzIGF0dGFxdWUgZHUgbnVjbMOpb3BoaWxlLg==",
+    "difficulte": "facile",
+    "references": [],
+    "version": 1,
+    "date_creation": "2026-10-07",
+    "date_derniere_modification": "2026-10-07",
+    "statut": "publie",
+    "origine": {
+      "v1_id": "NEW_CHI_0323",
+      "famille": "NOUV",
+      "lot": "CHI",
+      "migration_note": "Rattachement par la matière V1 ; thème déduit de la catégorie V1. Difficulté estimée par heuristique, à confirmer en relecture. Ordre des propositions rééquilibré pour l'équilibre des bonnes réponses."
+    }
+  },
+  {
+    "id": "NOUV-CHIM-0051",
+    "domaine": "chimie",
+    "theme": "Solutions",
+    "type": "single",
+    "question": "Le pH d'une solution de base forte de concentration C=0,01 mol/L est :",
+    "options": [
+      "10",
+      "12",
+      "7",
+      "2"
+    ],
+    "reponses_correctes": "WzFd",
+    "explication": "cE9IID0gLWxvZygwLDAxKSA9IDIuIHBIID0gMTQgLSAyID0gMTIu",
+    "difficulte": "facile",
+    "references": [],
+    "version": 1,
+    "date_creation": "2026-10-07",
+    "date_derniere_modification": "2026-10-07",
+    "statut": "publie",
+    "origine": {
+      "v1_id": "NEW_CHI_0324",
+      "famille": "NOUV",
+      "lot": "CHI",
+      "migration_note": "Rattachement par la matière V1 ; thème déduit de la catégorie V1. Difficulté estimée par heuristique, à confirmer en relecture. Ordre des propositions rééquilibré pour l'équilibre des bonnes réponses."
+    }
+  },
+  {
+    "id": "NOUV-CHIM-0052",
+    "domaine": "chimie",
+    "theme": "Chimie organique",
+    "type": "single",
+    "question": "Le test à la liqueur de Fehling est positif (précipité rouge) avec :",
+    "options": [
+      "Les cétones",
+      "Les alcools",
+      "Les aldéhydes",
+      "Les alcanes"
+    ],
+    "reponses_correctes": "WzJd",
+    "explication": "SWwgbWV0IGVuIMOpdmlkZW5jZSBsZSBjYXJhY3TDqHJlIHLDqWR1Y3RldXIgZHUgZ3JvdXBlbWVudCBjYXJib255bGUgZGVzIGFsZMOpaHlkZXMu",
+    "difficulte": "facile",
+    "references": [],
+    "version": 1,
+    "date_creation": "2026-10-07",
+    "date_derniere_modification": "2026-10-07",
+    "statut": "publie",
+    "origine": {
+      "v1_id": "NEW_CHI_0325",
+      "famille": "NOUV",
+      "lot": "CHI",
+      "migration_note": "Rattachement par la matière V1 ; thème déduit de la catégorie V1. Difficulté estimée par heuristique, à confirmer en relecture. Ordre des propositions rééquilibré pour l'équilibre des bonnes réponses."
+    }
+  },
+  {
+    "id": "NOUV-CHIM-0053",
+    "domaine": "chimie",
+    "theme": "Atomistique",
+    "type": "single",
+    "question": "L'élément de numéro atomique Z=11 est :",
+    "options": [
+      "Le Magnésium",
+      "Le Chlore",
+      "Le Potassium",
+      "Le Sodium (Na)"
+    ],
+    "reponses_correctes": "WzNd",
+    "explication": "Q29uZmlndXJhdGlvbiAxc8KyIDJzwrIgMnDigbYgM3PCuS4=",
+    "difficulte": "facile",
+    "references": [],
+    "version": 1,
+    "date_creation": "2026-10-07",
+    "date_derniere_modification": "2026-10-07",
+    "statut": "publie",
+    "origine": {
+      "v1_id": "NEW_CHI_0326",
+      "famille": "NOUV",
+      "lot": "CHI",
+      "migration_note": "Rattachement par la matière V1 ; thème déduit de la catégorie V1. Difficulté estimée par heuristique, à confirmer en relecture. Ordre des propositions rééquilibré pour l'équilibre des bonnes réponses."
+    }
+  },
+  {
+    "id": "NOUV-CHIM-0054",
+    "domaine": "chimie",
+    "theme": "Liaisons chimiques",
+    "type": "single",
+    "question": "L'hybridation sp³ correspond à une géométrie :",
+    "options": [
+      "Tétraédrique",
+      "Linéaire",
+      "Trigonale plane",
+      "Octaédrique"
+    ],
+    "reponses_correctes": "WzBd",
+    "explication": "RXhlbXBsZSBkdSBtw6l0aGFuZSAoQ0g0KSwgYW5nbGVzIGRlIDEwOSw1wrAu",
+    "difficulte": "facile",
+    "references": [],
+    "version": 1,
+    "date_creation": "2026-10-07",
+    "date_derniere_modification": "2026-10-07",
+    "statut": "publie",
+    "origine": {
+      "v1_id": "NEW_CHI_0327",
+      "famille": "NOUV",
+      "lot": "CHI",
+      "migration_note": "Rattachement par la matière V1 ; thème déduit de la catégorie V1. Difficulté estimée par heuristique, à confirmer en relecture. Ordre des propositions rééquilibré pour l'équilibre des bonnes réponses."
+    }
+  },
+  {
+    "id": "NOUV-CHIM-0055",
+    "domaine": "chimie",
+    "theme": "Oxydoréduction",
+    "type": "single",
+    "question": "Dans une pile, le pôle négatif est le siège de :",
+    "options": [
+      "La réduction",
+      "L'oxydation",
+      "La fusion",
+      "Rien"
+    ],
+    "reponses_correctes": "WzFd",
+    "explication": "w4AgbCdhbm9kZSAocMO0bGUgLSksIGxlcyDDqWxlY3Ryb25zIHNvbnQgbGliw6lyw6lzIHBhciBveHlkYXRpb24u",
+    "difficulte": "facile",
+    "references": [],
+    "version": 1,
+    "date_creation": "2026-10-07",
+    "date_derniere_modification": "2026-10-07",
+    "statut": "publie",
+    "origine": {
+      "v1_id": "NEW_CHI_0328",
+      "famille": "NOUV",
+      "lot": "CHI",
+      "migration_note": "Rattachement par la matière V1 ; thème déduit de la catégorie V1. Difficulté estimée par heuristique, à confirmer en relecture. Ordre des propositions rééquilibré pour l'équilibre des bonnes réponses."
+    }
+  },
+  {
+    "id": "NOUV-CHIM-0056",
+    "domaine": "chimie",
+    "theme": "Chimie organique",
+    "type": "single",
+    "question": "La polymérisation du styrène donne :",
+    "options": [
+      "Le PVC",
+      "Le caoutchouc",
+      "Le polystyrène",
+      "Le nylon"
+    ],
+    "reponses_correctes": "WzJd",
+    "explication": "UsOpYWN0aW9uIGQnYWRkaXRpb24gZGUgbW9ub23DqHJlcyBzdHlyw6huZS4=",
+    "difficulte": "facile",
+    "references": [],
+    "version": 1,
+    "date_creation": "2026-10-07",
+    "date_derniere_modification": "2026-10-07",
+    "statut": "publie",
+    "origine": {
+      "v1_id": "NEW_CHI_0329",
+      "famille": "NOUV",
+      "lot": "CHI",
+      "migration_note": "Rattachement par la matière V1 ; thème déduit de la catégorie V1. Difficulté estimée par heuristique, à confirmer en relecture. Ordre des propositions rééquilibré pour l'équilibre des bonnes réponses."
+    }
+  },
+  {
+    "id": "NOUV-CHIM-0057",
+    "domaine": "chimie",
+    "theme": "Méthodes analytiques",
+    "type": "single",
+    "question": "La loi de Beer-Lambert relie l'absorbance à :",
+    "options": [
+      "La masse molaire",
+      "Le volume",
+      "La température",
+      "La concentration C"
+    ],
+    "reponses_correctes": "WzNd",
+    "explication": "UsOpcG9uc2UgYXR0ZW5kdWUgOiBBID0gzrUubC5DLg==",
+    "difficulte": "facile",
+    "references": [],
+    "version": 1,
+    "date_creation": "2026-10-07",
+    "date_derniere_modification": "2026-10-07",
+    "statut": "publie",
+    "origine": {
+      "v1_id": "NEW_CHI_0330",
+      "famille": "NOUV",
+      "lot": "CHI",
+      "migration_note": "Rattachement par la matière V1 ; thème déduit de la catégorie V1. Difficulté estimée par heuristique, à confirmer en relecture. Ordre des propositions rééquilibré pour l'équilibre des bonnes réponses."
+    }
+  },
+  {
+    "id": "NOUV-CHIM-0058",
+    "domaine": "chimie",
+    "theme": "Chimie organique",
+    "type": "single",
+    "question": "L'effet mésomère (+M) d'un groupement :",
+    "options": [
+      "Donne des électrons par délocalisation des doublets pi ou non-liants",
+      "Déstabilise toujours le cycle",
+      "N'existe pas",
+      "Attire les électrons par les liaisons sigma"
+    ],
+    "reponses_correctes": "WzBd",
+    "explication": "RXg6IC1PSCBvdSAtTkgyIHNvbnQgZG9ubmV1cnMgbcOpc29tw6hyZXMsIGF1Z21lbnRhbnQgbGEgcsOpYWN0aXZpdMOpIGR1IGJlbnrDqG5lLg==",
+    "difficulte": "facile",
+    "references": [],
+    "version": 1,
+    "date_creation": "2026-10-07",
+    "date_derniere_modification": "2026-10-07",
+    "statut": "publie",
+    "origine": {
+      "v1_id": "NEW_CHI_0381",
+      "famille": "NOUV",
+      "lot": "CHI",
+      "migration_note": "Rattachement par la matière V1 ; thème déduit de la catégorie V1. Difficulté estimée par heuristique, à confirmer en relecture. Ordre des propositions rééquilibré pour l'équilibre des bonnes réponses."
+    }
+  },
+  {
+    "id": "NOUV-CHIM-0059",
+    "domaine": "chimie",
+    "theme": "Solutions",
+    "type": "single",
+    "question": "Le pH d'un mélange équimolaire d'acide faible et de sa base conjuguée est :",
+    "options": [
+      "7",
+      "pKa",
+      "0",
+      "14"
+    ],
+    "reponses_correctes": "WzFd",
+    "explication": "RCdhcHLDqHMgcEggPSBwS2EgKyBsb2coW0Jhc2VdL1tBY2lkZV0pLiBTaSBbQmFzZV09W0FjaWRlXSwgYWxvcnMgbG9nKDEpPTAu",
+    "difficulte": "facile",
+    "references": [],
+    "version": 1,
+    "date_creation": "2026-10-07",
+    "date_derniere_modification": "2026-10-07",
+    "statut": "publie",
+    "origine": {
+      "v1_id": "NEW_CHI_0382",
+      "famille": "NOUV",
+      "lot": "CHI",
+      "migration_note": "Rattachement par la matière V1 ; thème déduit de la catégorie V1. Difficulté estimée par heuristique, à confirmer en relecture. Ordre des propositions rééquilibré pour l'équilibre des bonnes réponses."
+    }
+  },
+  {
+    "id": "NOUV-CHIM-0060",
+    "domaine": "chimie",
+    "theme": "Atomistique",
+    "type": "single",
+    "question": "Le principe de Klechkowski régit :",
+    "options": [
+      "La masse du noyau",
+      "La vitesse des électrons",
+      "L'ordre de remplissage des sous-couches électroniques",
+      "La couleur des atomes"
+    ],
+    "reponses_correctes": "WzJd",
+    "explication": "T3JkcmUgOiAxcywgMnMsIDJwLCAzcywgM3AsIDRzLCAzZC4uLg==",
+    "difficulte": "facile",
+    "references": [],
+    "version": 1,
+    "date_creation": "2026-10-07",
+    "date_derniere_modification": "2026-10-07",
+    "statut": "publie",
+    "origine": {
+      "v1_id": "NEW_CHI_0383",
+      "famille": "NOUV",
+      "lot": "CHI",
+      "migration_note": "Rattachement par la matière V1 ; thème déduit de la catégorie V1. Difficulté estimée par heuristique, à confirmer en relecture. Ordre des propositions rééquilibré pour l'équilibre des bonnes réponses."
+    }
+  },
+  {
+    "id": "NOUV-CHIM-0061",
+    "domaine": "chimie",
+    "theme": "Chimie organique",
+    "type": "single",
+    "question": "La réaction de Diels-Alder est une :",
+    "options": [
+      "Élimination",
+      "Oxydation",
+      "Substitution",
+      "Cycloaddition [4+2]"
+    ],
+    "reponses_correctes": "WzNd",
+    "explication": "UsOpYWN0aW9uIGVudHJlIHVuIGRpw6huZSBjb25qdWd1w6kgZXQgdW4gZGnDqW5vcGhpbGUgcG91ciBmb3JtZXIgdW4gY3ljbGUgw6AgNi4=",
+    "difficulte": "facile",
+    "references": [],
+    "version": 1,
+    "date_creation": "2026-10-07",
+    "date_derniere_modification": "2026-10-07",
+    "statut": "publie",
+    "origine": {
+      "v1_id": "NEW_CHI_0384",
+      "famille": "NOUV",
+      "lot": "CHI",
+      "migration_note": "Rattachement par la matière V1 ; thème déduit de la catégorie V1. Difficulté estimée par heuristique, à confirmer en relecture. Ordre des propositions rééquilibré pour l'équilibre des bonnes réponses."
+    }
+  },
+  {
+    "id": "NOUV-CHIM-0062",
+    "domaine": "chimie",
+    "theme": "Électrochimie",
+    "type": "single",
+    "question": "La corrosion galvanique se produit quand :",
+    "options": [
+      "Deux métaux différents sont en contact dans un électrolyte",
+      "Il fait froid",
+      "Un métal est seul",
+      "Le métal est peint"
+    ],
+    "reponses_correctes": "WzBd",
+    "explication": "TGUgbcOpdGFsIGxlIG1vaW5zIG5vYmxlIChwb3RlbnRpZWwgcGx1cyBiYXMpIHMnb3h5ZGUgKGFub2RlKSBhdSBwcm9maXQgZGUgbCdhdXRyZS4=",
+    "difficulte": "facile",
+    "references": [],
+    "version": 1,
+    "date_creation": "2026-10-07",
+    "date_derniere_modification": "2026-10-07",
+    "statut": "publie",
+    "origine": {
+      "v1_id": "NEW_CHI_0385",
+      "famille": "NOUV",
+      "lot": "CHI",
+      "migration_note": "Rattachement par la matière V1 ; thème déduit de la catégorie V1. Difficulté estimée par heuristique, à confirmer en relecture. Ordre des propositions rééquilibré pour l'équilibre des bonnes réponses."
+    }
+  },
+  {
+    "id": "NOUV-CHIM-0063",
+    "domaine": "chimie",
+    "theme": "Thermochimie",
+    "type": "single",
+    "question": "La loi de Hess permet de calculer :",
+    "options": [
+      "La vitesse",
+      "L'enthalpie d'une réaction à partir des enthalpies de formation",
+      "Le pH",
+      "Le volume molaire"
+    ],
+    "reponses_correctes": "WzFd",
+    "explication": "zpRIX3LDqWFjdGlvbiA9IM6jIM6USGZfcHJvZHVpdHMgLSDOoyDOlEhmX3LDqWFjdGlmcy4=",
+    "difficulte": "intermediaire",
+    "references": [],
+    "version": 1,
+    "date_creation": "2026-10-07",
+    "date_derniere_modification": "2026-10-07",
+    "statut": "publie",
+    "origine": {
+      "v1_id": "NEW_CHI_0386",
+      "famille": "NOUV",
+      "lot": "CHI",
+      "migration_note": "Rattachement par la matière V1 ; thème déduit de la catégorie V1. Difficulté estimée par heuristique, à confirmer en relecture. Ordre des propositions rééquilibré pour l'équilibre des bonnes réponses."
+    }
+  },
+  {
+    "id": "NOUV-CHIM-0064",
+    "domaine": "chimie",
+    "theme": "Chimie organique",
+    "type": "single",
+    "question": "Un aldéhyde sans hydrogène en alpha (ex: formaldéhyde) subit en milieu basique concentré :",
+    "options": [
+      "La condensation aldolique",
+      "Une estérification",
+      "La réaction de Cannizzaro",
+      "Rien"
+    ],
+    "reponses_correctes": "WzJd",
+    "explication": "QXV0by1veHlkby1yw6lkdWN0aW9uIGRvbm5hbnQgdW4gYWxjb29sIGV0IHVuIHNlbCBkJ2FjaWRlLg==",
+    "difficulte": "facile",
+    "references": [],
+    "version": 1,
+    "date_creation": "2026-10-07",
+    "date_derniere_modification": "2026-10-07",
+    "statut": "publie",
+    "origine": {
+      "v1_id": "NEW_CHI_0387",
+      "famille": "NOUV",
+      "lot": "CHI",
+      "migration_note": "Rattachement par la matière V1 ; thème déduit de la catégorie V1. Difficulté estimée par heuristique, à confirmer en relecture. Ordre des propositions rééquilibré pour l'équilibre des bonnes réponses."
+    }
+  },
+  {
+    "id": "NOUV-CHIM-0065",
+    "domaine": "chimie",
+    "theme": "Cinétique chimique",
+    "type": "single",
+    "question": "Un catalyseur hétérogène est un catalyseur qui :",
+    "options": [
+      "Ralentit la réaction",
+      "Est dans la même phase que les réactifs",
+      "Est consommé",
+      "Est dans une phase différente (souvent solide)"
+    ],
+    "reponses_correctes": "WzNd",
+    "explication": "RXg6IFBvdCBjYXRhbHl0aXF1ZSAoc29saWRlKSBhZ2lzc2FudCBzdXIgZGVzIGdhei4=",
+    "difficulte": "facile",
+    "references": [],
+    "version": 1,
+    "date_creation": "2026-10-07",
+    "date_derniere_modification": "2026-10-07",
+    "statut": "publie",
+    "origine": {
+      "v1_id": "NEW_CHI_0388",
+      "famille": "NOUV",
+      "lot": "CHI",
+      "migration_note": "Rattachement par la matière V1 ; thème déduit de la catégorie V1. Difficulté estimée par heuristique, à confirmer en relecture. Ordre des propositions rééquilibré pour l'équilibre des bonnes réponses."
+    }
+  },
+  {
+    "id": "NOUV-CHIM-0066",
+    "domaine": "chimie",
+    "theme": "Liaisons chimiques",
+    "type": "single",
+    "question": "Le moment dipolaire d'une molécule dépend de :",
+    "options": [
+      "La différence d'électronégativité et la géométrie moléculaire",
+      "Sa masse uniquement",
+      "La température",
+      "Sa couleur"
+    ],
+    "reponses_correctes": "WzBd",
+    "explication": "VW5lIG1vbMOpY3VsZSBwZXV0IGF2b2lyIGRlcyBsaWFpc29ucyBwb2xhaXJlcyBtYWlzIMOqdHJlIGFwb2xhaXJlIHBhciBzeW3DqXRyaWUgKGV4OiBDTzIpLg==",
+    "difficulte": "facile",
+    "references": [],
+    "version": 1,
+    "date_creation": "2026-10-07",
+    "date_derniere_modification": "2026-10-07",
+    "statut": "publie",
+    "origine": {
+      "v1_id": "NEW_CHI_0389",
+      "famille": "NOUV",
+      "lot": "CHI",
+      "migration_note": "Rattachement par la matière V1 ; thème déduit de la catégorie V1. Difficulté estimée par heuristique, à confirmer en relecture. Ordre des propositions rééquilibré pour l'équilibre des bonnes réponses."
+    }
+  },
+  {
+    "id": "NOUV-CHIM-0067",
+    "domaine": "chimie",
+    "theme": "Chimie organique",
+    "type": "single",
+    "question": "L'ozonolyse d'un alcène suivie d'une hydrolyse réductrice donne :",
+    "options": [
+      "Un alcane",
+      "Des aldéhydes et/ou des cétones",
+      "Des acides carboxyliques",
+      "Des alcools"
+    ],
+    "reponses_correctes": "WzFd",
+    "explication": "Qydlc3QgdW5lIGNvdXB1cmUgZGUgbGEgZG91YmxlIGxpYWlzb24gQz1DLg==",
+    "difficulte": "facile",
+    "references": [],
+    "version": 1,
+    "date_creation": "2026-10-07",
+    "date_derniere_modification": "2026-10-07",
+    "statut": "publie",
+    "origine": {
+      "v1_id": "NEW_CHI_0390",
+      "famille": "NOUV",
+      "lot": "CHI",
+      "migration_note": "Rattachement par la matière V1 ; thème déduit de la catégorie V1. Difficulté estimée par heuristique, à confirmer en relecture. Ordre des propositions rééquilibré pour l'équilibre des bonnes réponses."
+    }
+  },
+  {
+    "id": "NOUV-CHIM-0078",
+    "domaine": "chimie",
+    "theme": "Atomistique",
+    "type": "single",
+    "question": "Quelle est la configuration électronique du Carbone (Z=6) ?",
+    "options": [
+      "1s² 2s¹ 2p³",
+      "1s⁶",
+      "1s² 2s² 2p²",
+      "1s² 2s² 2p⁴"
+    ],
+    "reponses_correctes": "WzJd",
+    "explication": "NiDDqWxlY3Ryb25zIMOgIHLDqXBhcnRpciBzZWxvbiBLbGVjaGtvd3NraS4=",
+    "difficulte": "facile",
+    "references": [],
+    "version": 1,
+    "date_creation": "2026-10-07",
+    "date_derniere_modification": "2026-10-07",
+    "statut": "publie",
+    "origine": {
+      "v1_id": "NEW_CHI_0501",
+      "famille": "NOUV",
+      "lot": "CHI",
+      "migration_note": "Rattachement par la matière V1 ; thème déduit de la catégorie V1. Difficulté estimée par heuristique, à confirmer en relecture. Ordre des propositions rééquilibré pour l'équilibre des bonnes réponses."
+    }
+  },
+  {
+    "id": "NOUV-CHIM-0079",
+    "domaine": "chimie",
+    "theme": "Liaisons chimiques",
+    "type": "single",
+    "question": "Une molécule d'eau (H2O) a une géométrie :",
+    "options": [
+      "Tétraédrique",
+      "Trigonale",
+      "Linéaire",
+      "Coudée"
+    ],
+    "reponses_correctes": "WzNd",
+    "explication": "RCdhcHLDqHMgbGEgbcOpdGhvZGUgVlNFUFIgKHR5cGUgQVgyRTIpLCBsJ2FuZ2xlIGVzdCBkJ2Vudmlyb24gMTA0LDXCsC4=",
+    "difficulte": "facile",
+    "references": [],
+    "version": 1,
+    "date_creation": "2026-10-07",
+    "date_derniere_modification": "2026-10-07",
+    "statut": "publie",
+    "origine": {
+      "v1_id": "NEW_CHI_0502",
+      "famille": "NOUV",
+      "lot": "CHI",
+      "migration_note": "Rattachement par la matière V1 ; thème déduit de la catégorie V1. Difficulté estimée par heuristique, à confirmer en relecture. Ordre des propositions rééquilibré pour l'équilibre des bonnes réponses."
+    }
+  },
+  {
+    "id": "NOUV-CHIM-0080",
+    "domaine": "chimie",
+    "theme": "Chimie organique",
+    "type": "single",
+    "question": "L'hydrolyse d'un ester donne :",
+    "options": [
+      "Un acide carboxylique et un alcool",
+      "Un alcane et de l'eau",
+      "Un alcool et un aldéhyde",
+      "Un savon"
+    ],
+    "reponses_correctes": "WzBd",
+    "explication": "Qydlc3QgbGEgcsOpYWN0aW9uIGludmVyc2UgZGUgbCdlc3TDqXJpZmljYXRpb24u",
+    "difficulte": "facile",
+    "references": [],
+    "version": 1,
+    "date_creation": "2026-10-07",
+    "date_derniere_modification": "2026-10-07",
+    "statut": "publie",
+    "origine": {
+      "v1_id": "NEW_CHI_0503",
+      "famille": "NOUV",
+      "lot": "CHI",
+      "migration_note": "Rattachement par la matière V1 ; thème déduit de la catégorie V1. Difficulté estimée par heuristique, à confirmer en relecture. Ordre des propositions rééquilibré pour l'équilibre des bonnes réponses."
+    }
+  },
+  {
+    "id": "NOUV-CHIM-0081",
+    "domaine": "chimie",
+    "theme": "Oxydoréduction",
+    "type": "single",
+    "question": "Le nombre d'oxydation de l'élément Manganèse dans l'ion MnO4- est :",
+    "options": [
+      "+IV",
+      "+VII",
+      "+II",
+      "+V"
+    ],
+    "reponses_correctes": "WzFd",
+    "explication": "eCArIDQqKC0yKSA9IC0xID0+IHggPSArNy4=",
+    "difficulte": "facile",
+    "references": [],
+    "version": 1,
+    "date_creation": "2026-10-07",
+    "date_derniere_modification": "2026-10-07",
+    "statut": "publie",
+    "origine": {
+      "v1_id": "NEW_CHI_0504",
+      "famille": "NOUV",
+      "lot": "CHI",
+      "migration_note": "Rattachement par la matière V1 ; thème déduit de la catégorie V1. Difficulté estimée par heuristique, à confirmer en relecture. Ordre des propositions rééquilibré pour l'équilibre des bonnes réponses."
+    }
+  },
+  {
+    "id": "NOUV-CHIM-0082",
+    "domaine": "chimie",
+    "theme": "Solutions",
+    "type": "single",
+    "question": "Une solution tampon est un mélange :",
+    "options": [
+      "D'acide fort et base forte",
+      "D'huile et d'eau",
+      "D'acide faible et sa base conjuguée",
+      "D'eau et de sel"
+    ],
+    "reponses_correctes": "WzJd",
+    "explication": "RWxsZSBtYWludGllbnQgbGUgcEggc3RhYmxlIGxvcnMgZCdham91dHMgbW9kw6lyw6lzIGQnYWNpZGUgb3UgZGUgYmFzZS4=",
+    "difficulte": "facile",
+    "references": [],
+    "version": 1,
+    "date_creation": "2026-10-07",
+    "date_derniere_modification": "2026-10-07",
+    "statut": "publie",
+    "origine": {
+      "v1_id": "NEW_CHI_0505",
+      "famille": "NOUV",
+      "lot": "CHI",
+      "migration_note": "Rattachement par la matière V1 ; thème déduit de la catégorie V1. Difficulté estimée par heuristique, à confirmer en relecture. Ordre des propositions rééquilibré pour l'équilibre des bonnes réponses."
+    }
+  },
+  {
+    "id": "NOUV-CHIM-0083",
+    "domaine": "chimie",
+    "theme": "Chimie organique",
+    "type": "single",
+    "question": "Le groupement fonctionnel R-CO-NH2 est une :",
+    "options": [
+      "Cétone",
+      "Nitrile",
+      "Amine",
+      "Amide"
+    ],
+    "reponses_correctes": "WzNd",
+    "explication": "Qydlc3QgbGEgZm9uY3Rpb24gYW1pZGUgcHJpbWFpcmUu",
+    "difficulte": "facile",
+    "references": [],
+    "version": 1,
+    "date_creation": "2026-10-07",
+    "date_derniere_modification": "2026-10-07",
+    "statut": "publie",
+    "origine": {
+      "v1_id": "NEW_CHI_0506",
+      "famille": "NOUV",
+      "lot": "CHI",
+      "migration_note": "Rattachement par la matière V1 ; thème déduit de la catégorie V1. Difficulté estimée par heuristique, à confirmer en relecture. Ordre des propositions rééquilibré pour l'équilibre des bonnes réponses."
+    }
+  },
+  {
+    "id": "NOUV-CHIM-0084",
+    "domaine": "chimie",
+    "theme": "Cinétique chimique",
+    "type": "single",
+    "question": "Un catalyseur agit en :",
+    "options": [
+      "Abaissant l'énergie d'activation",
+      "Consommant les réactifs",
+      "Changeant l'état d'équilibre",
+      "Augmentant l'énergie d'activation"
+    ],
+    "reponses_correctes": "WzBd",
+    "explication": "SWwgcGVybWV0IMOgIGxhIHLDqWFjdGlvbiBkJ2FsbGVyIHBsdXMgdml0ZSBlbiBvZmZyYW50IHVuIGNoZW1pbiBwbHVzIGZhY2lsZS4=",
+    "difficulte": "facile",
+    "references": [],
+    "version": 1,
+    "date_creation": "2026-10-07",
+    "date_derniere_modification": "2026-10-07",
+    "statut": "publie",
+    "origine": {
+      "v1_id": "NEW_CHI_0507",
+      "famille": "NOUV",
+      "lot": "CHI",
+      "migration_note": "Rattachement par la matière V1 ; thème déduit de la catégorie V1. Difficulté estimée par heuristique, à confirmer en relecture. Ordre des propositions rééquilibré pour l'équilibre des bonnes réponses."
+    }
+  },
+  {
+    "id": "NOUV-CHIM-0085",
+    "domaine": "chimie",
+    "theme": "Thermochimie",
+    "type": "single",
+    "question": "La loi de Hess stipule que l'enthalpie de réaction est :",
+    "options": [
+      "Nulle à l'équilibre",
+      "Indépendante du chemin suivi",
+      "Dépendante du chemin suivi",
+      "Toujours positive"
+    ],
+    "reponses_correctes": "WzFd",
+    "explication": "TCdlbnRoYWxwaWUgZXN0IHVuZSBmb25jdGlvbiBkJ8OpdGF0Lg==",
+    "difficulte": "facile",
+    "references": [],
+    "version": 1,
+    "date_creation": "2026-10-07",
+    "date_derniere_modification": "2026-10-07",
+    "statut": "publie",
+    "origine": {
+      "v1_id": "NEW_CHI_0508",
+      "famille": "NOUV",
+      "lot": "CHI",
+      "migration_note": "Rattachement par la matière V1 ; thème déduit de la catégorie V1. Difficulté estimée par heuristique, à confirmer en relecture. Ordre des propositions rééquilibré pour l'équilibre des bonnes réponses."
+    }
+  },
+  {
+    "id": "NOUV-CHIM-0086",
+    "domaine": "chimie",
+    "theme": "Chimie organique",
+    "type": "single",
+    "question": "Quel est l'hydrocarbure le plus simple ?",
+    "options": [
+      "Benzène",
+      "Propane",
+      "Méthane",
+      "Éthane"
+    ],
+    "reponses_correctes": "WzJd",
+    "explication": "UsOpcG9uc2UgYXR0ZW5kdWUgOiBDSDQsIHVuIHNldWwgY2FyYm9uZS4=",
+    "difficulte": "facile",
+    "references": [],
+    "version": 1,
+    "date_creation": "2026-10-07",
+    "date_derniere_modification": "2026-10-07",
+    "statut": "publie",
+    "origine": {
+      "v1_id": "NEW_CHI_0509",
+      "famille": "NOUV",
+      "lot": "CHI",
+      "migration_note": "Rattachement par la matière V1 ; thème déduit de la catégorie V1. Difficulté estimée par heuristique, à confirmer en relecture. Ordre des propositions rééquilibré pour l'équilibre des bonnes réponses."
+    }
+  },
+  {
+    "id": "NOUV-CHIM-0087",
+    "domaine": "chimie",
+    "theme": "Électrochimie",
+    "type": "single",
+    "question": "Dans une pile, l'anode est le siège de :",
+    "options": [
+      "La fusion",
+      "La réduction",
+      "La précipitation",
+      "L'oxydation"
+    ],
+    "reponses_correctes": "WzNd",
+    "explication": "QW5vZGUtT3h5ZGF0aW9uICh2b3llbGxlcyksIENhdGhvZGUtUsOpZHVjdGlvbiAoY29uc29ubmVzKS4=",
+    "difficulte": "facile",
+    "references": [],
+    "version": 1,
+    "date_creation": "2026-10-07",
+    "date_derniere_modification": "2026-10-07",
+    "statut": "publie",
+    "origine": {
+      "v1_id": "NEW_CHI_0510",
+      "famille": "NOUV",
+      "lot": "CHI",
+      "migration_note": "Rattachement par la matière V1 ; thème déduit de la catégorie V1. Difficulté estimée par heuristique, à confirmer en relecture. Ordre des propositions rééquilibré pour l'équilibre des bonnes réponses."
+    }
+  },
+  {
+    "id": "NOUV-CHIM-0088",
+    "domaine": "chimie",
+    "theme": "Chimie organique",
+    "type": "single",
+    "question": "La règle de Markovnikov s'applique lors de :",
+    "options": [
+      "L'addition d'un hydracide (HX) sur un alcène",
+      "Une saponification",
+      "Une combustion",
+      "Une substitution"
+    ],
+    "reponses_correctes": "WzBd",
+    "explication": "TCdoeWRyb2fDqG5lIHNlIGZpeGUgc3VyIGxlIGNhcmJvbmUgbGUgbW9pbnMgc3Vic3RpdHXDqSAobGUgcGx1cyByaWNoZSBlbiBoeWRyb2fDqG5lKS4=",
+    "difficulte": "facile",
+    "references": [],
+    "version": 1,
+    "date_creation": "2026-10-07",
+    "date_derniere_modification": "2026-10-07",
+    "statut": "publie",
+    "origine": {
+      "v1_id": "NEW_CHI_0561",
+      "famille": "NOUV",
+      "lot": "CHI",
+      "migration_note": "Rattachement par la matière V1 ; thème déduit de la catégorie V1. Difficulté estimée par heuristique, à confirmer en relecture. Ordre des propositions rééquilibré pour l'équilibre des bonnes réponses."
+    }
+  },
+  {
+    "id": "NOUV-CHIM-0089",
+    "domaine": "chimie",
+    "theme": "Thermochimie",
+    "type": "single",
+    "question": "L'entropie molaire standard d'un corps pur à 0 K est nulle. C'est :",
+    "options": [
+      "La loi de Hess",
+      "Le 3e principe (Nernst)",
+      "Le 2e principe",
+      "Le 1er principe"
+    ],
+    "reponses_correctes": "WzFd",
+    "explication": "w4AgMCBLLCBsJ29yZHJlIGVzdCBwYXJmYWl0LCBsJ2FnaXRhdGlvbiB0aGVybWlxdWUgZXN0IG51bGxlLg==",
+    "difficulte": "facile",
+    "references": [],
+    "version": 1,
+    "date_creation": "2026-10-07",
+    "date_derniere_modification": "2026-10-07",
+    "statut": "publie",
+    "origine": {
+      "v1_id": "NEW_CHI_0562",
+      "famille": "NOUV",
+      "lot": "CHI",
+      "migration_note": "Rattachement par la matière V1 ; thème déduit de la catégorie V1. Difficulté estimée par heuristique, à confirmer en relecture. Ordre des propositions rééquilibré pour l'équilibre des bonnes réponses."
+    }
+  },
+  {
+    "id": "NOUV-CHIM-0090",
+    "domaine": "chimie",
+    "theme": "Chimie organique",
+    "type": "single",
+    "question": "La réduction d'une cétone par LiAlH4 donne :",
+    "options": [
+      "Un acide",
+      "Un alcool primaire",
+      "Un alcool secondaire",
+      "Un alcane"
+    ],
+    "reponses_correctes": "WzJd",
+    "explication": "TGVzIGPDqXRvbmVzIHNvbnQgcsOpZHVpdGVzIGVuIGFsY29vbHMgc2Vjb25kYWlyZXMsIGxlcyBhbGTDqWh5ZGVzIGVuIGFsY29vbHMgcHJpbWFpcmVzLg==",
+    "difficulte": "facile",
+    "references": [],
+    "version": 1,
+    "date_creation": "2026-10-07",
+    "date_derniere_modification": "2026-10-07",
+    "statut": "publie",
+    "origine": {
+      "v1_id": "NEW_CHI_0563",
+      "famille": "NOUV",
+      "lot": "CHI",
+      "migration_note": "Rattachement par la matière V1 ; thème déduit de la catégorie V1. Difficulté estimée par heuristique, à confirmer en relecture. Ordre des propositions rééquilibré pour l'équilibre des bonnes réponses."
+    }
+  },
+  {
+    "id": "NOUV-CHIM-0091",
+    "domaine": "chimie",
+    "theme": "Méthodes analytiques",
+    "type": "single",
+    "question": "L'indicateur coloré Phénolphtaléine vire au rose en milieu :",
+    "options": [
+      "Oxydant",
+      "Acide",
+      "Neutre",
+      "Basique"
+    ],
+    "reponses_correctes": "WzNd",
+    "explication": "U2Egem9uZSBkZSB2aXJhZ2UgZXN0IGVudHJlIHBIIDgsMiBldCAxMC4=",
+    "difficulte": "facile",
+    "references": [],
+    "version": 1,
+    "date_creation": "2026-10-07",
+    "date_derniere_modification": "2026-10-07",
+    "statut": "publie",
+    "origine": {
+      "v1_id": "NEW_CHI_0564",
+      "famille": "NOUV",
+      "lot": "CHI",
+      "migration_note": "Rattachement par la matière V1 ; thème déduit de la catégorie V1. Difficulté estimée par heuristique, à confirmer en relecture. Ordre des propositions rééquilibré pour l'équilibre des bonnes réponses."
+    }
+  },
+  {
+    "id": "NOUV-CHIM-0092",
+    "domaine": "chimie",
+    "theme": "Cristallographie",
+    "type": "single",
+    "question": "Dans une maille Cubique Centrée (CC), la compacité est d'environ :",
+    "options": [
+      "68%",
+      "90%",
+      "52%",
+      "74%"
+    ],
+    "reponses_correctes": "WzBd",
+    "explication": "TGUgQ0ZDIGV0IGwnSEMgb250IHVuZSBjb21wYWNpdMOpIG1heGltYWxlIGRlIDc0JSwgbGUgQ0MgZXN0IGRlIDY4JS4=",
+    "difficulte": "facile",
+    "references": [],
+    "version": 1,
+    "date_creation": "2026-10-07",
+    "date_derniere_modification": "2026-10-07",
+    "statut": "publie",
+    "origine": {
+      "v1_id": "NEW_CHI_0565",
+      "famille": "NOUV",
+      "lot": "CHI",
+      "migration_note": "Rattachement par la matière V1 ; thème déduit de la catégorie V1. Difficulté estimée par heuristique, à confirmer en relecture. Ordre des propositions rééquilibré pour l'équilibre des bonnes réponses."
+    }
+  },
+  {
+    "id": "NOUV-CHIM-0093",
+    "domaine": "chimie",
+    "theme": "Cinétique chimique",
+    "type": "single",
+    "question": "Une réaction dont la vitesse est v = k[A][B] est une réaction d'ordre global :",
+    "options": [
+      "0",
+      "2",
+      "3",
+      "1"
+    ],
+    "reponses_correctes": "WzFd",
+    "explication": "TCdvcmRyZSBnbG9iYWwgZXN0IGxhIHNvbW1lIGRlcyBvcmRyZXMgcGFydGllbHMgKDErMT0yKS4=",
+    "difficulte": "facile",
+    "references": [],
+    "version": 1,
+    "date_creation": "2026-10-07",
+    "date_derniere_modification": "2026-10-07",
+    "statut": "publie",
+    "origine": {
+      "v1_id": "NEW_CHI_0566",
+      "famille": "NOUV",
+      "lot": "CHI",
+      "migration_note": "Rattachement par la matière V1 ; thème déduit de la catégorie V1. Difficulté estimée par heuristique, à confirmer en relecture. Ordre des propositions rééquilibré pour l'équilibre des bonnes réponses."
+    }
+  },
+  {
+    "id": "NOUV-CHIM-0094",
+    "domaine": "chimie",
+    "theme": "Chimie organique",
+    "type": "single",
+    "question": "Un mélange racémique est :",
+    "options": [
+      "Optiquement actif",
+      "Composé d'un seul énantiomère",
+      "Inactif par compensation (50% R, 50% S)",
+      "Un gaz"
+    ],
+    "reponses_correctes": "WzJd",
+    "explication": "TGVzIHBvdXZvaXJzIHJvdGF0b2lyZXMgb3Bwb3PDqXMgcydhbm51bGVudC4=",
+    "difficulte": "facile",
+    "references": [],
+    "version": 1,
+    "date_creation": "2026-10-07",
+    "date_derniere_modification": "2026-10-07",
+    "statut": "publie",
+    "origine": {
+      "v1_id": "NEW_CHI_0567",
+      "famille": "NOUV",
+      "lot": "CHI",
+      "migration_note": "Rattachement par la matière V1 ; thème déduit de la catégorie V1. Difficulté estimée par heuristique, à confirmer en relecture. Ordre des propositions rééquilibré pour l'équilibre des bonnes réponses."
+    }
+  },
+  {
+    "id": "NOUV-CHIM-0095",
+    "domaine": "chimie",
+    "theme": "Solutions",
+    "type": "single",
+    "question": "La solubilité d'un gaz dans un liquide diminue généralement avec :",
+    "options": [
+      "L'augmentation de la pression",
+      "L'obscurité",
+      "L'agitation",
+      "L'augmentation de la température"
+    ],
+    "reponses_correctes": "WzNd",
+    "explication": "TCdhZ2l0YXRpb24gdGhlcm1pcXVlIGZhdm9yaXNlIGxlIGTDqXBhcnQgZGVzIG1vbMOpY3VsZXMgZGUgZ2F6IGR1IGxpcXVpZGUu",
+    "difficulte": "facile",
+    "references": [],
+    "version": 1,
+    "date_creation": "2026-10-07",
+    "date_derniere_modification": "2026-10-07",
+    "statut": "publie",
+    "origine": {
+      "v1_id": "NEW_CHI_0568",
+      "famille": "NOUV",
+      "lot": "CHI",
+      "migration_note": "Rattachement par la matière V1 ; thème déduit de la catégorie V1. Difficulté estimée par heuristique, à confirmer en relecture. Ordre des propositions rééquilibré pour l'équilibre des bonnes réponses."
+    }
+  },
+  {
+    "id": "NOUV-CHIM-0096",
+    "domaine": "chimie",
+    "theme": "Chimie organique",
+    "type": "single",
+    "question": "Le réactif de Grignard (R-Mg-X) est un :",
+    "options": [
+      "Nucléophile fort",
+      "Oxydant",
+      "Électrophile",
+      "Acide fort"
+    ],
+    "reponses_correctes": "WzBd",
+    "explication": "TGUgY2FyYm9uZSBsacOpIGF1IG1hZ27DqXNpdW0gZXN0IHJpY2hlIGVuIMOpbGVjdHJvbnMgKGNhcmFjdMOocmUgY2FyYmFuaW9uaXF1ZSku",
+    "difficulte": "facile",
+    "references": [],
+    "version": 1,
+    "date_creation": "2026-10-07",
+    "date_derniere_modification": "2026-10-07",
+    "statut": "publie",
+    "origine": {
+      "v1_id": "NEW_CHI_0569",
+      "famille": "NOUV",
+      "lot": "CHI",
+      "migration_note": "Rattachement par la matière V1 ; thème déduit de la catégorie V1. Difficulté estimée par heuristique, à confirmer en relecture. Ordre des propositions rééquilibré pour l'équilibre des bonnes réponses."
+    }
+  },
+  {
+    "id": "NOUV-CHIM-0097",
+    "domaine": "chimie",
+    "theme": "Atomistique",
+    "type": "single",
+    "question": "L'énergie d'ionisation est l'énergie nécessaire pour :",
+    "options": [
+      "Fondre le métal",
+      "Arracher un électron à un atome gazeux",
+      "Ajouter un électron",
+      "Casser le noyau"
+    ],
+    "reponses_correctes": "WzFd",
+    "explication": "RWxsZSBtZXN1cmUgbGEgZm9yY2UgYXZlYyBsYXF1ZWxsZSBsZSBub3lhdSByZXRpZW50IHNlcyDDqWxlY3Ryb25zLg==",
+    "difficulte": "facile",
+    "references": [],
+    "version": 1,
+    "date_creation": "2026-10-07",
+    "date_derniere_modification": "2026-10-07",
+    "statut": "publie",
+    "origine": {
+      "v1_id": "NEW_CHI_0570",
+      "famille": "NOUV",
+      "lot": "CHI",
+      "migration_note": "Rattachement par la matière V1 ; thème déduit de la catégorie V1. Difficulté estimée par heuristique, à confirmer en relecture. Ordre des propositions rééquilibré pour l'équilibre des bonnes réponses."
+    }
+  }
+]
