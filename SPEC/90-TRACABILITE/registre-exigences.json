@@ -803,7 +803,7 @@
       "id": "DUC-V2-039",
       "couche": "00-VISION",
       "fichier": "SPEC/00-VISION/05-conventions-normatives.md",
-      "ligne": 102,
+      "ligne": 103,
       "enonce": "Les outils de la spécification DOIVENT être reproductibles : deux exécutions successives sur un dépôt inchangé doivent produire des artefacts identiques.",
       "alias": []
     },
@@ -811,7 +811,7 @@
       "id": "DUC-V2-040",
       "couche": "00-VISION",
       "fichier": "SPEC/00-VISION/05-conventions-normatives.md",
-      "ligne": 106,
+      "ligne": 107,
       "enonce": "Le validateur DOUT sortir avec le code `0` uniquement si l'ensemble des contrôles passe.",
       "alias": []
     },
@@ -819,7 +819,7 @@
       "id": "DUC-V2-041",
       "couche": "00-VISION",
       "fichier": "SPEC/00-VISION/05-conventions-normatives.md",
-      "ligne": 109,
+      "ligne": 110,
       "enonce": "Le validateur DOIT vérifier au minimum : le format et la bande des identifiants, l'unicité des définitions, la résolution de toutes les références, l'absence d'alias orphelin, la couverture de traçabilité, la présence des artefacts obligatoires et la couverture de l'arborescence.",
       "alias": []
     },
@@ -827,7 +827,7 @@
       "id": "DUC-V2-042",
       "couche": "00-VISION",
       "fichier": "SPEC/00-VISION/05-conventions-normatives.md",
-      "ligne": 126,
+      "ligne": 128,
       "enonce": "Le dépôt V2 ne DOUT pas être créé avant que la validation de la spécification et la recette soient concluantes.",
       "alias": []
     },

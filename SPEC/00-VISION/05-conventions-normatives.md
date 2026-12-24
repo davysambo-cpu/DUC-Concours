@@ -98,6 +98,7 @@ jamais être attribués à une autre exigence.
 | `SPEC/outils/valider_spec.py` | Valide la complétude et la cohérence du cahier des charges. Sort en code `0` si tout est conforme. |
 | `SPEC/outils/construire_registre.py` | Régénère le registre canonique et la table de traçabilité à partir des documents. |
 | `SPEC/outils/attribuer_identifiants.py` | Attribue les identifiants définitifs aux exigences, par bandes réservées. |
+| `SPEC/outils/construire_cahier.py` | Consolide les documents du cahier en un fichier Markdown unique et téléchargeable, `CAHIER-DES-CHARGES-V2.md`. |
 
 **DUC-V2-039.** Les outils de la spécification DOIVENT
 être reproductibles : deux exécutions successives sur un dépôt inchangé
@@ -120,6 +121,7 @@ obligatoires et la couverture de l'arborescence.
 | Attribution | `attribuer_identifiants.py` attribue un identifiant à chaque exigence |
 | Registre | `construire_registre.py` génère le registre et la table de traçabilité |
 | Validation | `valider_spec.py` sort en code `0` |
+| Consolidation | `construire_cahier.py` produit le fichier Markdown unique et téléchargeable |
 | Recette | Les scénarios de `90-TRACABILITE/03-checklist-recette.md` sont validés |
 | **Création du dépôt V2** | **Les six conditions ci-dessus sont réunies** |
 

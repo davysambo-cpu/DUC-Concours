@@ -106,6 +106,7 @@ citée, vérifiée et rattachée à un test.
 | `SPEC/outils/valider_spec.py` | Valide la complétude et la cohérence du cahier des charges. Sort en code `0` si tout est conforme. |
 | `SPEC/outils/construire_registre.py` | Régénère le registre canonique et la table de traçabilité à partir des documents. |
 | `SPEC/outils/attribuer_identifiants.py` | Attribue les identifiants définitifs aux exigences, par bandes réservées. |
+| `SPEC/outils/construire_cahier.py` | Consolide le cahier des charges en un fichier Markdown unique et téléchargeable. |
 | `SPEC/outils/spec_commun.py` | Source de vérité : ordre des couches, bandes réservées, syntaxe des identifiants. |
 
 ```bash
@@ -123,6 +124,9 @@ python3 SPEC/outils/construire_registre.py --check
 
 # Valider le cahier des charges
 python3 SPEC/outils/valider_spec.py
+
+# Consolider le cahier des charges en un fichier Markdown téléchargeable
+python3 SPEC/outils/construire_cahier.py
 ```
 
 ## 4. Couverture
