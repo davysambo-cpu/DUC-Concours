@@ -9,14 +9,14 @@ vérité du contenu livré.
 ```
 data/catalogue/
 ├── catalogue.manifest.json
-├── mathematiques.json          100 questions
-├── physique.json                98
-├── chimie.json                  97
-├── biologie.json                101
-├── svt.json                     34
-├── culture-generale.json       124
-├── burkina-faso.json           326
-├── questions-mixtes.json       460
+├── mathematiques.json           90 questions publiées
+├── physique.json                88
+├── chimie.json                  87
+├── biologie.json                94
+├── svt.json                     31
+├── culture-generale.json       112
+├── burkina-faso.json           317
+├── questions-mixtes.json       415
 ├── electrotechnique.json        20
 ├── technologie-generale.json     0   (tableau vide, créé au build)
 ├── electronique.json             0
@@ -24,9 +24,15 @@ data/catalogue/
 ├── energie-photovoltaique.json   0
 ├── machines-industrielles.json   0
 ├── transformateurs.json          0
-├── reserved-ids.json
+├── reserved-ids.json            106 identifiants retirés
 └── lots/                        lots intégrés, avec trace de relecture
 ```
+
+> Les fichiers de domaine ne contiennent que les questions **publiées**
+> (§2.1 de `20-MODELE-DONNEES/07-taxonomie-et-migration.md`) : 1 254
+> questions au total. Les 106 questions retirées ne sont pas écrites dans les
+> fichiers de domaine ; leurs identifiants sont conservés dans
+> `reserved-ids.json` pour ne jamais être réattribués.
 
 **DUC-V2-176.** Tous les 15 domaines doivent avoir un
 fichier, même vide. Un domaine sans fichier est traité comme un domaine sans
@@ -85,17 +91,18 @@ tableau JSON d'objets Question, et rien d'autre.
 {
   "version": "2.0.0",
   "date_build": "2026-12-23T10:00:00Z",
-  "nombre_questions": 1360,
+  "nombre_questions": 1254,
+  "nombre_questions_reservees": 106,
   "nombre_domaines": 15,
   "domaines": [
-    { "slug": "mathematiques",         "fichier": "mathematiques.json",         "nombre": 100, "empreinte": "sha256:…" },
-    { "slug": "physique",              "fichier": "physique.json",              "nombre": 98,  "empreinte": "sha256:…" },
-    { "slug": "chimie",                "fichier": "chimie.json",                "nombre": 97,  "empreinte": "sha256:…" },
-    { "slug": "biologie",              "fichier": "biologie.json",              "nombre": 101, "empreinte": "sha256:…" },
-    { "slug": "svt",                   "fichier": "svt.json",                   "nombre": 34,  "empreinte": "sha256:…" },
-    { "slug": "culture-generale",      "fichier": "culture-generale.json",      "nombre": 124, "empreinte": "sha256:…" },
-    { "slug": "burkina-faso",          "fichier": "burkina-faso.json",          "nombre": 326, "empreinte": "sha256:…" },
-    { "slug": "questions-mixtes",      "fichier": "questions-mixtes.json",      "nombre": 460, "empreinte": "sha256:…" },
+    { "slug": "mathematiques",         "fichier": "mathematiques.json",         "nombre": 90,  "empreinte": "sha256:…" },
+    { "slug": "physique",              "fichier": "physique.json",              "nombre": 88,  "empreinte": "sha256:…" },
+    { "slug": "chimie",                "fichier": "chimie.json",                "nombre": 87,  "empreinte": "sha256:…" },
+    { "slug": "biologie",              "fichier": "biologie.json",              "nombre": 94,  "empreinte": "sha256:…" },
+    { "slug": "svt",                   "fichier": "svt.json",                   "nombre": 31,  "empreinte": "sha256:…" },
+    { "slug": "culture-generale",      "fichier": "culture-generale.json",      "nombre": 112, "empreinte": "sha256:…" },
+    { "slug": "burkina-faso",          "fichier": "burkina-faso.json",          "nombre": 317, "empreinte": "sha256:…" },
+    { "slug": "questions-mixtes",      "fichier": "questions-mixtes.json",      "nombre": 415, "empreinte": "sha256:…" },
     { "slug": "electrotechnique",      "fichier": "electrotechnique.json",      "nombre": 20,  "empreinte": "sha256:…" },
     { "slug": "technologie-generale",  "fichier": "technologie-generale.json",  "nombre": 0,   "empreinte": "sha256:…" },
     { "slug": "electronique",          "fichier": "electronique.json",          "nombre": 0,   "empreinte": "sha256:…" },
@@ -108,11 +115,23 @@ tableau JSON d'objets Question, et rien d'autre.
 ```
 
 **DUC-V2-014** (alias). Le manifeste DOUT contenir la version,
-la date de build, le nombre total de questions et une entrée par domaine avec
-son empreinte.
+la date de build, le nombre total de questions **publiées** et une entrée
+par domaine avec son empreinte.
 
 **DUC-V2-178.** La somme des `nombre` par domaine doit
 être exactement égale à `nombre_questions`.
+
+**DUC-V2-212.** Le manifeste DOIT porter le nombre de questions
+**publiées** (1 254) et non le nombre de questions migrées (1 360) :
+`nombre_questions` est le nombre de questions réellement servies au
+candidat. Le nombre de questions migrées est une grandeur de migration,
+tracée dans `data/migrations/table-correspondance-v1-v2.json` et dans
+`data/catalogue/reserved-ids.json`, pas dans le manifeste.
+
+**DUC-V2-213.** Le manifeste DOIT exposer le nombre de questions
+réservées (`nombre_questions_reservees`, valeur 106) afin que le client
+puisse rendre compte de l'écart entre le corpus migré et le catalogue
+publié sans avoir à lire le fichier de correspondance.
 
 ### 3.1 Correspondance domaine ↔ fichier (normative)
 

@@ -90,24 +90,24 @@ question DOUT incrémenter `version` et mettre à jour
 Référentiel statique de 15 entrées. Ce sont les seules valeurs possibles de
 `Question.domaine`.
 
-| Slug | Libellé affiché | Source V1 | Nombre |
-|---|---|---|---|
-| `mathematiques` | Mathématiques | `matiere=mathematiques` | 100 |
-| `physique` | Physique | `matiere=physique` | 98 |
-| `chimie` | Chimie | `matiere=chimie` | 97 |
-| `biologie` | Biologie | `matiere=biologie` | 101 |
-| `svt` | SVT | `matiere=svt` | 34 |
-| `culture_generale` | Culture générale | `matiere=culture_generale` | 124 |
-| `burkina_faso` | Burkina Faso | `matiere=burkinafaso` | 326 |
-| `questions_mixtes` | Questions mixtes | `matiere=general` | 460 |
-| `technologie_generale` | Technologie générale | — (vide) | 0 |
-| `electrotechnique` | Électrotechnique | `matiere=electrotechnique` | 20 |
-| `electronique` | Électronique | — (vide) | 0 |
-| `energies_renouvelables` | Énergies renouvelables | — (vide) | 0 |
-| `energie_photovoltaique` | Énergie photovoltaïque | — (vide) | 0 |
-| `machines_industrielles` | Moteurs et machines industrielles | — (vide) | 0 |
-| `transformateurs` | Transformateurs | — (vide) | 0 |
-| | | **Total** | **1 360** |
+| Slug | Libellé affiché | Source V1 | Migrées | Publiées |
+|---|---|---|---|---|
+| `mathematiques` | Mathématiques | `matiere=mathematiques` | 100 | 90 |
+| `physique` | Physique | `matiere=physique` | 98 | 88 |
+| `chimie` | Chimie | `matiere=chimie` | 97 | 87 |
+| `biologie` | Biologie | `matiere=biologie` | 101 | 94 |
+| `svt` | SVT | `matiere=svt` | 34 | 31 |
+| `culture_generale` | Culture générale | `matiere=culture_generale` | 124 | 112 |
+| `burkina_faso` | Burkina Faso | `matiere=burkinafaso` | 326 | 317 |
+| `questions_mixtes` | Questions mixtes | `matiere=general` | 460 | 415 |
+| `technologie_generale` | Technologie générale | — (vide) | 0 | 0 |
+| `electrotechnique` | Électrotechnique | `matiere=electrotechnique` | 20 | 20 |
+| `electronique` | Électronique | — (vide) | 0 | 0 |
+| `energies_renouvelables` | Énergies renouvelables | — (vide) | 0 | 0 |
+| `energie_photovoltaique` | Énergie photovoltaïque | — (vide) | 0 | 0 |
+| `machines_industrielles` | Moteurs et machines industrielles | — (vide) | 0 | 0 |
+| `transformateurs` | Transformateurs | — (vide) | 0 | 0 |
+| | | **Total** | **1 360** | **1 254** |
 
 Les six derniers domaines sont **vides** : ce sont les banques de la
 spécialité énergie à préparer. Leur existence dans le référentiel est

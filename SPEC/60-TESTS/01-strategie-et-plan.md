@@ -79,6 +79,7 @@ tests/
 ├── test-base64.test.js
 ├── test-strategie.test.js
 ├── test-pwa.test.js
+├── test-configuration.test.js
 └── test-securite.test.js
 ```
 
@@ -92,7 +93,7 @@ tests, pas leur détail ligne à ligne.
 
 Valide les JSON Schema, la conformité intégrale du catalogue, le format et
 l'unicité des identifiants, la cohérence domaine/thème, le compte exact de
-1 360 questions, et la cohérence du manifeste.
+1 254 questions publiées, et la cohérence du manifeste.
 
 ### 5.2 `test-catalogue.test.js`
 
@@ -147,10 +148,11 @@ le verrouillage du bouton.
 
 ### 5.10 `test-migration.test.js`
 
-Vérifie le compte exact de 1 360 questions, la répartition par domaine,
-la présence de `origine.v1_id`, l'exhaustivité de la table de correspondance,
-l'immuabilité du contenu des questions, l'idempotence de la migration et la
-disparition de `categorie` et `matiere`.
+Vérifie le compte exact de 1 360 questions migrées dont 1 254 publiées et
+106 réservées, la répartition par domaine, la présence de `origine.v1_id`,
+l'exhaustivité de la table de correspondance, l'immuabilité du contenu des
+questions, l'idempotence de la migration et la disparition de `categorie` et
+`matiere`.
 
 ### 5.11 `test-base64.test.js`
 
@@ -193,6 +195,17 @@ Vérifie l'enregistrement du service worker, la stratégie
 stale-while-revalidate appliquée au catalogue, l'absence de mise en cache
 des requêtes Supabase, la proposition d'activation immédiate d'une nouvelle
 version et la présence du manifeste PWA.
+
+### 5.17 `test-configuration.test.js`
+
+Vérifie le comportement du client face aux quatre états de la configuration
+runtime : `config.js` absent, présent mais sans `supabaseUrl`, présent mais
+avec une URL mal formée, et présent et valide. Dans les trois premiers cas,
+le mode cloud doit rester désactivé, le bandeau prévu par DUC-V2-358 doit
+être déclenché, et l'application doit démarrer sans erreur bloquante. Le
+cas valide doit produire un client Supabase initialisé. Vérifie également
+que `config.js` n'est pas inscrit dans le cache persistant du service
+worker.
 
 ## 6. Tests du pipeline Python
 

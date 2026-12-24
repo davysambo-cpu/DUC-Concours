@@ -131,7 +131,7 @@ comme « — ».
 |---|---|
 | `#progression-pourcentage` | Couverture en % |
 | `#progression-barre-catalogue` | Barre de progression |
-| `#progression-questions-vues` / `#progression-total` | « 412 / 1 360 » |
+| `#progression-questions-vues` / `#progression-total` | « 412 / 1 254 » |
 | `#progression-matieres` | Une ligne par domaine travaillé : libellé, vues, taux |
 | `#progression-evolution` | Évolution du score sur les 5 dernières sessions |
 | `#progression-conseils` | Conseils contextuels |

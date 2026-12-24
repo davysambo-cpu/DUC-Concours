@@ -105,6 +105,6 @@ la disponibilité des banques de questions. Détail en
 | Temps au premier rendu interactif | < 2 s sur connexion 4G | Test de performance |
 | Fonctionnement hors-ligne complet | 100 % des modes de révision | Test d'acceptance DUC-V2-009 |
 | Aucune perte de donnée locale | 0 incident | Test de non-régression DUC-V2-126 |
-| Intégrité du catalogue migré | 1 360/1 360 questions | Test DUC-V2-152 |
+| Intégrité du catalogue migré | 1 360/1 360 migrées, 1 254 publiées | Test DUC-V2-152, DUC-V2-209 |
 | Équilibre des bonnes réponses | écart max 1 sur 1 000 | Test DUC-V2-190 |
 | Temps de construction du catalogue | < 5 s | Test DUC-V2-557 |

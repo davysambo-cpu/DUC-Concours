@@ -185,7 +185,10 @@ dépôt, embarqué dans l'application.
 2. Exécuter `sql/supabase-schema.sql` dans le SQL Editor.
 3. Activer la confirmation par courriel dans `Authentication > Providers > Email`.
 4. Renseigner l'URL du site et l'URL de redirection.
-5. Définir `VITE_SUPABASE_URL` et `VITE_SUPABASE_ANON_KEY` dans Vercel.
+5. Renseigner la configuration runtime : soit versionner `config.js` avec
+   l'URL du projet et la clé `anon`, soit définir `SUPABASE_URL` et
+   `SUPABASE_ANON_KEY` dans l'environnement Vercel pour la réécriture
+   `/config.js` (voir `00-VISION/03-decisions-architecturales.md` §D13).
 6. Créer le premier administrateur :
    ```sql
    update public.profiles set role = 'admin', est_autorise = true

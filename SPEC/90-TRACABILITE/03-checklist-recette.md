@@ -24,8 +24,8 @@ résultat attendu et le résultat observé, en cas d'échec.
 | # | Condition | Vérification |
 |---|---|---|
 | P1 | Application servie en statique | `python3 -m http.server` sur la racine, page chargée sans erreur console |
-| P2 | Base Supabase configurée | Les variables `VITE_SUPABASE_URL` et `VITE_SUPABASE_ANON_KEY` sont présentes |
-| P3 | Catalogue complet | `#hero-question-total` affiche `1360` |
+| P2 | Base Supabase configurée | `config.js` est servi et définit `window.__DUC_CONFIG__` avec `supabaseUrl` et `supabaseAnonKey` non vides |
+| P3 | Catalogue complet | `#hero-question-total` affiche `1254` |
 | P4 | Compte administrateur | Au moins un profil `role = 'admin'` et `est_autorise = true` |
 | P5 | Navigateur de référence | Chrome ou Firefox, dernières 2 versions |
 
@@ -39,7 +39,7 @@ DOIVENT être vérifiées et satisfaites avant l'exécution des scénarios.
 | | |
 |---|---|
 | **Action** | Ouvrir l'application, puis passer en mode hors-ligne (DevTools → Network → Offline) |
-| **Attendu** | L'accueil s'affiche ; le total des questions est 1 360 ; les modes sont disponibles ; aucun bandeau d'erreur |
+| **Attendu** | L'accueil s'affiche ; le total des questions est 1 254 ; les modes sont disponibles ; aucun bandeau d'erreur |
 | **Observation** | _à compléter_ |
 
 ### S2 — Concours blanc global

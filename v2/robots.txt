@@ -1,8 +1,0 @@
-User-agent: *
-Allow: /
-Disallow: /SPEC/
-Disallow: /outils/
-Disallow: /tests/
-Disallow: /scripts/
-Disallow: /docs/
-Disallow: /sql/

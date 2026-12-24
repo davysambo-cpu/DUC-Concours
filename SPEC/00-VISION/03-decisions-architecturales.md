@@ -170,8 +170,9 @@ bloc à chaque déploiement et sert de cache monolithique.
   que ce qui a changé.
 
 **DUC-V2-013.** Le catalogue livré DOUT contenir
-exactement 1 360 questions issues de la migration, chacune traçable vers son
-identifiant V1.
+exactement 1 254 questions publiées, issues d'une migration de 1 360
+questions V1 dont 106 redondantes ont été réservées ; chacune des questions
+publiées DOIT rester traçable vers son identifiant V1.
 
 **DUC-V2-014.** Le manifeste du catalogue DOUT porter une
 version sémantique et une empreinte par domaine.
@@ -307,3 +308,98 @@ entièrement par un plan d'épreuve, sans condition sur le mode.
 **DUC-V2-026.** Le tirage du concours blanc global
 DOUT déclarer explicitement les domaines tirés, et ne DOUT plus filtrer sur
 une catégorie ambiguë.
+
+---
+
+## D13 — Configuration cloud au runtime, par fichier `config.js`
+
+**Décision :** la configuration cloud (URL Supabase, clé publique `anon`)
+est fournie à l'application par un **fichier statique `config.js` chargé au
+démarrage**, et non par des variables d'environnement injectées au build.
+
+**Contexte.** D1 interdit toute étape de build. Or les variables
+`VITE_SUPABASE_URL` et `VITE_SUPABASE_ANON_KEY` sont, par construction,
+substituées **par le bundler au moment de la construction** : sans build,
+elles n'existent jamais dans le navigateur. Le mécanisme était donc
+incohérent avec la décision D1 — l'application aurait démarré sans
+configuration cloud, en mode local seul, sur tous les déploiements.
+
+**Choix.**
+
+1. `config.js` est un script **classique** (non module) placé à la racine du
+   site servi, qui définit un objet global :
+   ```js
+   window.__DUC_CONFIG__ = {
+     version: "2.0.0",
+     env: "production",
+     supabaseUrl: "https://<projet>.supabase.co",
+     supabaseAnonKey: "sb_publishable_…"
+   };
+   ```
+2. `index.html` le charge par `<script src="./config.js"></script>` **avant**
+   le script d'entrée. Un script classique s'exécute de façon synchrone :
+   `window.__DUC_CONFIG__` est donc défini avant l'évaluation du moindre
+   module ES. Aucun `fetch`, aucune course asynchrone, aucune contrainte CORS.
+3. `src/cloud/client-supabase.js` lit `window.__DUC_CONFIG__` au démarrage et
+   initialise le client Supabase seulement si `supabaseUrl` **et**
+   `supabaseAnonKey` sont des chaînes non vides. Sinon l'application démarre
+   en mode local seul, avec bandeau explicite (DUC-V2-358).
+4. Deux sources alimentent ce fichier, la plateforme primant :
+   - **versionné** : `config.js` est committé dans le dépôt avec les valeurs
+     publiques. Aucun calcul au démarrage, aucun point de défaillance réseau.
+   - **généré à la volée** : `vercel.json` réécrit `/config.js` vers une
+     fonction serveur `api/config.js` qui lit `SUPABASE_URL` et
+     `SUPABASE_ANON_KEY` dans l'environnement de la plateforme et renvoie le
+     même objet. Changer de projet Supabase ne demande alors ni commit ni
+     reconstruction des ressources statiques.
+5. `config.js` **n'est pas** mis en cache par le service worker : la
+   stratégie est « réseau d'abord, repli sur la copie en cache ». Une
+   modification de la configuration prend effet sans redéploiement.
+
+**Alternatives écartées.**
+
+- *Variables `VITE_*` au build* : contradictoire avec D1, cf. contexte.
+- *`fetch('/config.json')` au démarrage* : introduit une course entre la
+  lecture de la configuration et l'initialisation du client, complique le
+  mode hors-ligne (une requête échouée devient une erreur réseau au lieu
+  d'un simple mode dégradé) et impose une gestion CORS pour un fichier qui
+  peut être un script classique.
+- *Injection de la configuration dans le HTML par un moteur de template au
+  build* : réintroduit une étape de build.
+- *Clé Supabase codée en dur dans un module ES* : la configuration ne peut
+  plus être changée sans toucher au code, et le contrôle automatisé
+  d'absence de secret ne peut plus s'appuyer sur un fichier dédié.
+
+**Conséquence.** La configuration cloud devient réellement déployable sans
+build. La clé `anon` reste exposée au navigateur — c'est voulu, la RLS
+protège les données (DUC-V2-359) — et aucun secret ne transite par ce
+fichier.
+
+**DUC-V2-043.** La configuration cloud DOIT être fournie au
+navigateur par le fichier statique `config.js` chargé avant le point d'entrée
+de l'application, et non par substitution de variables d'environnement au
+moment du build.
+
+**DUC-V2-044.** Le fichier `config.js` DOIT définir l'objet global
+`window.__DUC_CONFIG__` avec au minimum les clés `version`, `env`,
+`supabaseUrl` et `supabaseAnonKey`, et `index.html` DOUT le charger par un
+script classique placé avant le script d'entrée de l'application.
+
+**DUC-V2-045.** `src/cloud/client-supabase.js` DOIT initialiser le client
+Supabase seulement si `supabaseUrl` et `supabaseAnonKey` sont tous deux
+présents et non vides ; dans le cas contraire, l'application DOUT démarrer en
+mode local seul et afficher le bandeau prévu par DUC-V2-358.
+
+**DUC-V2-046.** `config.js` DOIT pouvoir être fourni soit par le fichier
+versionné du dépôt, soit par la plateforme via la réécriture de `/config.js`
+décrite en `vercel.json` ; la version servie par la plateforme DOIT primer
+sur la version versionnée.
+
+**DUC-V2-047.** `config.js` DOIT être exempté du cache du service worker,
+afin qu'une modification de la configuration soit prise en compte sans
+redéploiement.
+
+**DUC-V2-048.** Le fichier `config.js` et l'ensemble du dépôt (client
+inclus) ne DOIVENT contenir aucune clé secrète Supabase : la CI DOIT
+échouer si une valeur de type `service_role` ou `sb_secret_` y est
+détectée.

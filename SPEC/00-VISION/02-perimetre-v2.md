@@ -115,7 +115,7 @@ La V2 est livrable quand **tous** les critères suivants sont satisfaits :
 1. `SPEC/outils/valider_spec.py` sort avec le code 0.
 2. La suite `tests/` passe intégralement (couche 60).
 3. La migration du catalogue produit exactement 1 360 questions, chacune
-   traçable vers son identifiant V1.
+   traçable vers son identifiant V1, dont 1 254 publiées après dédoublonnage.
 4. Les scénarios de recette de `90-TRACABILITE/03-checklist-recette.md`
    sont exécutés manuellement et validés.
 5. Aucune régression sur les 4 parcours de référence décrits en

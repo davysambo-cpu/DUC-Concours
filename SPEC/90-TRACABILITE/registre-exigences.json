@@ -1,7 +1,7 @@
 {
   "version": 2,
   "format_identifiant": "DUC-V2-###",
-  "nombre_exigences": 438,
+  "nombre_exigences": 454,
   "couches": {
     "00-VISION": "Vision, périmètre, décisions, glossaire, conventions",
     "10-ARBORESCENCE": "Arborescence cible du dépôt V2",
@@ -53,12 +53,6 @@
   },
   "reserves": {
     "00-VISION": [
-      43,
-      44,
-      45,
-      46,
-      47,
-      48,
       49,
       50,
       51,
@@ -100,12 +94,7 @@
       90
     ],
     "20-MODELE-DONNEES": [
-      208,
-      209,
-      210,
       211,
-      212,
-      213,
       214,
       215,
       216,
@@ -145,8 +134,6 @@
       250
     ],
     "30-FONCTIONNEL": [
-      413,
-      414,
       415,
       416,
       417,
@@ -314,9 +301,6 @@
       660
     ],
     "70-DEPLOIEMENT": [
-      681,
-      682,
-      683,
       684,
       685,
       686,
@@ -549,11 +533,11 @@
       "couche": "00-VISION",
       "fichier": "SPEC/00-VISION/03-decisions-architecturales.md",
       "ligne": 172,
-      "enonce": "Le catalogue livré DOUT contenir exactement 1 360 questions issues de la migration, chacune traçable vers son identifiant V1.",
+      "enonce": "Le catalogue livré DOUT contenir exactement 1 254 questions publiées, issues d'une migration de 1 360 questions V1 dont 106 redondantes ont été réservées ; chacune des questions publiées DOIT rester traçable vers son identifiant V1.",
       "alias": [
         {
           "fichier": "SPEC/20-MODELE-DONNEES/07-taxonomie-et-migration.md",
-          "ligne": 310
+          "ligne": 368
         }
       ]
     },
@@ -561,12 +545,12 @@
       "id": "DUC-V2-014",
       "couche": "00-VISION",
       "fichier": "SPEC/00-VISION/03-decisions-architecturales.md",
-      "ligne": 176,
+      "ligne": 177,
       "enonce": "Le manifeste du catalogue DOUT porter une version sémantique et une empreinte par domaine.",
       "alias": [
         {
           "fichier": "SPEC/20-MODELE-DONNEES/09-catalogue-et-manifeste.md",
-          "ligne": 110
+          "ligne": 117
         }
       ]
     },
@@ -574,7 +558,7 @@
       "id": "DUC-V2-015",
       "couche": "00-VISION",
       "fichier": "SPEC/00-VISION/03-decisions-architecturales.md",
-      "ligne": 179,
+      "ligne": 180,
       "enonce": "Le client DOUT pouvoir recharger uniquement les domaines modifiés depuis sa dernière version.",
       "alias": [
         {
@@ -583,7 +567,7 @@
         },
         {
           "fichier": "SPEC/20-MODELE-DONNEES/09-catalogue-et-manifeste.md",
-          "ligne": 256
+          "ligne": 275
         }
       ]
     },
@@ -591,7 +575,7 @@
       "id": "DUC-V2-016",
       "couche": "00-VISION",
       "fichier": "SPEC/00-VISION/03-decisions-architecturales.md",
-      "ligne": 202,
+      "ligne": 203,
       "enonce": "L'import d'un lot DOUT être atomique et réversible.",
       "alias": [
         {
@@ -608,7 +592,7 @@
       "id": "DUC-V2-017",
       "couche": "00-VISION",
       "fichier": "SPEC/00-VISION/03-decisions-architecturales.md",
-      "ligne": 205,
+      "ligne": 206,
       "enonce": "Le pipeline DOUT disposer d'un point d'entrée unique et de chemins relatifs.",
       "alias": [
         {
@@ -621,7 +605,7 @@
       "id": "DUC-V2-018",
       "couche": "00-VISION",
       "fichier": "SPEC/00-VISION/03-decisions-architecturales.md",
-      "ligne": 208,
+      "ligne": 209,
       "enonce": "La compilation DOUT fusionner les domaines existants et ne JAMAIS produire un catalogue vide sans confirmation explicite.",
       "alias": []
     },
@@ -629,7 +613,7 @@
       "id": "DUC-V2-019",
       "couche": "00-VISION",
       "fichier": "SPEC/00-VISION/03-decisions-architecturales.md",
-      "ligne": 232,
+      "ligne": 233,
       "enonce": "Le contrôleur de lot DOUT refuser un lot non conforme, et son rapport doit énumérer chaque rejet avec sa cause.",
       "alias": [
         {
@@ -642,7 +626,7 @@
       "id": "DUC-V2-020",
       "couche": "00-VISION",
       "fichier": "SPEC/00-VISION/03-decisions-architecturales.md",
-      "ligne": 235,
+      "ligne": 236,
       "enonce": "L'intégration d'un lot DOUT préserver l'intégrité des questions déjà présentes.",
       "alias": [
         {
@@ -655,7 +639,7 @@
       "id": "DUC-V2-021",
       "couche": "00-VISION",
       "fichier": "SPEC/00-VISION/03-decisions-architecturales.md",
-      "ligne": 256,
+      "ligne": 257,
       "enonce": "Toute exigence `DUC-V2-###` DOIT avoir au moins un critère de test référencé dans la table de traçabilité.",
       "alias": [
         {
@@ -668,7 +652,7 @@
       "id": "DUC-V2-022",
       "couche": "00-VISION",
       "fichier": "SPEC/00-VISION/03-decisions-architecturales.md",
-      "ligne": 259,
+      "ligne": 260,
       "enonce": "La suite de tests DOUT s'exécuter sans navigateur et sans accès réseau.",
       "alias": [
         {
@@ -681,7 +665,7 @@
       "id": "DUC-V2-023",
       "couche": "00-VISION",
       "fichier": "SPEC/00-VISION/03-decisions-architecturales.md",
-      "ligne": 281,
+      "ligne": 282,
       "enonce": "La migration DOUT produire une table de correspondance exhaustive identifiant V1 → identifiant V2.",
       "alias": []
     },
@@ -689,7 +673,7 @@
       "id": "DUC-V2-024",
       "couche": "00-VISION",
       "fichier": "SPEC/00-VISION/03-decisions-architecturales.md",
-      "ligne": 284,
+      "ligne": 285,
       "enonce": "La migration DOUT être idempotente : l'exécuter deux fois produit le même résultat.",
       "alias": []
     },
@@ -697,7 +681,7 @@
       "id": "DUC-V2-025",
       "couche": "00-VISION",
       "fichier": "SPEC/00-VISION/03-decisions-architecturales.md",
-      "ligne": 304,
+      "ligne": 305,
       "enonce": "Le moteur de quiz DOIT être paramétrable entièrement par un plan d'épreuve, sans condition sur le mode.",
       "alias": []
     },
@@ -705,7 +689,7 @@
       "id": "DUC-V2-026",
       "couche": "00-VISION",
       "fichier": "SPEC/00-VISION/03-decisions-architecturales.md",
-      "ligne": 307,
+      "ligne": 308,
       "enonce": "Le tirage du concours blanc global DOUT déclarer explicitement les domaines tirés, et ne DOUT plus filtrer sur une catégorie ambiguë.",
       "alias": [
         {
@@ -731,7 +715,7 @@
       "alias": [
         {
           "fichier": "SPEC/20-MODELE-DONNEES/09-catalogue-et-manifeste.md",
-          "ligne": 218
+          "ligne": 237
         }
       ]
     },
@@ -848,10 +832,58 @@
       "alias": []
     },
     {
+      "id": "DUC-V2-043",
+      "couche": "00-VISION",
+      "fichier": "SPEC/00-VISION/03-decisions-architecturales.md",
+      "ligne": 378,
+      "enonce": "La configuration cloud DOIT être fournie au navigateur par le fichier statique `config.js` chargé avant le point d'entrée de l'application, et non par substitution de variables d'environnement au moment du build.",
+      "alias": []
+    },
+    {
+      "id": "DUC-V2-044",
+      "couche": "00-VISION",
+      "fichier": "SPEC/00-VISION/03-decisions-architecturales.md",
+      "ligne": 383,
+      "enonce": "Le fichier `config.js` DOIT définir l'objet global `window.__DUC_CONFIG__` avec au minimum les clés `version`, `env`, `supabaseUrl` et `supabaseAnonKey`, et `index.html` DOUT le charger par un script classique placé avant le script d'entrée de l'application.",
+      "alias": []
+    },
+    {
+      "id": "DUC-V2-045",
+      "couche": "00-VISION",
+      "fichier": "SPEC/00-VISION/03-decisions-architecturales.md",
+      "ligne": 388,
+      "enonce": "`src/cloud/client-supabase.js` DOIT initialiser le client Supabase seulement si `supabaseUrl` et `supabaseAnonKey` sont tous deux présents et non vides ; dans le cas contraire, l'application DOUT démarrer en mode local seul et afficher le bandeau prévu par DUC-V2-358.",
+      "alias": []
+    },
+    {
+      "id": "DUC-V2-046",
+      "couche": "00-VISION",
+      "fichier": "SPEC/00-VISION/03-decisions-architecturales.md",
+      "ligne": 393,
+      "enonce": "`config.js` DOIT pouvoir être fourni soit par le fichier versionné du dépôt, soit par la plateforme via la réécriture de `/config.js` décrite en `vercel.json` ; la version servie par la plateforme DOIT primer sur la version versionnée.",
+      "alias": []
+    },
+    {
+      "id": "DUC-V2-047",
+      "couche": "00-VISION",
+      "fichier": "SPEC/00-VISION/03-decisions-architecturales.md",
+      "ligne": 398,
+      "enonce": "`config.js` DOIT être exempté du cache du service worker, afin qu'une modification de la configuration soit prise en compte sans redéploiement.",
+      "alias": []
+    },
+    {
+      "id": "DUC-V2-048",
+      "couche": "00-VISION",
+      "fichier": "SPEC/00-VISION/03-decisions-architecturales.md",
+      "ligne": 402,
+      "enonce": "Le fichier `config.js` et l'ensemble du dépôt (client inclus) ne DOIVENT contenir aucune clé secrète Supabase : la CI DOIT échouer si une valeur de type `service_role` ou `sb_secret_` y est détectée.",
+      "alias": []
+    },
+    {
       "id": "DUC-V2-061",
       "couche": "10-ARBORESCENCE",
       "fichier": "SPEC/10-ARBORESCENCE/01-arborescence-cible.md",
-      "ligne": 218,
+      "ligne": 223,
       "enonce": "L'arborescence ci-dessus est normative : un fichier qui n'y figure pas ne doit pas exister, un fichier qui y figure doit exister.",
       "alias": []
     },
@@ -859,7 +891,7 @@
       "id": "DUC-V2-062",
       "couche": "10-ARBORESCENCE",
       "fichier": "SPEC/10-ARBORESCENCE/01-arborescence-cible.md",
-      "ligne": 222,
+      "ligne": 227,
       "enonce": "`data/catalogue/` est un **artefact de build versionné**. Il n'est jamais régénéré par une commande destructive : la commande de compilation fusionne, elle ne remplace pas.",
       "alias": []
     },
@@ -867,7 +899,7 @@
       "id": "DUC-V2-063",
       "couche": "10-ARBORESCENCE",
       "fichier": "SPEC/10-ARBORESCENCE/01-arborescence-cible.md",
-      "ligne": 238,
+      "ligne": 243,
       "enonce": "`outils/`, `tests/`, `scripts/`, `docs/`, `sql/` et `SPEC/` ne sont jamais servis en production. La configuration de déploiement doit les exclure.",
       "alias": [
         {
@@ -880,7 +912,7 @@
       "id": "DUC-V2-064",
       "couche": "10-ARBORESCENCE",
       "fichier": "SPEC/10-ARBORESCENCE/01-arborescence-cible.md",
-      "ligne": 226,
+      "ligne": 231,
       "enonce": "Un dossier déclaré dans l'arborescence est",
       "alias": []
     },
@@ -888,7 +920,7 @@
       "id": "DUC-V2-065",
       "couche": "10-ARBORESCENCE",
       "fichier": "SPEC/10-ARBORESCENCE/01-arborescence-cible.md",
-      "ligne": 234,
+      "ligne": 239,
       "enonce": "Les bibliothèques tierces utilisées par l'application (Dexie, Supabase, Chart.js) DOIVENT être servies **localement** depuis `assets/vendor/`, sans aucune dépendance à un CDN externe.",
       "alias": []
     },
@@ -1587,7 +1619,7 @@
       "id": "DUC-V2-153",
       "couche": "20-MODELE-DONNEES",
       "fichier": "SPEC/20-MODELE-DONNEES/07-taxonomie-et-migration.md",
-      "ligne": 101,
+      "ligne": 156,
       "enonce": "Un identifiant V1 DOIT être conservé dans `Question.origine.v1_id`, et la migration DOUT produire une table de correspondance exhaustive dans `data/migrations/table-correspondance-v1-v2.json`.",
       "alias": []
     },
@@ -1595,7 +1627,7 @@
       "id": "DUC-V2-154",
       "couche": "20-MODELE-DONNEES",
       "fichier": "SPEC/20-MODELE-DONNEES/07-taxonomie-et-migration.md",
-      "ligne": 106,
+      "ligne": 161,
       "enonce": "Un identifiant V1 retiré du catalogue DOUT figurer dans `data/catalogue/reserved-ids.json` avec la raison du retrait, et ne DOUT jamais être réattribué.",
       "alias": [
         {
@@ -1608,7 +1640,7 @@
       "id": "DUC-V2-155",
       "couche": "20-MODELE-DONNEES",
       "fichier": "SPEC/20-MODELE-DONNEES/07-taxonomie-et-migration.md",
-      "ligne": 272,
+      "ligne": 327,
       "enonce": "Les 460 questions `general`/`general` de la V1 DOIVENT être regroupées sous le domaine explicite `questions_mixtes`, et ne PLUS servir de source implicite de questions de spécialité.",
       "alias": []
     },
@@ -1616,7 +1648,7 @@
       "id": "DUC-V2-156",
       "couche": "20-MODELE-DONNEES",
       "fichier": "SPEC/20-MODELE-DONNEES/07-taxonomie-et-migration.md",
-      "ligne": 314,
+      "ligne": 374,
       "enonce": "`data/migrations/rapport-audit-v1.json` DOIT consigner le détail du rattachement des 225 questions `culture_generale` × `burkinafaso` (dont 150 `FR_` et 75 `NEW_BUR_`), la fusion des 5 couples de thèmes synonymes, et la décision de retrait de `questions_prod_backup.json`.",
       "alias": []
     },
@@ -1624,7 +1656,7 @@
       "id": "DUC-V2-157",
       "couche": "20-MODELE-DONNEES",
       "fichier": "SPEC/20-MODELE-DONNEES/07-taxonomie-et-migration.md",
-      "ligne": 320,
+      "ligne": 380,
       "enonce": "`questions_prod_backup.json` et ses 2 550 questions ne DOIVENT pas faire partie du catalogue V2.",
       "alias": []
     },
@@ -1632,7 +1664,7 @@
       "id": "DUC-V2-158",
       "couche": "20-MODELE-DONNEES",
       "fichier": "SPEC/20-MODELE-DONNEES/07-taxonomie-et-migration.md",
-      "ligne": 356,
+      "ligne": 416,
       "enonce": "Toute question migrée DOUT avoir `statut = 'publie'`, sauf celle explicitement listée comme retirée dans le rapport d'audit.",
       "alias": []
     },
@@ -1640,7 +1672,7 @@
       "id": "DUC-V2-159",
       "couche": "20-MODELE-DONNEES",
       "fichier": "SPEC/20-MODELE-DONNEES/07-taxonomie-et-migration.md",
-      "ligne": 360,
+      "ligne": 420,
       "enonce": "Une question migrée DOUT recevoir une `difficulte` ; si la valeur est absente en V1, la valeur par défaut `intermediaire` est affectée et l'affectation est consignée dans `migration_note`.",
       "alias": []
     },
@@ -1648,7 +1680,7 @@
       "id": "DUC-V2-160",
       "couche": "20-MODELE-DONNEES",
       "fichier": "SPEC/20-MODELE-DONNEES/07-taxonomie-et-migration.md",
-      "ligne": 365,
+      "ligne": 425,
       "enonce": "Les 20 questions énergie DOIVENT conserver leurs `references` et leur `difficulte` d'origine.",
       "alias": []
     },
@@ -1656,7 +1688,7 @@
       "id": "DUC-V2-161",
       "couche": "20-MODELE-DONNEES",
       "fichier": "SPEC/20-MODELE-DONNEES/07-taxonomie-et-migration.md",
-      "ligne": 377,
+      "ligne": 437,
       "enonce": "Les points listés au §7 DOIVENT être résolus ou explicitement assumés dans le rapport d'audit avant la publication de la V2.",
       "alias": []
     },
@@ -1776,7 +1808,7 @@
       "id": "DUC-V2-176",
       "couche": "20-MODELE-DONNEES",
       "fichier": "SPEC/20-MODELE-DONNEES/09-catalogue-et-manifeste.md",
-      "ligne": 31,
+      "ligne": 37,
       "enonce": "Tous les 15 domaines doivent avoir un fichier, même vide. Un domaine sans fichier est traité comme un domaine sans question.",
       "alias": []
     },
@@ -1784,7 +1816,7 @@
       "id": "DUC-V2-177",
       "couche": "20-MODELE-DONNEES",
       "fichier": "SPEC/20-MODELE-DONNEES/09-catalogue-et-manifeste.md",
-      "ligne": 35,
+      "ligne": 41,
       "enonce": "Chaque fichier de domaine DOUT contenir un tableau JSON d'objets Question, et rien d'autre.",
       "alias": []
     },
@@ -1792,7 +1824,7 @@
       "id": "DUC-V2-178",
       "couche": "20-MODELE-DONNEES",
       "fichier": "SPEC/20-MODELE-DONNEES/09-catalogue-et-manifeste.md",
-      "ligne": 114,
+      "ligne": 121,
       "enonce": "La somme des `nombre` par domaine doit être exactement égale à `nombre_questions`.",
       "alias": []
     },
@@ -1800,7 +1832,7 @@
       "id": "DUC-V2-179",
       "couche": "20-MODELE-DONNEES",
       "fichier": "SPEC/20-MODELE-DONNEES/09-catalogue-et-manifeste.md",
-      "ligne": 146,
+      "ligne": 165,
       "enonce": "Le `slug` de chaque entrée du manifeste DOUT être obtenu par la règle `slug = domaine.replace('_', '-')`, et le champ `fichier` DOUT valoir `slug + '.json'`.",
       "alias": []
     },
@@ -1808,7 +1840,7 @@
       "id": "DUC-V2-180",
       "couche": "20-MODELE-DONNEES",
       "fichier": "SPEC/20-MODELE-DONNEES/09-catalogue-et-manifeste.md",
-      "ligne": 150,
+      "ligne": 169,
       "enonce": "Le client DOUT résoudre le fichier d'un domaine par cette même règle, et ne DOUT maintenir aucune table de correspondance séparée.",
       "alias": []
     },
@@ -1816,7 +1848,7 @@
       "id": "DUC-V2-181",
       "couche": "20-MODELE-DONNEES",
       "fichier": "SPEC/20-MODELE-DONNEES/09-catalogue-et-manifeste.md",
-      "ligne": 154,
+      "ligne": 173,
       "enonce": "Le `domaine` porté par chaque question d'un fichier DOUT être exactement le domaine dont le nom dérive ce fichier, vérifié par la règle inverse `fichier.removesuffix('.json').replace('-', '_')`.",
       "alias": []
     },
@@ -1824,7 +1856,7 @@
       "id": "DUC-V2-182",
       "couche": "20-MODELE-DONNEES",
       "fichier": "SPEC/20-MODELE-DONNEES/09-catalogue-et-manifeste.md",
-      "ligne": 158,
+      "ligne": 177,
       "enonce": "La version du manifeste doit suivre le semver :",
       "alias": []
     },
@@ -1832,7 +1864,7 @@
       "id": "DUC-V2-183",
       "couche": "20-MODELE-DONNEES",
       "fichier": "SPEC/20-MODELE-DONNEES/09-catalogue-et-manifeste.md",
-      "ligne": 187,
+      "ligne": 206,
       "enonce": "La compilation DOUT être atomique : en cas d'erreur, aucun fichier du catalogue n'est modifié.",
       "alias": [
         {
@@ -1845,7 +1877,7 @@
       "id": "DUC-V2-184",
       "couche": "20-MODELE-DONNEES",
       "fichier": "SPEC/20-MODELE-DONNEES/09-catalogue-et-manifeste.md",
-      "ligne": 190,
+      "ligne": 209,
       "enonce": "La compilation DOUT échouer si le catalogue est vide, et refuser de publier un catalogue de moins de 1 000 questions sans `--force-explicite` et une raison fournie.",
       "alias": []
     },
@@ -1853,7 +1885,7 @@
       "id": "DUC-V2-185",
       "couche": "20-MODELE-DONNEES",
       "fichier": "SPEC/20-MODELE-DONNEES/09-catalogue-et-manifeste.md",
-      "ligne": 194,
+      "ligne": 213,
       "enonce": "La compilation DOUT échouer si un domaine contient moins de 3 questions `publie` alors que le domaine est listé comme actif dans une épreuve.",
       "alias": []
     },
@@ -1861,7 +1893,7 @@
       "id": "DUC-V2-186",
       "couche": "20-MODELE-DONNEES",
       "fichier": "SPEC/20-MODELE-DONNEES/09-catalogue-et-manifeste.md",
-      "ligne": 198,
+      "ligne": 217,
       "enonce": "Le manifeste ne DOUT être écrit que si tous les contrôles préalables passent.",
       "alias": []
     },
@@ -1869,7 +1901,7 @@
       "id": "DUC-V2-187",
       "couche": "20-MODELE-DONNEES",
       "fichier": "SPEC/20-MODELE-DONNEES/09-catalogue-et-manifeste.md",
-      "ligne": 221,
+      "ligne": 240,
       "enonce": "La compilation DOUT échouer si un identifiant figure à la fois dans le catalogue et dans la liste des réservés.",
       "alias": []
     },
@@ -1877,7 +1909,7 @@
       "id": "DUC-V2-188",
       "couche": "20-MODELE-DONNEES",
       "fichier": "SPEC/20-MODELE-DONNEES/09-catalogue-et-manifeste.md",
-      "ligne": 241,
+      "ligne": 260,
       "enonce": "Les contrôles bloquants DOIVENT faire échouer la compilation.",
       "alias": []
     },
@@ -1885,7 +1917,7 @@
       "id": "DUC-V2-189",
       "couche": "20-MODELE-DONNEES",
       "fichier": "SPEC/20-MODELE-DONNEES/09-catalogue-et-manifeste.md",
-      "ligne": 244,
+      "ligne": 263,
       "enonce": "Les avertissements DOIVENT être listés dans le rapport de compilation, avec le compte par type.",
       "alias": []
     },
@@ -1893,7 +1925,7 @@
       "id": "DUC-V2-190",
       "couche": "20-MODELE-DONNEES",
       "fichier": "SPEC/20-MODELE-DONNEES/09-catalogue-et-manifeste.md",
-      "ligne": 247,
+      "ligne": 266,
       "enonce": "La distribution des bonnes réponses sur les 1 360 questions DOUT être vérifiée à la compilation, et l'écart entre l'indice le plus et le moins fréquent doit être ≤ 1 pour 1 000 questions.",
       "alias": []
     },
@@ -1901,7 +1933,7 @@
       "id": "DUC-V2-191",
       "couche": "20-MODELE-DONNEES",
       "fichier": "SPEC/20-MODELE-DONNEES/09-catalogue-et-manifeste.md",
-      "ligne": 253,
+      "ligne": 272,
       "enonce": "Le client DOUT comparer la version du manifeste distant à la version locale avant tout téléchargement.",
       "alias": []
     },
@@ -1909,7 +1941,7 @@
       "id": "DUC-V2-192",
       "couche": "20-MODELE-DONNEES",
       "fichier": "SPEC/20-MODELE-DONNEES/09-catalogue-et-manifeste.md",
-      "ligne": 259,
+      "ligne": 278,
       "enonce": "Un domaine dont le téléchargement échoue DOUT conserver sa version locale, et l'échec ne doit pas empêcher l'utilisation du reste du catalogue.",
       "alias": []
     },
@@ -1917,7 +1949,7 @@
       "id": "DUC-V2-193",
       "couche": "20-MODELE-DONNEES",
       "fichier": "SPEC/20-MODELE-DONNEES/09-catalogue-et-manifeste.md",
-      "ligne": 263,
+      "ligne": 282,
       "enonce": "Le manifeste DOIT être mis en cache par le service worker, afin que la comparaison de version fonctionne hors-ligne.",
       "alias": []
     },
@@ -2039,8 +2071,48 @@
       "id": "DUC-V2-207",
       "couche": "20-MODELE-DONNEES",
       "fichier": "SPEC/20-MODELE-DONNEES/10-base-cloud.md",
-      "ligne": 195,
+      "ligne": 198,
       "enonce": "La promotion d'un compte en administrateur DOIT se faire par une instruction SQL explicite, jamais par l'interface.",
+      "alias": []
+    },
+    {
+      "id": "DUC-V2-208",
+      "couche": "20-MODELE-DONNEES",
+      "fichier": "SPEC/20-MODELE-DONNEES/07-taxonomie-et-migration.md",
+      "ligne": 97,
+      "enonce": "Le catalogue publié DOUT être obtenu de la population migrée par retrait des seules questions redondantes au sens du §2.1 ; chaque question retirée DOUT recevoir le statut `retire` et figurer dans `data/catalogue/reserved-ids.json` avec son motif, afin de ne jamais être réattribuée ni tirée dans une épreuve.",
+      "alias": []
+    },
+    {
+      "id": "DUC-V2-209",
+      "couche": "20-MODELE-DONNEES",
+      "fichier": "SPEC/20-MODELE-DONNEES/07-taxonomie-et-migration.md",
+      "ligne": 103,
+      "enonce": "Sur la population migrée de 1 360 questions, le dédoublonnage intra-domaine retire **106** questions — 105 doublons exacts à 100 % et un doublon à 88,89 % — et laisse **1 254** questions publiées.",
+      "alias": []
+    },
+    {
+      "id": "DUC-V2-210",
+      "couche": "20-MODELE-DONNEES",
+      "fichier": "SPEC/20-MODELE-DONNEES/07-taxonomie-et-migration.md",
+      "ligne": 122,
+      "enonce": "Les trois nombres — 1 360 migrées, 106 réservées, 1 254 publiées — DOIVENT être cohérents entre eux : 1 360 − 106 = 1 254, et le nombre publié DOUT être égal à la somme des questions publiées par domaine au §4.10.",
+      "alias": []
+    },
+    {
+      "id": "DUC-V2-212",
+      "couche": "20-MODELE-DONNEES",
+      "fichier": "SPEC/20-MODELE-DONNEES/09-catalogue-et-manifeste.md",
+      "ligne": 124,
+      "enonce": "Le manifeste DOIT porter le nombre de questions",
+      "alias": []
+    },
+    {
+      "id": "DUC-V2-213",
+      "couche": "20-MODELE-DONNEES",
+      "fichier": "SPEC/20-MODELE-DONNEES/09-catalogue-et-manifeste.md",
+      "ligne": 131,
+      "enonce": "Le manifeste DOIT exposer le nombre de questions réservées (`nombre_questions_reservees`, valeur 106) afin que le client puisse rendre compte de l'écart entre le corpus migré et le catalogue publié sans avoir à lire le fichier de correspondance.",
       "alias": []
     },
     {
@@ -2972,12 +3044,12 @@
       "id": "DUC-V2-358",
       "couche": "30-FONCTIONNEL",
       "fichier": "SPEC/30-FONCTIONNEL/07-authentification-et-comptes.md",
-      "ligne": 216,
+      "ligne": 225,
       "enonce": "L'application DOUT démarrer sans configuration cloud, avec un bandeau explicite indiquant que les fonctions en ligne sont indisponibles.",
       "alias": [
         {
           "fichier": "SPEC/70-DEPLOIEMENT/01-pipeline-ci.md",
-          "ligne": 215
+          "ligne": 227
         }
       ]
     },
@@ -2985,7 +3057,7 @@
       "id": "DUC-V2-359",
       "couche": "30-FONCTIONNEL",
       "fichier": "SPEC/30-FONCTIONNEL/07-authentification-et-comptes.md",
-      "ligne": 220,
+      "ligne": 229,
       "enonce": "La clé publique Supabase ne DOUT jamais être confondue avec une clé secrète ; elle est destinée à être exposée.",
       "alias": []
     },
@@ -2993,7 +3065,7 @@
       "id": "DUC-V2-360",
       "couche": "30-FONCTIONNEL",
       "fichier": "SPEC/30-FONCTIONNEL/07-authentification-et-comptes.md",
-      "ligne": 233,
+      "ligne": 251,
       "enonce": "Le profil et le rôle DOIVENT être rafraîchis à chaque retour au premier plan, afin de prendre en compte une modification d'autorisation ou de rôle.",
       "alias": []
     },
@@ -3001,7 +3073,7 @@
       "id": "DUC-V2-361",
       "couche": "30-FONCTIONNEL",
       "fichier": "SPEC/30-FONCTIONNEL/07-authentification-et-comptes.md",
-      "ligne": 247,
+      "ligne": 265,
       "enonce": "Aucun contenu provenant du catalogue ou de la base ne DOUT être inséré via `innerHTML` sans échappement.",
       "alias": []
     },
@@ -3009,7 +3081,7 @@
       "id": "DUC-V2-362",
       "couche": "30-FONCTIONNEL",
       "fichier": "SPEC/30-FONCTIONNEL/07-authentification-et-comptes.md",
-      "ligne": 250,
+      "ligne": 268,
       "enonce": "Les jetons d'authentification ne DOIVENT PAS être journalisés dans la console.",
       "alias": []
     },
@@ -3439,6 +3511,22 @@
       "fichier": "SPEC/30-FONCTIONNEL/10-synchronisation-cloud.md",
       "ligne": 163,
       "enonce": "La synchronisation ne DOUT PAS s'exécuter pendant une session de quiz en cours, afin de ne pas perturber le chronomètre.",
+      "alias": []
+    },
+    {
+      "id": "DUC-V2-413",
+      "couche": "30-FONCTIONNEL",
+      "fichier": "SPEC/30-FONCTIONNEL/07-authentification-et-comptes.md",
+      "ligne": 232,
+      "enonce": "Le mode cloud ne DOUT être activé que si la configuration runtime fournit une URL Supabase et une clé `anon` toutes deux valides ; une configuration absente, incomplète ou mal formée DOIT conduire au mode local seul, sans erreur bloquante au démarrage.",
+      "alias": []
+    },
+    {
+      "id": "DUC-V2-414",
+      "couche": "30-FONCTIONNEL",
+      "fichier": "SPEC/30-FONCTIONNEL/07-authentification-et-comptes.md",
+      "ligne": 237,
+      "enonce": "La configuration runtime DOIT être lisible par un humain depuis un seul fichier, sans dépendre du build, d'un bundler ni d'un fichier de variables d'environnement compilé.",
       "alias": []
     },
     {
@@ -3922,7 +4010,7 @@
       "couche": "50-CONTENU",
       "fichier": "SPEC/50-CONTENU/01-chaine-production.md",
       "ligne": 214,
-      "enonce": "La compilation complète du catalogue (1 360 questions) DOUT s'exécuter en moins de 5 secondes.",
+      "enonce": "La compilation complète du catalogue (1 254 questions publiées) DOUT s'exécuter en moins de 5 secondes.",
       "alias": []
     },
     {
@@ -4141,7 +4229,7 @@
       "id": "DUC-V2-625",
       "couche": "60-TESTS",
       "fichier": "SPEC/60-TESTS/01-strategie-et-plan.md",
-      "ligne": 206,
+      "ligne": 219,
       "enonce": "Le pipeline DOUT disposer de tests automatisés couvrant l'acceptation, le refus et l'import.",
       "alias": []
     },
@@ -4149,7 +4237,7 @@
       "id": "DUC-V2-626",
       "couche": "60-TESTS",
       "fichier": "SPEC/60-TESTS/01-strategie-et-plan.md",
-      "ligne": 211,
+      "ligne": 224,
       "enonce": "Les tests ne DOIVENT pas dépendre du catalogue de production pour tester la logique ; ils utilisent une fixture déterministe.",
       "alias": []
     },
@@ -4157,7 +4245,7 @@
       "id": "DUC-V2-627",
       "couche": "60-TESTS",
       "fichier": "SPEC/60-TESTS/01-strategie-et-plan.md",
-      "ligne": 215,
+      "ligne": 228,
       "enonce": "Un test de non-régression DOUT toutefois valider le catalogue de production contre le schéma, pour garantir qu'il reste conforme.",
       "alias": []
     },
@@ -4165,7 +4253,7 @@
       "id": "DUC-V2-628",
       "couche": "60-TESTS",
       "fichier": "SPEC/60-TESTS/01-strategie-et-plan.md",
-      "ligne": 237,
+      "ligne": 250,
       "enonce": "Les tests DOIVENT s'exécuter en moins de 20 secondes.",
       "alias": []
     },
@@ -4173,7 +4261,7 @@
       "id": "DUC-V2-629",
       "couche": "60-TESTS",
       "fichier": "SPEC/60-TESTS/01-strategie-et-plan.md",
-      "ligne": 240,
+      "ligne": 253,
       "enonce": "Chaque test DOIT avoir un nom décrivant un comportement observable, et non une fonction interne.",
       "alias": []
     },
@@ -4285,7 +4373,7 @@
       "id": "DUC-V2-674",
       "couche": "70-DEPLOIEMENT",
       "fichier": "SPEC/70-DEPLOIEMENT/01-pipeline-ci.md",
-      "ligne": 212,
+      "ligne": 224,
       "enonce": "Aucune clé secrète Supabase ne DOUT être présente dans le dépôt ni dans le code client.",
       "alias": []
     },
@@ -4293,7 +4381,7 @@
       "id": "DUC-V2-675",
       "couche": "70-DEPLOIEMENT",
       "fichier": "SPEC/70-DEPLOIEMENT/01-pipeline-ci.md",
-      "ligne": 227,
+      "ligne": 250,
       "enonce": "La confirmation par courriel DOIT être activée : c'est la barrière qui empêche l'usage abusif de la plateforme.",
       "alias": []
     },
@@ -4301,7 +4389,7 @@
       "id": "DUC-V2-676",
       "couche": "70-DEPLOIEMENT",
       "fichier": "SPEC/70-DEPLOIEMENT/01-pipeline-ci.md",
-      "ligne": 252,
+      "ligne": 275,
       "enonce": "Le manifeste DOUT déclarer `lang: \"fr\"` et `dir: \"ltr\"`.",
       "alias": []
     },
@@ -4309,7 +4397,7 @@
       "id": "DUC-V2-677",
       "couche": "70-DEPLOIEMENT",
       "fichier": "SPEC/70-DEPLOIEMENT/01-pipeline-ci.md",
-      "ligne": 255,
+      "ligne": 278,
       "enonce": "L'icône DOIT être un SVG unique, distinct et utilisable à toutes les tailles.",
       "alias": []
     },
@@ -4317,7 +4405,7 @@
       "id": "DUC-V2-678",
       "couche": "70-DEPLOIEMENT",
       "fichier": "SPEC/70-DEPLOIEMENT/01-pipeline-ci.md",
-      "ligne": 267,
+      "ligne": 290,
       "enonce": "Le déploiement DOUT être vérifié manuellement sur l'URL de production après chaque fusion.",
       "alias": []
     },
@@ -4325,7 +4413,7 @@
       "id": "DUC-V2-679",
       "couche": "70-DEPLOIEMENT",
       "fichier": "SPEC/70-DEPLOIEMENT/01-pipeline-ci.md",
-      "ligne": 279,
+      "ligne": 302,
       "enonce": "La perte du cache local DOUT être acceptée et documentée : les statistiques d'apprentissage ne sont pas synchronisées.",
       "alias": []
     },
@@ -4333,8 +4421,32 @@
       "id": "DUC-V2-680",
       "couche": "70-DEPLOIEMENT",
       "fichier": "SPEC/70-DEPLOIEMENT/01-pipeline-ci.md",
-      "ligne": 294,
+      "ligne": 317,
       "enonce": "L'application DOUT rester pleinement fonctionnelle pour la révision si Supabase ou le réseau sont indisponibles.",
+      "alias": []
+    },
+    {
+      "id": "DUC-V2-681",
+      "couche": "70-DEPLOIEMENT",
+      "fichier": "SPEC/70-DEPLOIEMENT/01-pipeline-ci.md",
+      "ligne": 230,
+      "enonce": "La CI DOIT échouer si `config.js` ou le code client contiennent une valeur de type `service_role` ou `sb_secret_`.",
+      "alias": []
+    },
+    {
+      "id": "DUC-V2-682",
+      "couche": "70-DEPLOIEMENT",
+      "fichier": "SPEC/70-DEPLOIEMENT/01-pipeline-ci.md",
+      "ligne": 233,
+      "enonce": "Le déploiement DOUT publier `config.js` avec un en-tête `Cache-Control` interdisant le cache périmé, afin qu'un changement d'environnement soit visible sans redéploiement.",
+      "alias": []
+    },
+    {
+      "id": "DUC-V2-683",
+      "couche": "70-DEPLOIEMENT",
+      "fichier": "SPEC/70-DEPLOIEMENT/01-pipeline-ci.md",
+      "ligne": 237,
+      "enonce": "Le service worker DOUT exclure `config.js` de son cache persistant et adopter pour cette ressource une stratégie « réseau d'abord, repli sur le cache ».",
       "alias": []
     },
     {

@@ -212,4 +212,4 @@ pipeline DOIVENT être déclarées dans `outils/requirements.txt`.
 automatisés.
 
 **DUC-V2-557.** La compilation complète du catalogue
-(1 360 questions) DOUT s'exécuter en moins de 5 secondes.
+(1 254 questions publiées) DOUT s'exécuter en moins de 5 secondes.

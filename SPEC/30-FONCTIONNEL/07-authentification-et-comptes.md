@@ -201,17 +201,26 @@ requêtes passent par les politiques, jamais par un accès direct non filtré.
 
 ## 8. Présence d'une configuration cloud
 
-Le client Supabase est initialisé à partir de variables d'environnement
-exposées au navigateur, injectées par Vercel :
+Le client Supabase est initialisé à partir de la configuration runtime
+chargée au démarrage, décrite en `00-VISION/03-decisions-architecturales.md`
+§D13 :
 
-```
-VITE_SUPABASE_URL
-VITE_SUPABASE_ANON_KEY
+```js
+window.__DUC_CONFIG__ = {
+  version: "2.0.0",
+  env: "production",
+  supabaseUrl: "https://<projet>.supabase.co",
+  supabaseAnonKey: "sb_publishable_…"
+};
 ```
 
-Si l'une manque, l'application démarre **sans** fonction cloud : pas de
-connexion, pas de synchronisation, pas d'espace de gestion. Un bandeau
-l'indique.
+Ce fichier `config.js` est un script classique chargé par `index.html`
+**avant** le point d'entrée de l'application : la configuration est donc
+disponible de façon synchrone, sans requête réseau ni étape de build.
+
+Si `supabaseUrl` ou `supabaseAnonKey` est absent ou vide, l'application
+démarre **sans** fonction cloud : pas de connexion, pas de synchronisation,
+pas d'espace de gestion. Un bandeau l'indique.
 
 **DUC-V2-358.** L'application DOUT démarrer sans
 configuration cloud, avec un bandeau explicite indiquant que les fonctions en
@@ -219,6 +228,15 @@ ligne sont indisponibles.
 
 **DUC-V2-359.** La clé publique Supabase ne DOUT jamais
 être confondue avec une clé secrète ; elle est destinée à être exposée.
+
+**DUC-V2-413.** Le mode cloud ne DOUT être activé que si la configuration
+runtime fournit une URL Supabase et une clé `anon` toutes deux valides ; une
+configuration absente, incomplète ou mal formée DOIT conduire au mode local
+seul, sans erreur bloquante au démarrage.
+
+**DUC-V2-414.** La configuration runtime DOIT être lisible par un humain
+depuis un seul fichier, sans dépendre du build, d'un bundler ni d'un
+fichier de variables d'environnement compilé.
 
 ## 9. Cycle de vie de la session d'authentification
 

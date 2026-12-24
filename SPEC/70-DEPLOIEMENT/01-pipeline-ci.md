@@ -196,12 +196,24 @@ visible sans invalidation en dur.
 **DUC-V2-673.** Une nouvelle version du service worker
 DOUT proposer l'activation immédiate à l'utilisateur.
 
-## 6. Variables d'environnement
+## 6. Configuration cloud et variables d'environnement
+
+La configuration cloud n'est **pas** injectée au build : l'application est
+servie sans étape de build (DUC-V2-001) et reçoit sa configuration par le
+fichier statique `config.js` décrit en
+`00-VISION/03-decisions-architecturales.md` §D13.
+
+| Source | Contenu | Quand |
+|---|---|---|
+| `config.js` versionné | URL Supabase + clé `anon` publique | Valeurs par défaut, toujours présentes |
+| `api/config.js` (réécriture Vercel) | Mêmes clés, lues dans l'environnement de la plateforme | Prend le dessus sur la version versionnée |
+
+Variables d'environnement **de la plateforme**, lues par `api/config.js` :
 
 | Variable | Où | Valeur |
 |---|---|---|
-| `VITE_SUPABASE_URL` | Build Vercel | URL du projet Supabase |
-| `VITE_SUPABASE_ANON_KEY` | Build Vercel | Clé `anon` publique |
+| `SUPABASE_URL` | Environnement Vercel | URL du projet Supabase |
+| `SUPABASE_ANON_KEY` | Environnement Vercel | Clé `anon` publique |
 
 **Ce ne sont pas des secrets** : la clé `anon` est conçue pour être exposée
 au navigateur, et c'est la RLS qui protège les données.
@@ -214,6 +226,17 @@ présente dans le dépôt ni dans le code client.
 
 **DUC-V2-358** (alias). L'application DOUT démarrer sans
 variable Supabase, en mode local seul.
+
+**DUC-V2-681.** La CI DOIT échouer si `config.js` ou le code client
+contiennent une valeur de type `service_role` ou `sb_secret_`.
+
+**DUC-V2-682.** Le déploiement DOUT publier `config.js` avec un en-tête
+`Cache-Control` interdisant le cache périmé, afin qu'un changement
+d'environnement soit visible sans redéploiement.
+
+**DUC-V2-683.** Le service worker DOUT exclure `config.js` de son cache
+persistant et adopter pour cette ressource une stratégie « réseau d'abord,
+repli sur le cache ».
 
 ## 7. Configuration Supabase
 
@@ -261,7 +284,7 @@ utilisable à toutes les tailles.
 2. La CI passe.
 3. Vercel détecte le push et déploie.
 4. Vérification : `https://prepaconcours-<projet>.vercel.app` charge,
-   `#hero-question-total` affiche 1 360.
+   `#hero-question-total` affiche 1 254.
 5. Le service worker sert la version précédente jusqu'à l'activation.
 
 **DUC-V2-678.** Le déploiement DOUT être vérifié

@@ -17,6 +17,10 @@ DUC-Concours-V2/
 ├── robots.txt                         # Autorisation d'indexation
 │
 ├── index.html                         # Document unique : les 4 écrans + modales
+├── config.js                          # Configuration runtime cloud (window.__DUC_CONFIG__), jamais caché
+│
+├── api/
+│   └── config.js                      # Fonction Vercel : sert config.js depuis l'environnement
 │
 ├── assets/
 │   ├── vendor/
@@ -96,7 +100,7 @@ DUC-Concours-V2/
 │   │   ├── svt.json
 │   │   ├── culture-generale.json
 │   │   ├── burkina-faso.json
-│   │   ├── questions-mixtes.json      # Ancien « general » : 460 questions
+│   │   ├── questions-mixtes.json      # Ancien « general » : 415 questions publiées
 │   │   ├── technologie-generale.json
 │   │   ├── electrotechnique.json
 │   │   ├── electronique.json
@@ -167,6 +171,7 @@ DUC-Concours-V2/
 │   ├── test-base64.test.js            # Encodage, décodage, tolérance
 │   ├── test-strategie.test.js         # Conformité de la suite de tests à la stratégie
 │   ├── test-pwa.test.js               # Service worker, cache, manifeste PWA
+│   ├── test-configuration.test.js     # Configuration runtime : présente, absente, mal formée
 │   └── test-securite.test.js          # Échappement, secrets, CSV, en-têtes
 │
 ├── docs/

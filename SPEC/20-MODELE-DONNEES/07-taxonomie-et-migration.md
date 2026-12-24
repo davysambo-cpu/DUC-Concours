@@ -76,6 +76,61 @@ traçabilité changent.
 **DUC-V2-152.** Le nombre de questions migrées DOUT être
 exactement 1 360.
 
+### 2.1 Dédoublonnage : 1 360 migrées, 1 254 publiées
+
+La migration porte sur les **1 360** questions du catalogue V1 : chacune
+reçoit un identifiant V2 et une entrée dans la table de correspondance.
+Cette population est la **population migrée**.
+
+Le catalogue **publié** en est un sous-ensemble : les questions redondantes
+sont retirées et réservées, non supprimées.
+
+**Règle de retrait.** Deux questions sont redondantes lorsque leurs
+énoncés normalisés ont une similarité de Jaccard ≥ 85 %, calculée sur la
+forme normalisée de l'énoncé (minuscules, sans accents, sans ponctuation).
+Le seuil et la métrique sont ceux de
+`outils/controleurs/detecteur_doublons.py` : une question d'un même domaine
+qui en reproduit une autre à plus de 85 % est retirée au profit de la
+première. La détection est **intra-domaine** : les questions de domaines
+différents ne sont jamais comparées entre elles.
+
+**DUC-V2-208.** Le catalogue publié DOUT être obtenu de la population
+migrée par retrait des seules questions redondantes au sens du §2.1 ; chaque
+question retirée DOUT recevoir le statut `retire` et figurer dans
+`data/catalogue/reserved-ids.json` avec son motif, afin de ne jamais être
+réattribuée ni tirée dans une épreuve.
+
+**DUC-V2-209.** Sur la population migrée de 1 360 questions, le
+dédoublonnage intra-domaine retire **106** questions — 105 doublons exacts
+à 100 % et un doublon à 88,89 % — et laisse **1 254** questions publiées.
+
+**Contrôle arithmétique du dédoublonnage.**
+
+| Domaine | Migrées | Retirées | Publiées |
+|---|---|---|---|
+| `mathematiques` | 100 | 10 | 90 |
+| `physique` | 98 | 10 | 88 |
+| `chimie` | 97 | 10 | 87 |
+| `biologie` | 101 | 7 | 94 |
+| `svt` | 34 | 3 | 31 |
+| `culture_generale` | 124 | 12 | 112 |
+| `burkina_faso` | 326 | 9 | 317 |
+| `questions_mixtes` | 460 | 45 | 415 |
+| `electrotechnique` | 20 | 0 | 20 |
+| **Total** | **1 360** | **106** | **1 254** |
+
+**DUC-V2-210.** Les trois nombres — 1 360 migrées, 106 réservées, 1 254
+publiées — DOIVENT être cohérents entre eux : 1 360 − 106 = 1 254, et le
+nombre publié DOUT être égal à la somme des questions publiées par domaine
+au §4.10.
+
+> **Note de lecture.** La banque `questions_mixtes` reproduit les banques
+> disciplinaires avec les propositions permutées : c'est la vue transversale
+> du référentiel, assumée par construction. Cette correspondance
+> inter-domaines **n'est pas** un dédoublonnage — c'est pourquoi la
+> détection est intra-domaine. Le moteur de tirage interdit de retenir
+> deux questions de même énoncé dans une même épreuve.
+
 ## 3. Transformation des identifiants
 
 | Famille V1 | Préfixe V1 | Préfixe V2 | Nombre | Règle de renumérotation |
@@ -282,34 +337,39 @@ spécialité.
 
 ### 4.10 Récapitulatif et contrôle arithmétique
 
-| Domaine | Nb | Contrôle par famille d'identifiants |
-|---|---|---|
-| `mathematiques` | 100 | 100 `NEW_MAT` |
-| `physique` | 98 | 98 `NEW_PHY` |
-| `chimie` | 97 | 97 `NEW_CHI` |
-| `biologie` | 101 | 101 `NEW_BIO` |
-| `svt` | 34 | 34 `NEW_SVT` |
-| `culture_generale` | 124 | 124 `NEW_CUL` |
-| `burkina_faso` | 326 | 150 `FR` + 176 `NEW_BUR` |
-| `questions_mixtes` | 460 | 460 `NEW_GEN` |
-| `electrotechnique` | 20 | 20 `IAE-ELEC` |
-| `technologie_generale` | 0 | banque à préparer |
-| `electronique` | 0 | banque à préparer |
-| `energies_renouvelables` | 0 | banque à préparer |
-| `energie_photovoltaique` | 0 | banque à préparer |
-| `machines_industrielles` | 0 | banque à préparer |
-| `transformateurs` | 0 | banque à préparer |
-| **Total** | **1 360** | **somme des 15 lignes non nulles : 1 360** ✓ |
+| Domaine | Migrées | Publiées | Contrôle par famille d'identifiants |
+|---|---|---|---|
+| `mathematiques` | 100 | 90 | 100 `NEW_MAT` |
+| `physique` | 98 | 88 | 98 `NEW_PHY` |
+| `chimie` | 97 | 87 | 97 `NEW_CHI` |
+| `biologie` | 101 | 94 | 101 `NEW_BIO` |
+| `svt` | 34 | 31 | 34 `NEW_SVT` |
+| `culture_generale` | 124 | 112 | 124 `NEW_CUL` |
+| `burkina_faso` | 326 | 317 | 150 `FR` + 176 `NEW_BUR` |
+| `questions_mixtes` | 460 | 415 | 460 `NEW_GEN` |
+| `electrotechnique` | 20 | 20 | 20 `IAE-ELEC` |
+| `technologie_generale` | 0 | 0 | banque à préparer |
+| `electronique` | 0 | 0 | banque à préparer |
+| `energies_renouvelables` | 0 | 0 | banque à préparer |
+| `energie_photovoltaique` | 0 | 0 | banque à préparer |
+| `machines_industrielles` | 0 | 0 | banque à préparer |
+| `transformateurs` | 0 | 0 | banque à préparer |
+| **Total** | **1 360** | **1 254** | **somme des 15 lignes non nulles : 1 360** ✓ |
 
-**Contrôle croisé.** Somme des domaines non vides :
+**Contrôle croisé.** Somme des domaines non vides migrés :
 100 + 98 + 97 + 101 + 34 + 124 + 326 + 460 + 20 = **1 360**. ✓
 Somme des familles d'identifiants : 150 + 20 + 101 + 176 + 97 + 124 + 460 +
 100 + 98 + 34 = **1 360**. ✓
 Les deux décomptes concordent : aucun double compte, aucune question perdue.
+Somme des domaines non vides publiés :
+90 + 88 + 87 + 94 + 31 + 112 + 317 + 415 + 20 = **1 254**. ✓
+Cohérent avec §2.1 : 1 360 migrées − 106 réservées = 1 254 publiées. ✓
 
 **DUC-V2-013** (alias). Le catalogue migré DOUT contenir
 exactement 1 360 questions, réparties en 326 / 460 / 124 / 101 / 100 / 98 /
-97 / 34 / 20 selon la répartition ci-dessus.
+97 / 34 / 20 selon la répartition ci-dessus. Après dédoublonnage
+intra-domaine (§2.1), **1 254** de ces questions sont publiées et **106**
+sont réservées.
 
 **DUC-V2-156.** `data/migrations/rapport-audit-v1.json` DOIT
 consigner le détail du rattachement des 225 questions
@@ -350,7 +410,7 @@ questions ne DOIVENT pas faire partie du catalogue V2.
 | `difficulte` | `difficulte` | Présent sur 20 questions seulement → **devient obligatoire** pour tout `statut='publie'` |
 | `theme` | `theme` | Présent sur 20 questions (énergie) → **remplacé** par le thème dérivé |
 | `references` | `references` | Présent sur 20 questions → conservé ; **absent** sur 1 340 questions, ce qui est toléré |
-| — | `statut` | Ajouté : `publie` pour les 1 360 questions migrées |
+| — | `statut` | Ajouté : `publie` pour les 1 254 questions publiées, `retire` pour les 106 questions réservées |
 | — | `origine` | Ajouté : `{ v1_id, famille, lot, migration_note }` |
 
 **DUC-V2-158.** Toute question migrée DOUT avoir
